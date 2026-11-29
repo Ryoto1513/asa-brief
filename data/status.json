@@ -1,5 +1,5 @@
 {
-  "attempted_at": "2026-11-29T12:09:51+09:00",
+  "attempted_at": "2026-11-29T12:55:42+09:00",
   "feeds_total": 17,
   "feeds_ok": 16,
   "feeds": [
@@ -67,9 +67,9 @@
       "name": "報道見出し検索：日本経済",
       "kind": "press_search",
       "ok": true,
-      "eligible": 61,
+      "eligible": 60,
       "dropped": {
-        "publisher_not_allowed": 39
+        "publisher_not_allowed": 40
       }
     },
     {
@@ -78,7 +78,7 @@
       "ok": true,
       "eligible": 2,
       "dropped": {
-        "publisher_not_allowed": 33
+        "publisher_not_allowed": 29
       }
     },
     {
@@ -87,7 +87,7 @@
       "ok": true,
       "eligible": 11,
       "dropped": {
-        "publisher_not_allowed": 88
+        "publisher_not_allowed": 83
       }
     },
     {
@@ -103,18 +103,18 @@
       "name": "報道見出し検索：国際情勢",
       "kind": "press_search",
       "ok": true,
-      "eligible": 15,
+      "eligible": 19,
       "dropped": {
-        "publisher_not_allowed": 85
+        "publisher_not_allowed": 81
       }
     },
     {
       "name": "報道見出し検索：AI・産業",
       "kind": "press_search",
       "ok": true,
-      "eligible": 20,
+      "eligible": 21,
       "dropped": {
-        "publisher_not_allowed": 80
+        "publisher_not_allowed": 79
       }
     },
     {
@@ -123,7 +123,7 @@
       "ok": true,
       "eligible": 4,
       "dropped": {
-        "publisher_not_allowed": 68
+        "publisher_not_allowed": 66
       }
     },
     {
@@ -150,7 +150,7 @@
       "ok": true,
       "eligible": 2,
       "dropped": {
-        "publisher_not_allowed": 36
+        "publisher_not_allowed": 32
       }
     }
   ],
