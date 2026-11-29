@@ -1,5 +1,5 @@
 {
-  "attempted_at": "2026-11-28T13:57:34+09:00",
+  "attempted_at": "2026-11-29T12:09:51+09:00",
   "feeds_total": 17,
   "feeds_ok": 16,
   "feeds": [
@@ -9,7 +9,7 @@
       "ok": true,
       "eligible": 15,
       "dropped": {
-        "out_of_time_window": 58
+        "out_of_time_window": 57
       }
     },
     {
@@ -67,63 +67,63 @@
       "name": "報道見出し検索：日本経済",
       "kind": "press_search",
       "ok": true,
-      "eligible": 41,
+      "eligible": 61,
       "dropped": {
-        "publisher_not_allowed": 59
+        "publisher_not_allowed": 39
       }
     },
     {
       "name": "報道見出し検索：世界経済",
       "kind": "press_search",
       "ok": true,
-      "eligible": 4,
+      "eligible": 2,
       "dropped": {
-        "publisher_not_allowed": 41
+        "publisher_not_allowed": 33
       }
     },
     {
       "name": "報道見出し検索：金融政策",
       "kind": "press_search",
       "ok": true,
-      "eligible": 26,
+      "eligible": 11,
       "dropped": {
-        "publisher_not_allowed": 74
+        "publisher_not_allowed": 88
       }
     },
     {
       "name": "報道見出し検索：政治・地方自治",
       "kind": "press_search",
       "ok": true,
-      "eligible": 19,
+      "eligible": 15,
       "dropped": {
-        "publisher_not_allowed": 81
+        "publisher_not_allowed": 85
       }
     },
     {
       "name": "報道見出し検索：国際情勢",
       "kind": "press_search",
       "ok": true,
-      "eligible": 23,
+      "eligible": 15,
       "dropped": {
-        "publisher_not_allowed": 77
+        "publisher_not_allowed": 85
       }
     },
     {
       "name": "報道見出し検索：AI・産業",
       "kind": "press_search",
       "ok": true,
-      "eligible": 24,
+      "eligible": 20,
       "dropped": {
-        "publisher_not_allowed": 76
+        "publisher_not_allowed": 80
       }
     },
     {
       "name": "報道見出し検索：資産形成",
       "kind": "press_search",
       "ok": true,
-      "eligible": 7,
+      "eligible": 4,
       "dropped": {
-        "publisher_not_allowed": 69
+        "publisher_not_allowed": 68
       }
     },
     {
@@ -141,7 +141,7 @@
       "ok": true,
       "eligible": 6,
       "dropped": {
-        "publisher_not_allowed": 18
+        "publisher_not_allowed": 26
       }
     },
     {
@@ -150,7 +150,7 @@
       "ok": true,
       "eligible": 2,
       "dropped": {
-        "publisher_not_allowed": 28
+        "publisher_not_allowed": 36
       }
     }
   ],
