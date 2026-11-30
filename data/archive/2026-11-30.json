@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T12:38:27+09:00",
+  "generated_at": "2026-11-30T13:30:15+09:00",
   "edition_date": "2026-11-30",
   "status": "live",
   "editorial_mode": "curated_with_editorial_library",
@@ -347,7 +347,7 @@
           "url": "https://www.boj.or.jp/mopo/outline/index.htm"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "4a17b540c42cfbc4470b",
@@ -411,7 +411,7 @@
           "url": "https://www.stat.go.jp/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "8558ea41acb3c7ae228d",
@@ -483,7 +483,7 @@
           "url": "https://www.boj.or.jp/mopo/outline/index.htm"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "c7c1f0483ab80d669a78",
@@ -751,7 +751,7 @@
           "url": "https://www.meti.go.jp/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "88295ad5a2d91b4a4b6e",
@@ -879,7 +879,7 @@
           "url": "https://www.meti.go.jp/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "2c0830a7224b4524a3e0",
@@ -943,26 +943,26 @@
           "url": "https://www.meti.go.jp/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
-      "id": "7d24ff70800287b99782",
+      "id": "f6035bd24c51f3a081dd",
       "cat": "AI・産業",
       "tag": "報道見出し",
       "date": "11/30",
-      "published_at": "2026-11-30T11:00+09:00",
+      "published_at": "2026-11-30T10:40+09:00",
       "date_precision": "minute",
-      "title": "東南アジアのAIデータセンターに暗雲－急成長支えた中国需要、米半導体規制で弱みに",
+      "title": "アドバンテスト株が一時5.8%高 米半導体指数上昇で買い先行",
       "lead": "報道機関の見出しです。本文・正確な条件は出典を確認してください。",
-      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcllhQVl5SHVqeDJMTFluRnJNUGpUZ2hjYVFJdkFITkVJSEx6UjduSG5HMnhZNGo0dEpwZmg0OTdFRlFBNWowbVVlQkxfLTFCbGZJMGtvUDlyM3pldFVBbVBjaUlwRnBoWTRuRUcweU5zQnIwYUtLR2VsNkZpYkpadEpESHNTQmtQaUl3MVNB?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sYzRTc2lfc2J5Q2o2RU1lLWh0UkE2bDVtRE0xeGFjRkhsYlhwYnpyckJsOThRWW1VZzI4LU1JbWE3OHRZeFBQUHJHa1BkMDc2bUJHcjFpN2owVl9mcEttUDh4TTdaR0FhajM5bw?oc=5",
       "source_kind": "press_search",
-      "publisher": "Bloomberg.com",
-      "publisher_domain": "www.bloomberg.com",
+      "publisher": "日本経済新聞",
+      "publisher_domain": "www.nikkei.com",
       "language": "ja",
       "sources": [
         {
-          "name": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcllhQVl5SHVqeDJMTFluRnJNUGpUZ2hjYVFJdkFITkVJSEx6UjduSG5HMnhZNGo0dEpwZmg0OTdFRlFBNWowbVVlQkxfLTFCbGZJMGtvUDlyM3pldFVBbVBjaUlwRnBoWTRuRUcweU5zQnIwYUtLR2VsNkZpYkpadEpESHNTQmtQaUl3MVNB?oc=5"
+          "name": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sYzRTc2lfc2J5Q2o2RU1lLWh0UkE2bDVtRE0xeGFjRkhsYlhwYnpyckJsOThRWW1VZzI4LU1JbWE3OHRZeFBQUHJHa1BkMDc2bUJHcjFpN2owVl9mcEttUDh4TTdaR0FhajM5bw?oc=5"
         }
       ],
       "quality": "fixed_learning",
@@ -976,7 +976,7 @@
       "sections": [
         [
           "今回の取得範囲",
-          "Bloomberg.comが配信した見出し・リンク・公開日時（2026-11-30 11:00 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
+          "日本経済新聞が配信した見出し・リンク・公開日時（2026-11-30 10:40 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
         ],
         [
           "基礎知識｜AI・産業のニュース（一般論）",
@@ -1081,9 +1081,9 @@
       "name": "報道見出し検索：日本経済",
       "kind": "press_search",
       "ok": true,
-      "eligible": 46,
+      "eligible": 44,
       "dropped": {
-        "publisher_not_allowed": 54
+        "publisher_not_allowed": 56
       }
     },
     {
@@ -1092,38 +1092,29 @@
       "ok": true,
       "eligible": 1,
       "dropped": {
-        "publisher_not_allowed": 24
+        "publisher_not_allowed": 25
       }
     },
     {
       "name": "報道見出し検索：金融政策",
       "kind": "press_search",
       "ok": true,
-      "eligible": 15,
+      "eligible": 16,
       "dropped": {
-        "publisher_not_allowed": 85
+        "publisher_not_allowed": 84
       }
     },
     {
       "name": "報道見出し検索：政治・地方自治",
       "kind": "press_search",
       "ok": true,
-      "eligible": 8,
+      "eligible": 7,
       "dropped": {
-        "publisher_not_allowed": 92
+        "publisher_not_allowed": 93
       }
     },
     {
       "name": "報道見出し検索：国際情勢",
-      "kind": "press_search",
-      "ok": true,
-      "eligible": 17,
-      "dropped": {
-        "publisher_not_allowed": 83
-      }
-    },
-    {
-      "name": "報道見出し検索：AI・産業",
       "kind": "press_search",
       "ok": true,
       "eligible": 19,
@@ -1132,12 +1123,21 @@
       }
     },
     {
+      "name": "報道見出し検索：AI・産業",
+      "kind": "press_search",
+      "ok": true,
+      "eligible": 18,
+      "dropped": {
+        "publisher_not_allowed": 82
+      }
+    },
+    {
       "name": "報道見出し検索：資産形成",
       "kind": "press_search",
       "ok": true,
       "eligible": 3,
       "dropped": {
-        "publisher_not_allowed": 58
+        "publisher_not_allowed": 59
       }
     },
     {
@@ -1155,7 +1155,7 @@
       "ok": true,
       "eligible": 3,
       "dropped": {
-        "publisher_not_allowed": 18
+        "publisher_not_allowed": 19
       }
     },
     {
