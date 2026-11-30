@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-11-29T12:55:49+09:00",
+  "checked_at": "2026-11-30T12:38:36+09:00",
   "state": "success",
   "items": [
     {
@@ -332,36 +332,6 @@
       "published_at": "2026-11-02T15:40+09:00",
       "url": "https://www.release.tdnet.info/inbs/140120261101562008.pdf",
       "stage": "detected"
-    },
-    {
-      "id": "715e941a807e375ba8df",
-      "disclosure_key": "285A:2026-10-30",
-      "code": "285A",
-      "company": "キオクシアＨＤ",
-      "title": "2027年３月期 第２四半期（中間期）決算短信〔ＩＦＲＳ〕（連結）",
-      "published_at": "2026-10-30T18:45+09:00",
-      "url": "https://www.release.tdnet.info/inbs/140120261030561535.pdf",
-      "stage": "detected"
-    },
-    {
-      "id": "57cc37440f40b08c5d98",
-      "disclosure_key": "8601:2026-10-30",
-      "code": "8601",
-      "company": "大和証Ｇ",
-      "title": "2027年３月期第２四半期（中間期）決算短信〔日本基準〕(連結)",
-      "published_at": "2026-10-30T11:30+09:00",
-      "url": "https://www.release.tdnet.info/inbs/140120261029559619.pdf",
-      "stage": "detected"
-    },
-    {
-      "id": "cb5e696b7f8d1475620b",
-      "disclosure_key": "4507:2026-10-30",
-      "code": "4507",
-      "company": "塩野義薬",
-      "title": "（訂正・数値データ訂正） 「2027年3月期 業績予想および年間配当予想の修正（増配）に関するお知らせ」の一部訂正について",
-      "published_at": "2026-10-30T10:00+09:00",
-      "url": "https://www.release.tdnet.info/inbs/140120261030560472.pdf",
-      "stage": "detected"
     }
   ],
   "universe_count": 225,
@@ -370,7 +340,7 @@
   "errors": [],
   "schedule": {
     "state": "success",
-    "checked_at": "2026-11-29T12:55:49+09:00",
+    "checked_at": "2026-11-30T12:38:36+09:00",
     "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/",
     "items": [
       {
@@ -2284,7 +2254,7 @@
       }
     ],
     "errors": [],
-    "last_success_at": "2026-11-29T12:55:49+09:00"
+    "last_success_at": "2026-11-30T12:38:36+09:00"
   },
   "message": "指定範囲の一覧を確認しました。詳報の作成とは別です。"
 }
