@@ -1,5 +1,5 @@
 {
-  "attempted_at": "2026-12-03T02:43:36+09:00",
+  "attempted_at": "2026-12-03T03:31:27+09:00",
   "feeds_total": 17,
   "feeds_ok": 16,
   "feeds": [
@@ -64,9 +64,9 @@
       "name": "報道見出し検索：日本経済",
       "kind": "press_search",
       "ok": true,
-      "eligible": 55,
+      "eligible": 56,
       "dropped": {
-        "publisher_not_allowed": 45
+        "publisher_not_allowed": 44
       }
     },
     {
@@ -82,9 +82,9 @@
       "name": "報道見出し検索：金融政策",
       "kind": "press_search",
       "ok": true,
-      "eligible": 28,
+      "eligible": 29,
       "dropped": {
-        "publisher_not_allowed": 72
+        "publisher_not_allowed": 71
       }
     },
     {
@@ -100,9 +100,9 @@
       "name": "報道見出し検索：国際情勢",
       "kind": "press_search",
       "ok": true,
-      "eligible": 20,
+      "eligible": 19,
       "dropped": {
-        "publisher_not_allowed": 80
+        "publisher_not_allowed": 81
       }
     },
     {
@@ -118,9 +118,9 @@
       "name": "報道見出し検索：資産形成",
       "kind": "press_search",
       "ok": true,
-      "eligible": 4,
+      "eligible": 5,
       "dropped": {
-        "publisher_not_allowed": 96
+        "publisher_not_allowed": 95
       }
     },
     {
@@ -138,16 +138,16 @@
       "ok": true,
       "eligible": 5,
       "dropped": {
-        "publisher_not_allowed": 65
+        "publisher_not_allowed": 61
       }
     },
     {
       "name": "報道見出し検索：重大な社会動向",
       "kind": "press_search",
       "ok": true,
-      "eligible": 4,
+      "eligible": 2,
       "dropped": {
-        "publisher_not_allowed": 63
+        "publisher_not_allowed": 40
       }
     }
   ],
