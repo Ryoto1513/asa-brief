@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-04T20:40:23+09:00",
+  "checked_at": "2026-12-05T12:44:55+09:00",
   "state": "success",
   "items": [
     {
@@ -262,56 +262,6 @@
       "published_at": "2026-11-05T11:30+09:00",
       "url": "https://www.release.tdnet.info/inbs/140120261104564276.pdf",
       "stage": "detected"
-    },
-    {
-      "id": "951f0cece87d0ed72cf9",
-      "disclosure_key": "6103:2026-11-04",
-      "code": "6103",
-      "company": "オークマ",
-      "title": "2027年３月期 第２四半期（中間期）決算短信〔日本基準〕(連結)",
-      "published_at": "2026-11-04T15:40+09:00",
-      "url": "https://www.release.tdnet.info/inbs/140120261103563384.pdf",
-      "stage": "detected"
-    },
-    {
-      "id": "fcc03a36fa30d9f55a8f",
-      "disclosure_key": "2413:2026-11-04",
-      "code": "2413",
-      "company": "エムスリー",
-      "title": "2027年３月期 第２四半期（中間期）決算短信 [IFRS]（連結）",
-      "published_at": "2026-11-04T15:30+09:00",
-      "url": "https://www.release.tdnet.info/inbs/140120261102563057.pdf",
-      "stage": "detected"
-    },
-    {
-      "id": "75a3cb47a0c14380a58b",
-      "disclosure_key": "8031:2026-11-04",
-      "code": "8031",
-      "company": "三井物産",
-      "title": "2027年3月期 第2四半期（中間期）決算短信〔ＩＦＲＳ〕（連結）",
-      "published_at": "2026-11-04T12:00+09:00",
-      "url": "https://www.release.tdnet.info/inbs/140120261102562306.pdf",
-      "stage": "detected"
-    },
-    {
-      "id": "8c86fae0d415a911c8ce",
-      "disclosure_key": "8002:2026-11-04",
-      "code": "8002",
-      "company": "丸紅",
-      "title": "2027年3月期 第2四半期（中間期）決算短信〔ＩＦＲＳ〕（連結）",
-      "published_at": "2026-11-04T11:00+09:00",
-      "url": "https://www.release.tdnet.info/inbs/140120261104563473.pdf",
-      "stage": "detected"
-    },
-    {
-      "id": "9033753716c3e247175f",
-      "disclosure_key": "8002:2026-11-04",
-      "code": "8002",
-      "company": "丸紅",
-      "title": "配当予想の修正及び剰余金の配当（中間配当）に関するお知らせ",
-      "published_at": "2026-11-04T11:00+09:00",
-      "url": "https://www.release.tdnet.info/inbs/140120261104563513.pdf",
-      "stage": "detected"
     }
   ],
   "universe_count": 225,
@@ -320,7 +270,7 @@
   "errors": [],
   "schedule": {
     "state": "success",
-    "checked_at": "2026-12-04T20:40:23+09:00",
+    "checked_at": "2026-12-05T12:44:55+09:00",
     "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/",
     "items": [
       {
@@ -416,7 +366,7 @@
       }
     ],
     "errors": [],
-    "last_success_at": "2026-12-04T20:40:23+09:00"
+    "last_success_at": "2026-12-05T12:44:55+09:00"
   },
   "message": "指定範囲の一覧を確認しました。詳報の作成とは別です。"
 }

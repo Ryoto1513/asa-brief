@@ -1,54 +1,54 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T20:40:15+09:00",
-  "edition_date": "2026-12-04",
+  "generated_at": "2026-12-05T12:44:47+09:00",
+  "edition_date": "2026-12-05",
   "status": "live",
   "editorial_mode": "curated_with_editorial_library",
   "articles": [
     {
-      "id": "843cc207970196b52d15",
-      "cat": "セキュリティ",
+      "id": "f4d2988a60c866fa24da",
+      "cat": "社会・重要",
       "tag": "報道見出し",
-      "date": "12/03",
-      "published_at": "2026-12-03T05:55+09:00",
+      "date": "12/05",
+      "published_at": "2026-12-05T02:03+09:00",
       "date_precision": "minute",
-      "title": "緊急総点検 例外なき標的の時代、AIサイバー攻撃防衛策12項目",
+      "title": "インドネシア暴動 死者62人 パプア地方、学生の死亡契機に",
       "lead": "報道機関の見出しです。本文・正確な条件は出典を確認してください。",
-      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02VUFxWms2dVVKdG45SHRyTldJZ0RXdFJJaWxJRk5ZXzhrLWZLd0NZNENId2pLTDIweTFKNnFOYWo0NjVVRnU1cnJIanZhWGdCTVdDS0pwUE83d1RJdFNn?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51ODF3NXhZeUNOZDNOYVpuSU1yRU1udUlwM2daMGFCZ1NGN3g1MUhBbUJyMWZ3OWpzRS02X19tRUVqWTM1UGZfaHZ1TWExcjNnak52azNFTUdsc1NlclhFbnlaOXdGb2I1?oc=5",
       "source_kind": "press_search",
-      "publisher": "日経クロステック",
-      "publisher_domain": "xtech.nikkei.com",
+      "publisher": "毎日新聞",
+      "publisher_domain": "mainichi.jp",
       "language": "ja",
       "sources": [
         {
-          "name": "日経クロステック",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02VUFxWms2dVVKdG45SHRyTldJZ0RXdFJJaWxJRk5ZXzhrLWZLd0NZNENId2pLTDIweTFKNnFOYWo0NjVVRnU1cnJIanZhWGdCTVdDS0pwUE83d1RJdFNn?oc=5"
+          "name": "毎日新聞",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51ODF3NXhZeUNOZDNOYVpuSU1yRU1udUlwM2daMGFCZ1NGN3g1MUhBbUJyMWZ3OWpzRS02X19tRUVqWTM1UGZfaHZ1TWExcjNnak52azNFTUdsc1NlclhFbnlaOXdGb2I1?oc=5"
         }
       ],
       "quality": "fixed_learning",
-      "age_label": "48時間以内",
+      "age_label": "24時間以内",
       "read": 3,
-      "icon": "📰",
-      "tone": "slate",
-      "selection_reason": "利用サービスや開発環境の安全に関わる重要情報",
-      "learning_topic": "AI・産業のニュース",
+      "icon": "🌍",
+      "tone": "amber",
+      "selection_reason": "社会への影響が大きく、知っておきたい動き",
+      "learning_topic": "政治・地方自治のニュース",
       "learning_authored_on": "2026-10-22",
       "sections": [
         [
           "今回の取得範囲",
-          "日経クロステックが配信した見出し・リンク・公開日時（2026-12-03 05:55 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
+          "毎日新聞が配信した見出し・リンク・公開日時（2026-12-05 02:03 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
         ],
         [
-          "基礎知識｜AI・産業のニュース（一般論）",
-          "技術の発表、実証実験、受注、生産開始、売上計上は、それぞれ異なる段階です。大きな投資額が発表されても、全額の支出や将来の利益が確定したとは限りません。"
+          "基礎知識｜政治・地方自治のニュース（一般論）",
+          "自治体の政策は、学校、福祉、道路、防災など身近なサービスに関わります。国の制度と都道府県・市区町村の制度では、実施主体も対象地域も異なります。"
         ],
         [
           "生活や投資とのつながり（一般論）",
-          "一般に設備投資は、装置や建設などの需要につながる一方、投資する企業には資金負担が生じます。産業全体への追い風と、個々の企業が利益を得られるかは別に評価します。"
+          "新しい支援策は、給付額だけでなく財源、対象者、継続期間まで読む必要があります。政策を評価するときは、期待される効果と、費用や対象外の人への影響を分けて考えましょう。"
         ],
         [
           "元記事で確認したいこと",
-          "元記事で①決定済みと検討中の区別、②投資総額と初期投資額、③稼働予定と受注、④電力・人材・供給網の制約、⑤収益化の見通しを確認します。"
+          "元資料で①提案・予算案・議決・施行のどの段階か、②対象の地域と住民、③申請条件と期限、④単年度か継続事業か、⑤財源と効果検証の方法を確認します。全国に適用される制度とは限りません。"
         ],
         [
           "解説の位置づけ",
@@ -57,89 +57,21 @@
       ],
       "glossary": [
         [
-          "設備投資",
-          "将来の事業のため工場・機械・システムなどに資金を使うこと。"
+          "地方自治",
+          "地域の住民が、自治体を通して地域の公共の仕事を担う仕組み。"
+        ],
+        [
+          "予算案",
+          "支出などの計画案。成立した予算や実際の支出と区別します。"
         ]
       ],
       "learning_sources": [
         {
-          "name": "経済産業省：公式情報",
-          "url": "https://www.meti.go.jp/"
+          "name": "総務省：公式情報",
+          "url": "https://www.soumu.go.jp/"
         }
       ],
-      "new_since_last": false
-    },
-    {
-      "id": "08cc97ff52e219d09df3",
-      "cat": "セキュリティ",
-      "tag": "報道見出し",
-      "date": "12/03",
-      "published_at": "2026-12-03T05:00+09:00",
-      "date_precision": "minute",
-      "title": "ピクシブ、PHP脆弱性対応の舞台裏 サービス停止の決断わずか10分",
-      "lead": "報道機関の見出しです。本文・正確な条件は出典を確認してください。",
-      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2clFicUhYMXF6dFBzby12YkdSQ08xdmVCeFFsYWlBNTJvZHVIeUNpdzNVVFBGeU40TGpnOUprLS1acEVrX0VtQ2lhd2lzZGZ4UGRoYlp4R2VzWW5Kc0tuU3FrczhoR01sYWFqdQ?oc=5",
-      "source_kind": "press_search",
-      "publisher": "日経クロステック",
-      "publisher_domain": "xtech.nikkei.com",
-      "language": "ja",
-      "sources": [
-        {
-          "name": "日経クロステック",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2clFicUhYMXF6dFBzby12YkdSQ08xdmVCeFFsYWlBNTJvZHVIeUNpdzNVVFBGeU40TGpnOUprLS1acEVrX0VtQ2lhd2lzZGZ4UGRoYlp4R2VzWW5Kc0tuU3FrczhoR01sYWFqdQ?oc=5"
-        }
-      ],
-      "quality": "fixed_learning",
-      "age_label": "48時間以内",
-      "read": 3,
-      "icon": "📰",
-      "tone": "slate",
-      "selection_reason": "利用サービスや開発環境の安全に関わる重要情報",
-      "learning_topic": "セキュリティの重要情報",
-      "learning_authored_on": "2026-10-22",
-      "sections": [
-        [
-          "今回の取得範囲",
-          "日経クロステックが配信した見出し・リンク・公開日時（2026-12-03 05:00 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
-        ],
-        [
-          "基礎知識｜セキュリティの重要情報（一般論）",
-          "脆弱性は、ソフトウェアの安全性を損なう欠陥です。ニュースでは、影響する製品・バージョン・悪用の有無・修正版の4点を分けて読みます。重大度が高いだけで、自分の端末が被害を受けているとは限りません。"
-        ],
-        [
-          "生活や投資とのつながり（一般論）",
-          "自分が管理する機器やサーバーを使っている場合と、サービスを利用するだけの場合では対応が異なります。前者は公式の更新案内と影響範囲を確認し、後者は事業者の告知を確認します。"
-        ],
-        [
-          "元記事で確認したいこと",
-          "対象製品、修正版、攻撃に必要な条件、実際の悪用が確認されたかを一次資料で確認します。見知らぬサイトが配る「修正ツール」は使わず、更新は提供元の正式な方法で行います。"
-        ],
-        [
-          "解説の位置づけ",
-          "この解説はあらかじめ用意した学習ノートを見出しの語句に応じて選んだものです。今回のニュース固有の原因・影響を分析したものではありません。自動分類が合わないときは、元記事を優先してください。"
-        ]
-      ],
-      "glossary": [
-        [
-          "脆弱性",
-          "攻撃などによって悪用され得るソフトウェアや設定上の弱点。"
-        ],
-        [
-          "CVE",
-          "公開された脆弱性を区別する識別番号。"
-        ],
-        [
-          "パッチ",
-          "不具合や脆弱性を直すための更新。"
-        ]
-      ],
-      "learning_sources": [
-        {
-          "name": "JPCERT/CC 注意喚起",
-          "url": "https://www.jpcert.or.jp/at/"
-        }
-      ],
-      "new_since_last": false
+      "new_since_last": true
     },
     {
       "id": "f771a0916b63750ed264",
@@ -162,7 +94,7 @@
         }
       ],
       "quality": "fixed_learning",
-      "age_label": "24時間以内",
+      "age_label": "48時間以内",
       "read": 3,
       "icon": "📈",
       "tone": "teal",
@@ -214,7 +146,7 @@
       "new_since_last": false
     },
     {
-      "id": "9fde8477559a89ca0d29",
+      "id": "7d67b9c38f91dd09df3a",
       "cat": "社会・重要",
       "tag": "報道見出し",
       "date": "12/04",
@@ -222,7 +154,7 @@
       "date_precision": "minute",
       "title": "インドネシア・パプアの暴動、62人が死亡 警察官1900人増派へ [写真特集1/3]",
       "lead": "報道機関の見出しです。本文・正確な条件は出典を確認してください。",
-      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIcXZrU1RFa3ZGNlVNQVdiUGRFZE9aUGxtMmt0azVKRVg4VF92cFpyN09Gb0pjbjBTY0s1UkNtS1RTNzJubFlSRGwzcE02RjlhMzlkaFR1SnRKRUFhamhyZVBMLUI4dw?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOGtJRlBHbkR3dlg0d05CTHNOTUNkcGtjMWtwUDdqbkdsdGw5OVFtUFcxaHk2X3J0U3RFQzJ5WFRVX3dqUVV1ZEpqaUkxaGVaZmk2THY4WTdUd1FsaGlTY2xsNkNkU2tRLWVtb3NLUWR6Q285aW5EMThFYnNuaTlhRmFxYjlUVDA?oc=5",
       "source_kind": "press_search",
       "publisher": "毎日新聞",
       "publisher_domain": "mainichi.jp",
@@ -230,7 +162,7 @@
       "sources": [
         {
           "name": "毎日新聞",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIcXZrU1RFa3ZGNlVNQVdiUGRFZE9aUGxtMmt0azVKRVg4VF92cFpyN09Gb0pjbjBTY0s1UkNtS1RTNzJubFlSRGwzcE02RjlhMzlkaFR1SnRKRUFhamhyZVBMLUI4dw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOGtJRlBHbkR3dlg0d05CTHNOTUNkcGtjMWtwUDdqbkdsdGw5OVFtUFcxaHk2X3J0U3RFQzJ5WFRVX3dqUVV1ZEpqaUkxaGVaZmk2THY4WTdUd1FsaGlTY2xsNkNkU2tRLWVtb3NLUWR6Q285aW5EMThFYnNuaTlhRmFxYjlUVDA?oc=5"
         }
       ],
       "quality": "fixed_learning",
@@ -275,71 +207,7 @@
           "url": "https://www.stat.go.jp/"
         }
       ],
-      "new_since_last": false
-    },
-    {
-      "id": "0902a43ebf0dadafd5a0",
-      "cat": "社会・重要",
-      "tag": "報道見出し",
-      "date": "12/04",
-      "published_at": "2026-12-04T17:57+09:00",
-      "date_precision": "minute",
-      "title": "【速報】ロシア核センターで5人死亡と非常事態省",
-      "lead": "報道機関の見出しです。本文・正確な条件は出典を確認してください。",
-      "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9YMTFBZUdkNGwzVzBpUmFoLXV1anRva2lsVVVZX1VfeFRnOUdwR1d2RHhVLTdiZGI5SDdLNWJ6cGdWbjhNNkVCVE9HSQ?oc=5",
-      "source_kind": "press_search",
-      "publisher": "47NEWS",
-      "publisher_domain": "www.47news.jp",
-      "language": "ja",
-      "sources": [
-        {
-          "name": "47NEWS",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9YMTFBZUdkNGwzVzBpUmFoLXV1anRva2lsVVVZX1VfeFRnOUdwR1d2RHhVLTdiZGI5SDdLNWJ6cGdWbjhNNkVCVE9HSQ?oc=5"
-        }
-      ],
-      "quality": "fixed_learning",
-      "age_label": "24時間以内",
-      "read": 3,
-      "icon": "📰",
-      "tone": "slate",
-      "selection_reason": "社会への影響が大きく、知っておきたい動き",
-      "learning_topic": "ニュースの読み方",
-      "learning_authored_on": "2026-10-22",
-      "sections": [
-        [
-          "今回の取得範囲",
-          "47NEWSが配信した見出し・リンク・公開日時（2026-12-04 17:57 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
-        ],
-        [
-          "基礎知識｜ニュースの読み方（一般論）",
-          "最初に、誰が・いつ・何を発表したのかを確認します。ニュースの公開日と、出来事が起きた日や統計の対象月は違う場合があります。見出しだけで詳細を断定しないようにしましょう。"
-        ],
-        [
-          "生活や投資とのつながり（一般論）",
-          "事実、発表者の見通し、記者の解説は別の情報です。将来の影響は「どの条件が成り立てば、誰に、どの経路で影響するか」と分けて読むと、断定や思い込みを避けやすくなります。"
-        ],
-        [
-          "元記事で確認したいこと",
-          "①元記事と一次資料を開く、②対象期間と比較相手を確認する、③計画と決定を区別する、④異なる立場の説明を比べる、⑤不明点は不明のまま残す、の順に確認しましょう。"
-        ],
-        [
-          "解説の位置づけ",
-          "この解説はあらかじめ用意した学習ノートを見出しの語句に応じて選んだものです。今回のニュース固有の原因・影響を分析したものではありません。自動分類が合わないときは、元記事を優先してください。"
-        ]
-      ],
-      "glossary": [
-        [
-          "一次情報",
-          "当事者や統計作成機関などが直接公表する情報。正しさや中立性の無条件の保証ではありません。"
-        ]
-      ],
-      "learning_sources": [
-        {
-          "name": "総務省統計局：公式情報",
-          "url": "https://www.stat.go.jp/"
-        }
-      ],
-      "new_since_last": false
+      "new_since_last": true
     },
     {
       "id": "3a3d9b9711d50e981195",
@@ -630,7 +498,7 @@
         }
       ],
       "quality": "fixed_learning",
-      "age_label": "24時間以内",
+      "age_label": "48時間以内",
       "read": 3,
       "icon": "📈",
       "tone": "teal",
@@ -698,7 +566,7 @@
         }
       ],
       "quality": "fixed_learning",
-      "age_label": "48時間以内",
+      "age_label": "直近7日の公式発表",
       "read": 3,
       "icon": "🏦",
       "tone": "indigo",
@@ -966,37 +834,37 @@
       "new_since_last": false
     },
     {
-      "id": "5b84fa0ff72173391c5c",
-      "cat": "AI・産業",
-      "tag": "報道見出し",
-      "date": "12/04",
-      "published_at": "2026-12-04T11:55+09:00",
+      "id": "b947f79088642d195569",
+      "cat": "政治・地方自治",
+      "tag": "公式発表",
+      "date": "12/03",
+      "published_at": "2026-12-03T05:00+09:00",
       "date_precision": "minute",
-      "title": "日経平均終値1665円安、6万円割れ 「オープンAI苦戦」で半導体売り",
-      "lead": "報道機関の見出しです。本文・正確な条件は出典を確認してください。",
-      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXMGRNQ1ExSFhYenNsc2ttXzlDWFl4cTFLRk03SFVmSGl2NVNMaUZ6V0lkTGxmOHNYZ3l1QUM3REw5SnZMUnM0di1DUlVKUlRjNHdReTdWVm9HeWFRS1BPSkVlVHFrSDlhNzBlbw?oc=5",
-      "source_kind": "press_search",
-      "publisher": "日本経済新聞",
-      "publisher_domain": "www.nikkei.com",
+      "title": "フロンティアAI時代の通信事業におけるデータの保護・セキュリティの在り方に関する検討会（第4回）",
+      "lead": "公式配信の見出しです。本文・正確な条件は出典を確認してください。",
+      "source_url": "https://www.soumu.go.jp/main_sosiki/kenkyu/data_protection/02kiban18_02000529.html",
+      "source_kind": "primary",
+      "publisher": "総務省",
+      "publisher_domain": "soumu.go.jp",
       "language": "ja",
       "sources": [
         {
-          "name": "日本経済新聞",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXMGRNQ1ExSFhYenNsc2ttXzlDWFl4cTFLRk03SFVmSGl2NVNMaUZ6V0lkTGxmOHNYZ3l1QUM3REw5SnZMUnM0di1DUlVKUlRjNHdReTdWVm9HeWFRS1BPSkVlVHFrSDlhNzBlbw?oc=5"
+          "name": "総務省",
+          "url": "https://www.soumu.go.jp/main_sosiki/kenkyu/data_protection/02kiban18_02000529.html"
         }
       ],
       "quality": "fixed_learning",
-      "age_label": "24時間以内",
+      "age_label": "直近7日の公式発表",
       "read": 3,
-      "icon": "💻",
-      "tone": "slate",
-      "selection_reason": "金利・為替・景気を通じて投資と生活に関わる",
+      "icon": "🏛️",
+      "tone": "blue",
+      "selection_reason": "日本株と成長産業の変化を追う",
       "learning_topic": "AI・産業のニュース",
       "learning_authored_on": "2026-10-22",
       "sections": [
         [
           "今回の取得範囲",
-          "日本経済新聞が配信した見出し・リンク・公開日時（2026-12-04 11:55 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
+          "総務省が配信した見出し・リンク・公開日時（2026-12-03 05:00 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
         ],
         [
           "基礎知識｜AI・産業のニュース（一般論）",
@@ -1027,7 +895,139 @@
           "url": "https://www.meti.go.jp/"
         }
       ],
-      "new_since_last": false
+      "new_since_last": true
+    },
+    {
+      "id": "80c9a3ff2531b9d1f816",
+      "cat": "資産形成",
+      "tag": "公式発表",
+      "date": "12/02",
+      "published_at": "2026-12-02T17:00+09:00",
+      "date_precision": "minute",
+      "title": "NISA口座の利用状況に関する調査結果（令和８年６月末時点）について更新しました。",
+      "lead": "公式配信の見出しです。本文・正確な条件は出典を確認してください。",
+      "source_url": "https://www.fsa.go.jp/policy/nisa/20261002.html",
+      "source_kind": "primary",
+      "publisher": "金融庁",
+      "publisher_domain": "fsa.go.jp",
+      "language": "ja",
+      "sources": [
+        {
+          "name": "金融庁",
+          "url": "https://www.fsa.go.jp/policy/nisa/20261002.html"
+        }
+      ],
+      "quality": "fixed_learning",
+      "age_label": "直近7日の公式発表",
+      "read": 3,
+      "icon": "💰",
+      "tone": "teal",
+      "selection_reason": "日本株と成長産業の変化を追う",
+      "learning_topic": "資産形成のニュース",
+      "learning_authored_on": "2026-10-22",
+      "sections": [
+        [
+          "今回の取得範囲",
+          "金融庁が配信した見出し・リンク・公開日時（2026-12-02 17:00 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
+        ],
+        [
+          "基礎知識｜資産形成のニュース（一般論）",
+          "投資の税制と、投資対象の値動きは別です。非課税の制度を利用していても、投資した商品の価格が下がる可能性はあります。制度の改正案と施行済みの内容も区別します。"
+        ],
+        [
+          "生活や投資とのつながり（一般論）",
+          "一般的な確認点は、使う予定のお金を投資に回していないか、一つの会社や分野に偏りすぎていないか、手数料がいくらか、ということです。長期投資や分散も損失をなくす仕組みではありません。"
+        ],
+        [
+          "元記事で確認したいこと",
+          "元の公式資料で①対象者、②開始日、③適用される商品や口座、④手数料、⑤過去の制度との違いを確認します。本アプリは制度の最新詳細や運用成果を保証しません。"
+        ],
+        [
+          "解説の位置づけ",
+          "この解説はあらかじめ用意した学習ノートを見出しの語句に応じて選んだものです。今回のニュース固有の原因・影響を分析したものではありません。自動分類が合わないときは、元記事を優先してください。"
+        ]
+      ],
+      "glossary": [
+        [
+          "分散投資",
+          "投資先を複数に分け、特定の投資先への集中を抑えること。"
+        ]
+      ],
+      "learning_sources": [
+        {
+          "name": "金融庁：NISAの情報",
+          "url": "https://www.fsa.go.jp/policy/nisa2/"
+        }
+      ],
+      "new_since_last": true
+    },
+    {
+      "id": "369682ed7f4384061e62",
+      "cat": "政治・地方自治",
+      "tag": "公式発表",
+      "date": "12/02",
+      "published_at": "2026-12-02T05:00+09:00",
+      "date_precision": "minute",
+      "title": "日本郵政株式会社の剰余金の処分に係る決議に対する認可",
+      "lead": "公式配信の見出しです。本文・正確な条件は出典を確認してください。",
+      "source_url": "https://www.soumu.go.jp/menu_news/s-news/01ryutsu13_02000162.html",
+      "source_kind": "primary",
+      "publisher": "総務省",
+      "publisher_domain": "soumu.go.jp",
+      "language": "ja",
+      "sources": [
+        {
+          "name": "総務省",
+          "url": "https://www.soumu.go.jp/menu_news/s-news/01ryutsu13_02000162.html"
+        }
+      ],
+      "quality": "fixed_learning",
+      "age_label": "直近7日の公式発表",
+      "read": 3,
+      "icon": "🏛️",
+      "tone": "blue",
+      "selection_reason": "日本株と成長産業の変化を追う",
+      "learning_topic": "政治・地方自治のニュース",
+      "learning_authored_on": "2026-10-22",
+      "sections": [
+        [
+          "今回の取得範囲",
+          "総務省が配信した見出し・リンク・公開日時（2026-12-02 05:00 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
+        ],
+        [
+          "基礎知識｜政治・地方自治のニュース（一般論）",
+          "自治体の政策は、学校、福祉、道路、防災など身近なサービスに関わります。国の制度と都道府県・市区町村の制度では、実施主体も対象地域も異なります。"
+        ],
+        [
+          "生活や投資とのつながり（一般論）",
+          "新しい支援策は、給付額だけでなく財源、対象者、継続期間まで読む必要があります。政策を評価するときは、期待される効果と、費用や対象外の人への影響を分けて考えましょう。"
+        ],
+        [
+          "元記事で確認したいこと",
+          "元資料で①提案・予算案・議決・施行のどの段階か、②対象の地域と住民、③申請条件と期限、④単年度か継続事業か、⑤財源と効果検証の方法を確認します。全国に適用される制度とは限りません。"
+        ],
+        [
+          "解説の位置づけ",
+          "この解説はあらかじめ用意した学習ノートを見出しの語句に応じて選んだものです。今回のニュース固有の原因・影響を分析したものではありません。自動分類が合わないときは、元記事を優先してください。"
+        ]
+      ],
+      "glossary": [
+        [
+          "地方自治",
+          "地域の住民が、自治体を通して地域の公共の仕事を担う仕組み。"
+        ],
+        [
+          "予算案",
+          "支出などの計画案。成立した予算や実際の支出と区別します。"
+        ]
+      ],
+      "learning_sources": [
+        {
+          "name": "総務省：公式情報",
+          "url": "https://www.soumu.go.jp/"
+        }
+      ],
+      "new_since_last": true
     }
   ],
   "markets": [],
@@ -1101,18 +1101,18 @@
       "name": "報道見出し検索：日本経済",
       "kind": "press_search",
       "ok": true,
-      "eligible": 37,
+      "eligible": 40,
       "dropped": {
-        "publisher_not_allowed": 63
+        "publisher_not_allowed": 60
       }
     },
     {
       "name": "報道見出し検索：世界経済",
       "kind": "press_search",
       "ok": true,
-      "eligible": 2,
+      "eligible": 3,
       "dropped": {
-        "publisher_not_allowed": 55
+        "publisher_not_allowed": 44
       }
     },
     {
@@ -1128,27 +1128,27 @@
       "name": "報道見出し検索：政治・地方自治",
       "kind": "press_search",
       "ok": true,
-      "eligible": 11,
+      "eligible": 8,
       "dropped": {
-        "publisher_not_allowed": 89
+        "publisher_not_allowed": 92
       }
     },
     {
       "name": "報道見出し検索：国際情勢",
       "kind": "press_search",
       "ok": true,
-      "eligible": 31,
+      "eligible": 25,
       "dropped": {
-        "publisher_not_allowed": 69
+        "publisher_not_allowed": 75
       }
     },
     {
       "name": "報道見出し検索：AI・産業",
       "kind": "press_search",
       "ok": true,
-      "eligible": 15,
+      "eligible": 20,
       "dropped": {
-        "publisher_not_allowed": 85
+        "publisher_not_allowed": 80
       }
     },
     {
@@ -1157,7 +1157,7 @@
       "ok": true,
       "eligible": 6,
       "dropped": {
-        "publisher_not_allowed": 52
+        "publisher_not_allowed": 94
       }
     },
     {
@@ -1173,18 +1173,18 @@
       "name": "報道見出し検索：重要セキュリティ",
       "kind": "press_search",
       "ok": true,
-      "eligible": 4,
+      "eligible": 3,
       "dropped": {
-        "publisher_not_allowed": 29
+        "publisher_not_allowed": 34
       }
     },
     {
       "name": "報道見出し検索：重大な社会動向",
       "kind": "press_search",
       "ok": true,
-      "eligible": 7,
+      "eligible": 6,
       "dropped": {
-        "publisher_not_allowed": 54
+        "publisher_not_allowed": 93
       }
     }
   ]
