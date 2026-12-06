@@ -1,5 +1,5 @@
 {
-  "attempted_at": "2026-12-05T13:43:34+09:00",
+  "attempted_at": "2026-12-06T12:24:05+09:00",
   "feeds_total": 17,
   "feeds_ok": 16,
   "feeds": [
@@ -9,7 +9,7 @@
       "ok": true,
       "eligible": 13,
       "dropped": {
-        "out_of_time_window": 53
+        "out_of_time_window": 52
       }
     },
     {
@@ -64,9 +64,9 @@
       "name": "報道見出し検索：日本経済",
       "kind": "press_search",
       "ok": true,
-      "eligible": 41,
+      "eligible": 38,
       "dropped": {
-        "publisher_not_allowed": 59
+        "publisher_not_allowed": 62
       }
     },
     {
@@ -75,16 +75,16 @@
       "ok": true,
       "eligible": 3,
       "dropped": {
-        "publisher_not_allowed": 46
+        "publisher_not_allowed": 40
       }
     },
     {
       "name": "報道見出し検索：金融政策",
       "kind": "press_search",
       "ok": true,
-      "eligible": 21,
+      "eligible": 10,
       "dropped": {
-        "publisher_not_allowed": 79
+        "publisher_not_allowed": 90
       }
     },
     {
@@ -100,18 +100,18 @@
       "name": "報道見出し検索：国際情勢",
       "kind": "press_search",
       "ok": true,
-      "eligible": 22,
+      "eligible": 20,
       "dropped": {
-        "publisher_not_allowed": 78
+        "publisher_not_allowed": 80
       }
     },
     {
       "name": "報道見出し検索：AI・産業",
       "kind": "press_search",
       "ok": true,
-      "eligible": 20,
+      "eligible": 16,
       "dropped": {
-        "publisher_not_allowed": 80
+        "publisher_not_allowed": 84
       }
     },
     {
@@ -136,18 +136,18 @@
       "name": "報道見出し検索：重要セキュリティ",
       "kind": "press_search",
       "ok": true,
-      "eligible": 2,
+      "eligible": 3,
       "dropped": {
-        "publisher_not_allowed": 32
+        "publisher_not_allowed": 26
       }
     },
     {
       "name": "報道見出し検索：重大な社会動向",
       "kind": "press_search",
       "ok": true,
-      "eligible": 6,
+      "eligible": 8,
       "dropped": {
-        "publisher_not_allowed": 92
+        "publisher_not_allowed": 81
       }
     }
   ],
