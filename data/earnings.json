@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-06T13:17:22+09:00",
+  "checked_at": "2026-12-07T12:43:59+09:00",
   "state": "success",
   "items": [
     {
@@ -162,46 +162,6 @@
       "published_at": "2026-11-09T11:00+09:00",
       "url": "https://www.release.tdnet.info/inbs/140120261106567999.pdf",
       "stage": "detected"
-    },
-    {
-      "id": "727e201071bfe9654ff0",
-      "disclosure_key": "7211:2026-11-06",
-      "code": "7211",
-      "company": "三菱自",
-      "title": "2027年３月期通期業績予想の修正に関するお知らせ",
-      "published_at": "2026-11-06T16:05+09:00",
-      "url": "https://www.release.tdnet.info/inbs/140120261106567665.pdf",
-      "stage": "detected"
-    },
-    {
-      "id": "cedc2d75a92d946c6f33",
-      "disclosure_key": "7211:2026-11-06",
-      "code": "7211",
-      "company": "三菱自",
-      "title": "2027年３月期 第２四半期（中間期）決算短信〔日本基準〕（連結）",
-      "published_at": "2026-11-06T16:05+09:00",
-      "url": "https://www.release.tdnet.info/inbs/140120261106567006.pdf",
-      "stage": "detected"
-    },
-    {
-      "id": "d937e96f4102a2933aa7",
-      "disclosure_key": "1332:2026-11-06",
-      "code": "1332",
-      "company": "ニッスイ",
-      "title": "2027年３月期第２四半期（中間期）決算短信〔日本基準〕(連結)",
-      "published_at": "2026-11-06T12:00+09:00",
-      "url": "https://www.release.tdnet.info/inbs/140120261106566707.pdf",
-      "stage": "detected"
-    },
-    {
-      "id": "6a6cc6445fcf84a39e4c",
-      "disclosure_key": "1332:2026-11-06",
-      "code": "1332",
-      "company": "ニッスイ",
-      "title": "2027年３月期 中間期決算短信補足資料",
-      "published_at": "2026-11-06T12:00+09:00",
-      "url": "https://www.release.tdnet.info/inbs/140120261106566713.pdf",
-      "stage": "detected"
     }
   ],
   "universe_count": 225,
@@ -210,7 +170,7 @@
   "errors": [],
   "schedule": {
     "state": "success",
-    "checked_at": "2026-12-06T13:17:22+09:00",
+    "checked_at": "2026-12-07T12:43:59+09:00",
     "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/",
     "items": [
       {
@@ -306,7 +266,7 @@
       }
     ],
     "errors": [],
-    "last_success_at": "2026-12-06T13:17:22+09:00"
+    "last_success_at": "2026-12-07T12:43:59+09:00"
   },
   "message": "指定範囲の一覧を確認しました。詳報の作成とは別です。"
 }
