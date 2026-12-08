@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T16:50:16+09:00",
+  "generated_at": "2026-12-08T17:34:48+09:00",
   "edition_date": "2026-12-08",
   "status": "live",
   "editorial_mode": "curated_with_editorial_library",
@@ -71,7 +71,7 @@
           "url": "https://www.fsa.go.jp/policy/nisa2/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "b47fed3d118a3f211860",
@@ -143,7 +143,7 @@
           "url": "https://www.boj.or.jp/mopo/outline/index.htm"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "a0ec2efe66bed741d141",
@@ -211,7 +211,7 @@
           "url": "https://www.soumu.go.jp/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "3ab446bdb37b9766a6e3",
@@ -275,7 +275,7 @@
           "url": "https://www.stat.go.jp/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "7b5b95324db34cc46a15",
@@ -343,7 +343,7 @@
           "url": "https://www.fsa.go.jp/policy/nisa2/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "54f41096b60272a83823",
@@ -409,74 +409,6 @@
         {
           "name": "金融庁：NISAの情報",
           "url": "https://www.fsa.go.jp/policy/nisa2/"
-        }
-      ],
-      "new_since_last": true
-    },
-    {
-      "id": "703ec5f362a13d3abca3",
-      "cat": "社会・重要",
-      "tag": "報道見出し",
-      "date": "12/06",
-      "published_at": "2026-12-06T17:20+09:00",
-      "date_precision": "minute",
-      "title": "静岡県の「地域防災の日」に大規模災害の発生想定した防災訓練",
-      "lead": "報道機関の見出しです。本文・正確な条件は出典を確認してください。",
-      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qUEFUbnN0UlBfaGxCcGRmZXU2WThEWU5XcGZwQVpSYlQya3B3NmdzbWhGdVhBZHIwZ0RQemk0RkFxd1FqR2NVVHF3Ny1CUWd0Ukhzcm5nYjIwbGxFemVn?oc=5",
-      "source_kind": "press_search",
-      "publisher": "NHKニュース",
-      "publisher_domain": "news.web.nhk",
-      "language": "ja",
-      "sources": [
-        {
-          "name": "NHKニュース",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qUEFUbnN0UlBfaGxCcGRmZXU2WThEWU5XcGZwQVpSYlQya3B3NmdzbWhGdVhBZHIwZ0RQemk0RkFxd1FqR2NVVHF3Ny1CUWd0Ukhzcm5nYjIwbGxFemVn?oc=5"
-        }
-      ],
-      "quality": "fixed_learning",
-      "age_label": "48時間以内",
-      "read": 3,
-      "icon": "📰",
-      "tone": "slate",
-      "selection_reason": "社会への影響が大きく、知っておきたい動き",
-      "learning_topic": "政治・地方自治のニュース",
-      "learning_authored_on": "2026-10-22",
-      "sections": [
-        [
-          "今回の取得範囲",
-          "NHKニュースが配信した見出し・リンク・公開日時（2026-12-06 17:20 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
-        ],
-        [
-          "基礎知識｜政治・地方自治のニュース（一般論）",
-          "自治体の政策は、学校、福祉、道路、防災など身近なサービスに関わります。国の制度と都道府県・市区町村の制度では、実施主体も対象地域も異なります。"
-        ],
-        [
-          "生活や投資とのつながり（一般論）",
-          "新しい支援策は、給付額だけでなく財源、対象者、継続期間まで読む必要があります。政策を評価するときは、期待される効果と、費用や対象外の人への影響を分けて考えましょう。"
-        ],
-        [
-          "元記事で確認したいこと",
-          "元資料で①提案・予算案・議決・施行のどの段階か、②対象の地域と住民、③申請条件と期限、④単年度か継続事業か、⑤財源と効果検証の方法を確認します。全国に適用される制度とは限りません。"
-        ],
-        [
-          "解説の位置づけ",
-          "この解説はあらかじめ用意した学習ノートを見出しの語句に応じて選んだものです。今回のニュース固有の原因・影響を分析したものではありません。自動分類が合わないときは、元記事を優先してください。"
-        ]
-      ],
-      "glossary": [
-        [
-          "地方自治",
-          "地域の住民が、自治体を通して地域の公共の仕事を担う仕組み。"
-        ],
-        [
-          "予算案",
-          "支出などの計画案。成立した予算や実際の支出と区別します。"
-        ]
-      ],
-      "learning_sources": [
-        {
-          "name": "総務省：公式情報",
-          "url": "https://www.soumu.go.jp/"
         }
       ],
       "new_since_last": false
@@ -695,7 +627,7 @@
           "url": "https://www.boj.or.jp/mopo/outline/index.htm"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "f7bb2b2db64b97b34092",
@@ -767,7 +699,7 @@
           "url": "https://www.boj.or.jp/mopo/outline/index.htm"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "68d76e3dabfdc028acd4",
@@ -831,71 +763,7 @@
           "url": "https://www.mof.go.jp/"
         }
       ],
-      "new_since_last": true
-    },
-    {
-      "id": "86907a322b4e1f8d5914",
-      "cat": "国際情勢",
-      "tag": "報道見出し",
-      "date": "12/07",
-      "published_at": "2026-12-07T17:55+09:00",
-      "date_precision": "minute",
-      "title": "経済安保リスク、「関税」最多 自動車産業など懸念強く―国際協力銀調査",
-      "lead": "報道機関の見出しです。本文・正確な条件は出典を確認してください。",
-      "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5reDZiMTBRU2p5V19ETGVjaTNIVThqaXhfeVdGOHVLc28wNl9UVkVRUVVXQmdSYkw3OUdUSlFNNEJkS2JsZThaSHFPSlFlWnoxdlZpbVhQQkZBak8xUEVrS204OA?oc=5",
-      "source_kind": "press_search",
-      "publisher": "時事ドットコム",
-      "publisher_domain": "www.jiji.com",
-      "language": "ja",
-      "sources": [
-        {
-          "name": "時事ドットコム",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5reDZiMTBRU2p5V19ETGVjaTNIVThqaXhfeVdGOHVLc28wNl9UVkVRUVVXQmdSYkw3OUdUSlFNNEJkS2JsZThaSHFPSlFlWnoxdlZpbVhQQkZBak8xUEVrS204OA?oc=5"
-        }
-      ],
-      "quality": "fixed_learning",
-      "age_label": "24時間以内",
-      "read": 3,
-      "icon": "🌍",
-      "tone": "amber",
-      "selection_reason": "金利・為替・景気を通じて投資と生活に関わる",
-      "learning_topic": "世界経済・国際情勢のニュース",
-      "learning_authored_on": "2026-10-22",
-      "sections": [
-        [
-          "今回の取得範囲",
-          "時事ドットコムが配信した見出し・リンク・公開日時（2026-12-07 17:55 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
-        ],
-        [
-          "基礎知識｜世界経済・国際情勢のニュース（一般論）",
-          "海外の出来事は、貿易、原材料価格、輸送費、為替などを通じて日本にも影響することがあります。ただし、遠くの出来事がすべて日本企業に同じ影響を与えるわけではありません。"
-        ],
-        [
-          "生活や投資とのつながり（一般論）",
-          "例えば原材料価格の上昇は、資源を買う側には負担、売る側には収益機会になる場合があります。消費者向け価格に転嫁できるか、契約がいつ見直されるかによって、影響の大きさと時期が変わります。"
-        ],
-        [
-          "元記事で確認したいこと",
-          "元記事で①発表主体と当事者、②実施済みか交渉中か、③対象国・品目・期間、④別の当事者の説明、⑤一次資料の有無を確認します。一方の政府の発表だけで状況全体を断定しません。"
-        ],
-        [
-          "解説の位置づけ",
-          "この解説はあらかじめ用意した学習ノートを見出しの語句に応じて選んだものです。今回のニュース固有の原因・影響を分析したものではありません。自動分類が合わないときは、元記事を優先してください。"
-        ]
-      ],
-      "glossary": [
-        [
-          "関税",
-          "国境を越えて輸入される商品などに課される税。"
-        ]
-      ],
-      "learning_sources": [
-        {
-          "name": "財務省：公式情報",
-          "url": "https://www.mof.go.jp/"
-        }
-      ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "c5f438a35526ac7b4d94",
@@ -959,7 +827,7 @@
           "url": "https://www.mof.go.jp/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "80c9a3ff2531b9d1f816",
@@ -1024,6 +892,134 @@
         }
       ],
       "new_since_last": false
+    },
+    {
+      "id": "e4e74c399ed136dc1990",
+      "cat": "AI・産業",
+      "tag": "報道見出し",
+      "date": "12/08",
+      "published_at": "2026-12-08T15:07+09:00",
+      "date_precision": "minute",
+      "title": "産総研に半導体設計拠点＝企業や大学、割安に利用―経産省",
+      "lead": "報道機関の見出しです。本文・正確な条件は出典を確認してください。",
+      "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAzc2JsYXpRQ01DY1p1dmJFVUJ6VkRQNXhKUGNYR0toVnFLMjlBcnRUUTJKcm8tR25HVHpRNkFOUWhBQmlXVFpZek1DRWQySW8wazFTcg?oc=5",
+      "source_kind": "press_search",
+      "publisher": "時事通信ニュース",
+      "publisher_domain": "sp.m.jiji.com",
+      "language": "ja",
+      "sources": [
+        {
+          "name": "時事通信ニュース",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAzc2JsYXpRQ01DY1p1dmJFVUJ6VkRQNXhKUGNYR0toVnFLMjlBcnRUUTJKcm8tR25HVHpRNkFOUWhBQmlXVFpZek1DRWQySW8wazFTcg?oc=5"
+        }
+      ],
+      "quality": "fixed_learning",
+      "age_label": "24時間以内",
+      "read": 3,
+      "icon": "💻",
+      "tone": "slate",
+      "selection_reason": "日本株と成長産業の変化を追う",
+      "learning_topic": "AI・産業のニュース",
+      "learning_authored_on": "2026-10-22",
+      "sections": [
+        [
+          "今回の取得範囲",
+          "時事通信ニュースが配信した見出し・リンク・公開日時（2026-12-08 15:07 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
+        ],
+        [
+          "基礎知識｜AI・産業のニュース（一般論）",
+          "技術の発表、実証実験、受注、生産開始、売上計上は、それぞれ異なる段階です。大きな投資額が発表されても、全額の支出や将来の利益が確定したとは限りません。"
+        ],
+        [
+          "生活や投資とのつながり（一般論）",
+          "一般に設備投資は、装置や建設などの需要につながる一方、投資する企業には資金負担が生じます。産業全体への追い風と、個々の企業が利益を得られるかは別に評価します。"
+        ],
+        [
+          "元記事で確認したいこと",
+          "元記事で①決定済みと検討中の区別、②投資総額と初期投資額、③稼働予定と受注、④電力・人材・供給網の制約、⑤収益化の見通しを確認します。"
+        ],
+        [
+          "解説の位置づけ",
+          "この解説はあらかじめ用意した学習ノートを見出しの語句に応じて選んだものです。今回のニュース固有の原因・影響を分析したものではありません。自動分類が合わないときは、元記事を優先してください。"
+        ]
+      ],
+      "glossary": [
+        [
+          "設備投資",
+          "将来の事業のため工場・機械・システムなどに資金を使うこと。"
+        ]
+      ],
+      "learning_sources": [
+        {
+          "name": "経済産業省：公式情報",
+          "url": "https://www.meti.go.jp/"
+        }
+      ],
+      "new_since_last": true
+    },
+    {
+      "id": "5595b86b68a5814ca165",
+      "cat": "AI・産業",
+      "tag": "報道見出し",
+      "date": "12/08",
+      "published_at": "2026-12-08T17:18+09:00",
+      "date_precision": "minute",
+      "title": "韓国株の目標水準、JPモルガンが42%引き下げ－AI投資懸念で姿勢を転換、KOSPI予想7200に",
+      "lead": "報道機関の見出しです。本文・正確な条件は出典を確認してください。",
+      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNX2ZPLWY3cWl3SlozOE4welJ3VVZLR1lfTVZZVVJDeEoybHlTX3A5VTBHYlBTYlI4V0VVVHVqMFNfRlkzYmNJamoyby0tX2cyMkNJT1o3bnBSTkRZU3B0QnFVWFh0SXBpSFpPOUtGV3dMNHl1UWdZY2ZyMkJQZXQ0T1NzcDE3dlpsRkk5WDV3?oc=5",
+      "source_kind": "press_search",
+      "publisher": "Bloomberg.com",
+      "publisher_domain": "www.bloomberg.com",
+      "language": "ja",
+      "sources": [
+        {
+          "name": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNX2ZPLWY3cWl3SlozOE4welJ3VVZLR1lfTVZZVVJDeEoybHlTX3A5VTBHYlBTYlI4V0VVVHVqMFNfRlkzYmNJamoyby0tX2cyMkNJT1o3bnBSTkRZU3B0QnFVWFh0SXBpSFpPOUtGV3dMNHl1UWdZY2ZyMkJQZXQ0T1NzcDE3dlpsRkk5WDV3?oc=5"
+        }
+      ],
+      "quality": "fixed_learning",
+      "age_label": "24時間以内",
+      "read": 3,
+      "icon": "💻",
+      "tone": "slate",
+      "selection_reason": "日本株と成長産業の変化を追う",
+      "learning_topic": "AI・産業のニュース",
+      "learning_authored_on": "2026-10-22",
+      "sections": [
+        [
+          "今回の取得範囲",
+          "Bloomberg.comが配信した見出し・リンク・公開日時（2026-12-08 17:18 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
+        ],
+        [
+          "基礎知識｜AI・産業のニュース（一般論）",
+          "技術の発表、実証実験、受注、生産開始、売上計上は、それぞれ異なる段階です。大きな投資額が発表されても、全額の支出や将来の利益が確定したとは限りません。"
+        ],
+        [
+          "生活や投資とのつながり（一般論）",
+          "一般に設備投資は、装置や建設などの需要につながる一方、投資する企業には資金負担が生じます。産業全体への追い風と、個々の企業が利益を得られるかは別に評価します。"
+        ],
+        [
+          "元記事で確認したいこと",
+          "元記事で①決定済みと検討中の区別、②投資総額と初期投資額、③稼働予定と受注、④電力・人材・供給網の制約、⑤収益化の見通しを確認します。"
+        ],
+        [
+          "解説の位置づけ",
+          "この解説はあらかじめ用意した学習ノートを見出しの語句に応じて選んだものです。今回のニュース固有の原因・影響を分析したものではありません。自動分類が合わないときは、元記事を優先してください。"
+        ]
+      ],
+      "glossary": [
+        [
+          "設備投資",
+          "将来の事業のため工場・機械・システムなどに資金を使うこと。"
+        ]
+      ],
+      "learning_sources": [
+        {
+          "name": "経済産業省：公式情報",
+          "url": "https://www.meti.go.jp/"
+        }
+      ],
+      "new_since_last": true
     }
   ],
   "markets": [],
@@ -1040,7 +1036,7 @@
       "name": "日本銀行",
       "kind": "primary",
       "ok": true,
-      "eligible": 14,
+      "eligible": 15,
       "dropped": {
         "out_of_time_window": 46
       }
@@ -1049,9 +1045,9 @@
       "name": "財務省",
       "kind": "primary",
       "ok": true,
-      "eligible": 48,
+      "eligible": 49,
       "dropped": {
-        "out_of_time_window": 52
+        "out_of_time_window": 51
       }
     },
     {
@@ -1098,16 +1094,16 @@
       "name": "報道見出し検索：日本経済",
       "kind": "press_search",
       "ok": true,
-      "eligible": 29,
+      "eligible": 35,
       "dropped": {
-        "publisher_not_allowed": 71
+        "publisher_not_allowed": 65
       }
     },
     {
       "name": "報道見出し検索：世界経済",
       "kind": "press_search",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "dropped": {
         "publisher_not_allowed": 48
       }
@@ -1116,36 +1112,36 @@
       "name": "報道見出し検索：金融政策",
       "kind": "press_search",
       "ok": true,
-      "eligible": 20,
+      "eligible": 18,
       "dropped": {
-        "publisher_not_allowed": 80
+        "publisher_not_allowed": 82
       }
     },
     {
       "name": "報道見出し検索：政治・地方自治",
       "kind": "press_search",
       "ok": true,
-      "eligible": 9,
+      "eligible": 10,
       "dropped": {
-        "publisher_not_allowed": 91
+        "publisher_not_allowed": 90
       }
     },
     {
       "name": "報道見出し検索：国際情勢",
       "kind": "press_search",
       "ok": true,
-      "eligible": 23,
+      "eligible": 22,
       "dropped": {
-        "publisher_not_allowed": 77
+        "publisher_not_allowed": 78
       }
     },
     {
       "name": "報道見出し検索：AI・産業",
       "kind": "press_search",
       "ok": true,
-      "eligible": 13,
+      "eligible": 18,
       "dropped": {
-        "publisher_not_allowed": 86,
+        "publisher_not_allowed": 81,
         "missing_title_or_date": 1
       }
     },
@@ -1173,16 +1169,16 @@
       "ok": true,
       "eligible": 3,
       "dropped": {
-        "publisher_not_allowed": 46
+        "publisher_not_allowed": 47
       }
     },
     {
       "name": "報道見出し検索：重大な社会動向",
       "kind": "press_search",
       "ok": true,
-      "eligible": 2,
+      "eligible": 1,
       "dropped": {
-        "publisher_not_allowed": 51
+        "publisher_not_allowed": 52
       }
     }
   ]
