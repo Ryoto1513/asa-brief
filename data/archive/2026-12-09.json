@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T15:58:24+09:00",
+  "generated_at": "2026-12-09T16:56:29+09:00",
   "edition_date": "2026-12-09",
   "status": "live",
   "editorial_mode": "curated_with_editorial_library",
@@ -139,7 +139,7 @@
           "url": "https://www.boj.or.jp/mopo/outline/index.htm"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "a7788ed5cf19a0bc7387",
@@ -211,7 +211,7 @@
           "url": "https://www.boj.or.jp/mopo/outline/index.htm"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "1bbdf033a6d34029df52",
@@ -275,7 +275,7 @@
           "url": "https://www.stat.go.jp/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "3ab446bdb37b9766a6e3",
@@ -407,7 +407,7 @@
           "url": "https://www.fsa.go.jp/policy/nisa2/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "13fb2522bd8a2ad48de9",
@@ -623,7 +623,7 @@
           "url": "https://www.boj.or.jp/mopo/outline/index.htm"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "77009637ebd2f6be0e37",
@@ -695,7 +695,7 @@
           "url": "https://www.boj.or.jp/mopo/outline/index.htm"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "c5f438a35526ac7b4d94",
@@ -718,7 +718,7 @@
         }
       ],
       "quality": "fixed_learning",
-      "age_label": "24時間以内",
+      "age_label": "48時間以内",
       "read": 3,
       "icon": "🌍",
       "tone": "amber",
@@ -827,7 +827,7 @@
           "url": "https://www.soumu.go.jp/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "80c9a3ff2531b9d1f816",
@@ -894,23 +894,23 @@
       "new_since_last": false
     },
     {
-      "id": "78cdd196ff4d0c7ba68e",
+      "id": "7347f4184765d1ad74fe",
       "cat": "AI・産業",
       "tag": "報道見出し",
       "date": "12/09",
-      "published_at": "2026-12-09T15:30+09:00",
+      "published_at": "2026-12-09T16:17+09:00",
       "date_precision": "minute",
-      "title": "半導体展示会「セミコン」50回目 AI特需いつまで、日本の勝機は [AIの時代]",
+      "title": "株価 値下がり 半導体関連中心に売り注文",
       "lead": "報道機関の見出しです。本文・正確な条件は出典を確認してください。",
-      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XUF8wZDkxWnR1RndCWHlST3hwXzFWWXNJdm5vbXBxRTJBQS1rWGpmR181cVFTc05Hc1hmY2FsOWNrZHc0dzdmOG9pbHhuNWFfWXZ0MHNxSXk3eExzWGdpWTlaX1lNWWM?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01bHhyNzJMT1dOTnNnZy1RMjRTZmhZc2ZRNmtPek1zVFB3WHVyYmJ1UUVqU3JMYXFPR0xVLUF2aHl0ZFAybWhKcmlObzFia1U2TjBuY0xuQWdBeFVnVWRV?oc=5",
       "source_kind": "press_search",
-      "publisher": "朝日新聞",
-      "publisher_domain": "www.asahi.com",
+      "publisher": "NHKニュース",
+      "publisher_domain": "news.web.nhk",
       "language": "ja",
       "sources": [
         {
-          "name": "朝日新聞",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XUF8wZDkxWnR1RndCWHlST3hwXzFWWXNJdm5vbXBxRTJBQS1rWGpmR181cVFTc05Hc1hmY2FsOWNrZHc0dzdmOG9pbHhuNWFfWXZ0MHNxSXk3eExzWGdpWTlaX1lNWWM?oc=5"
+          "name": "NHKニュース",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01bHhyNzJMT1dOTnNnZy1RMjRTZmhZc2ZRNmtPek1zVFB3WHVyYmJ1UUVqU3JMYXFPR0xVLUF2aHl0ZFAybWhKcmlObzFia1U2TjBuY0xuQWdBeFVnVWRV?oc=5"
         }
       ],
       "quality": "fixed_learning",
@@ -919,24 +919,24 @@
       "icon": "💻",
       "tone": "slate",
       "selection_reason": "日本株と成長産業の変化を追う",
-      "learning_topic": "AI・産業のニュース",
+      "learning_topic": "決算・日本株のニュース",
       "learning_authored_on": "2026-10-22",
       "sections": [
         [
           "今回の取得範囲",
-          "朝日新聞が配信した見出し・リンク・公開日時（2026-12-09 15:30 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
+          "NHKニュースが配信した見出し・リンク・公開日時（2026-12-09 16:17 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
         ],
         [
-          "基礎知識｜AI・産業のニュース（一般論）",
-          "技術の発表、実証実験、受注、生産開始、売上計上は、それぞれ異なる段階です。大きな投資額が発表されても、全額の支出や将来の利益が確定したとは限りません。"
+          "基礎知識｜決算・日本株のニュース（一般論）",
+          "売上は商品やサービスを販売して得た収入、利益はそこから費用を差し引いた結果です。売上が増えていても、原材料費や人件費がそれ以上に増えると利益は減る場合があります。"
         ],
         [
           "生活や投資とのつながり（一般論）",
-          "一般に設備投資は、装置や建設などの需要につながる一方、投資する企業には資金負担が生じます。産業全体への追い風と、個々の企業が利益を得られるかは別に評価します。"
+          "株価は足元の業績だけでなく、将来の期待や金利にも左右されます。好決算でも事前の期待を下回れば値下がりする場合があります。「利益が増えた」ことと「今の株価が割安」なことは別です。"
         ],
         [
           "元記事で確認したいこと",
-          "元記事で①決定済みと検討中の区別、②投資総額と初期投資額、③稼働予定と受注、④電力・人材・供給網の制約、⑤収益化の見通しを確認します。"
+          "企業のIR資料で①対象期間、②前年との比較、③営業利益と一時的な損益、④会社の通期予想、⑤売上を現金として回収できているかを確認します。銘柄の購入推奨ではありません。"
         ],
         [
           "解説の位置づけ",
@@ -945,36 +945,40 @@
       ],
       "glossary": [
         [
-          "設備投資",
-          "将来の事業のため工場・機械・システムなどに資金を使うこと。"
+          "営業利益",
+          "本業の収益力を考える際に使われる利益指標。"
+        ],
+        [
+          "IR",
+          "企業が投資家に向けて行う情報開示や説明。"
         ]
       ],
       "learning_sources": [
         {
-          "name": "経済産業省：公式情報",
-          "url": "https://www.meti.go.jp/"
+          "name": "金融庁：NISAの情報",
+          "url": "https://www.fsa.go.jp/policy/nisa2/"
         }
       ],
       "new_since_last": true
     },
     {
-      "id": "945028b1577abc31c629",
+      "id": "e31a05fd6239585be784",
       "cat": "AI・産業",
       "tag": "報道見出し",
       "date": "12/09",
-      "published_at": "2026-12-09T13:45+09:00",
+      "published_at": "2026-12-09T16:08+09:00",
       "date_precision": "minute",
-      "title": "米下院、国防法案審議へ 中国車禁止・対中ＡＩ半導体規制強化",
+      "title": "工作機械受注11月46%増 AI特需の陰で航空向け伸長、「半導体超え」も",
       "lead": "報道機関の見出しです。本文・正確な条件は出典を確認してください。",
-      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUkZndFUwb3RnUS0yTHlJSk9VbFE3YWMyWWhBQW1ZRXdjR2tLcGVvc0ZmbE50RjhhYU9kZVZ4MFpPblM4U2hzYlhtTXEwejRSSHRySzRsYjNETDNGd3JjVmh0MzhFbmJwMHZoM0t3eVduaUdBZFVuTHM5ZHBXOGJYVHdpQ21HN2s?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PSXlTSHVhYWdRNXFRcWt0VGJxaDBBaDdMNlduT2E2T1NVRk5mNjN2OWUzQk9qRFpWT0NkUXRDVUh0X2VLSGVMck1YV0JBUHYzeS1qWndNazhodEF3WlRGaTM3dDhaZTRXTTBjYw?oc=5",
       "source_kind": "press_search",
-      "publisher": "Reuters",
-      "publisher_domain": "www.reuters.com",
+      "publisher": "日本経済新聞",
+      "publisher_domain": "www.nikkei.com",
       "language": "ja",
       "sources": [
         {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUkZndFUwb3RnUS0yTHlJSk9VbFE3YWMyWWhBQW1ZRXdjR2tLcGVvc0ZmbE50RjhhYU9kZVZ4MFpPblM4U2hzYlhtTXEwejRSSHRySzRsYjNETDNGd3JjVmh0MzhFbmJwMHZoM0t3eVduaUdBZFVuTHM5ZHBXOGJYVHdpQ21HN2s?oc=5"
+          "name": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PSXlTSHVhYWdRNXFRcWt0VGJxaDBBaDdMNlduT2E2T1NVRk5mNjN2OWUzQk9qRFpWT0NkUXRDVUh0X2VLSGVMck1YV0JBUHYzeS1qWndNazhodEF3WlRGaTM3dDhaZTRXTTBjYw?oc=5"
         }
       ],
       "quality": "fixed_learning",
@@ -988,7 +992,7 @@
       "sections": [
         [
           "今回の取得範囲",
-          "Reutersが配信した見出し・リンク・公開日時（2026-12-09 13:45 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
+          "日本経済新聞が配信した見出し・リンク・公開日時（2026-12-09 16:08 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
         ],
         [
           "基礎知識｜AI・産業のニュース（一般論）",
@@ -1038,7 +1042,7 @@
       "ok": true,
       "eligible": 13,
       "dropped": {
-        "out_of_time_window": 49
+        "out_of_time_window": 48
       }
     },
     {
@@ -1094,9 +1098,9 @@
       "name": "報道見出し検索：日本経済",
       "kind": "press_search",
       "ok": true,
-      "eligible": 35,
+      "eligible": 36,
       "dropped": {
-        "publisher_not_allowed": 65
+        "publisher_not_allowed": 64
       }
     },
     {
@@ -1105,44 +1109,44 @@
       "ok": true,
       "eligible": 2,
       "dropped": {
-        "publisher_not_allowed": 46
+        "publisher_not_allowed": 45
       }
     },
     {
       "name": "報道見出し検索：金融政策",
       "kind": "press_search",
       "ok": true,
-      "eligible": 22,
+      "eligible": 20,
       "dropped": {
         "missing_title_or_date": 1,
-        "publisher_not_allowed": 77
+        "publisher_not_allowed": 79
       }
     },
     {
       "name": "報道見出し検索：政治・地方自治",
       "kind": "press_search",
       "ok": true,
-      "eligible": 13,
+      "eligible": 10,
       "dropped": {
-        "publisher_not_allowed": 87
+        "publisher_not_allowed": 90
       }
     },
     {
       "name": "報道見出し検索：国際情勢",
       "kind": "press_search",
       "ok": true,
-      "eligible": 26,
+      "eligible": 21,
       "dropped": {
-        "publisher_not_allowed": 74
+        "publisher_not_allowed": 79
       }
     },
     {
       "name": "報道見出し検索：AI・産業",
       "kind": "press_search",
       "ok": true,
-      "eligible": 19,
+      "eligible": 20,
       "dropped": {
-        "publisher_not_allowed": 81
+        "publisher_not_allowed": 80
       }
     },
     {
@@ -1169,7 +1173,7 @@
       "ok": true,
       "eligible": 5,
       "dropped": {
-        "publisher_not_allowed": 57
+        "publisher_not_allowed": 58
       }
     },
     {
@@ -1178,7 +1182,7 @@
       "ok": true,
       "eligible": 2,
       "dropped": {
-        "publisher_not_allowed": 39
+        "publisher_not_allowed": 38
       }
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "attempted_at": "2026-12-09T15:58:24+09:00",
+  "attempted_at": "2026-12-09T16:56:29+09:00",
   "feeds_total": 17,
   "feeds_ok": 16,
   "feeds": [
@@ -9,7 +9,7 @@
       "ok": true,
       "eligible": 13,
       "dropped": {
-        "out_of_time_window": 49
+        "out_of_time_window": 48
       }
     },
     {
@@ -65,9 +65,9 @@
       "name": "報道見出し検索：日本経済",
       "kind": "press_search",
       "ok": true,
-      "eligible": 35,
+      "eligible": 36,
       "dropped": {
-        "publisher_not_allowed": 65
+        "publisher_not_allowed": 64
       }
     },
     {
@@ -76,44 +76,44 @@
       "ok": true,
       "eligible": 2,
       "dropped": {
-        "publisher_not_allowed": 46
+        "publisher_not_allowed": 45
       }
     },
     {
       "name": "報道見出し検索：金融政策",
       "kind": "press_search",
       "ok": true,
-      "eligible": 22,
+      "eligible": 20,
       "dropped": {
         "missing_title_or_date": 1,
-        "publisher_not_allowed": 77
+        "publisher_not_allowed": 79
       }
     },
     {
       "name": "報道見出し検索：政治・地方自治",
       "kind": "press_search",
       "ok": true,
-      "eligible": 13,
+      "eligible": 10,
       "dropped": {
-        "publisher_not_allowed": 87
+        "publisher_not_allowed": 90
       }
     },
     {
       "name": "報道見出し検索：国際情勢",
       "kind": "press_search",
       "ok": true,
-      "eligible": 26,
+      "eligible": 21,
       "dropped": {
-        "publisher_not_allowed": 74
+        "publisher_not_allowed": 79
       }
     },
     {
       "name": "報道見出し検索：AI・産業",
       "kind": "press_search",
       "ok": true,
-      "eligible": 19,
+      "eligible": 20,
       "dropped": {
-        "publisher_not_allowed": 81
+        "publisher_not_allowed": 80
       }
     },
     {
@@ -140,7 +140,7 @@
       "ok": true,
       "eligible": 5,
       "dropped": {
-        "publisher_not_allowed": 57
+        "publisher_not_allowed": 58
       }
     },
     {
@@ -149,7 +149,7 @@
       "ok": true,
       "eligible": 2,
       "dropped": {
-        "publisher_not_allowed": 39
+        "publisher_not_allowed": 38
       }
     }
   ],
