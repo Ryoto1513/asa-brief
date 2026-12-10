@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T19:39:23+09:00",
+  "generated_at": "2026-12-10T20:33:54+09:00",
   "edition_date": "2026-12-10",
   "status": "live",
   "editorial_mode": "curated_with_editorial_library",
@@ -143,7 +143,7 @@
           "url": "https://www.jpcert.or.jp/at/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "a0151251d9953184545c",
@@ -215,7 +215,7 @@
           "url": "https://www.jpcert.or.jp/at/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "d75a51a1353a6878e54e",
@@ -287,7 +287,7 @@
           "url": "https://www.boj.or.jp/mopo/outline/index.htm"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "449f5f7af77acb8374e4",
@@ -359,7 +359,7 @@
           "url": "https://www.boj.or.jp/mopo/outline/index.htm"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "a49e958bbabb85232ea5",
@@ -435,7 +435,7 @@
           "url": "https://www.boj.or.jp/mopo/outline/index.htm"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "c52edf4fa2f99871dcf0",
@@ -511,7 +511,7 @@
           "url": "https://www.boj.or.jp/mopo/outline/index.htm"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "f14fb9eb6858964916d2",
@@ -647,7 +647,7 @@
           "url": "https://www.fsa.go.jp/policy/nisa2/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "1bbdf033a6d34029df52",
@@ -783,7 +783,7 @@
           "url": "https://www.boj.or.jp/mopo/outline/index.htm"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "064d21f55302c616a5ae",
@@ -847,7 +847,7 @@
           "url": "https://www.mof.go.jp/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "094328a7611a23d43e57",
@@ -911,7 +911,7 @@
           "url": "https://www.fsa.go.jp/policy/nisa2/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "304a9d88b8b8c3a272e1",
@@ -975,7 +975,7 @@
           "url": "https://www.fsa.go.jp/policy/nisa2/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "6b562a8860420fcd07be",
@@ -1039,7 +1039,7 @@
           "url": "https://www.fsa.go.jp/policy/nisa2/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     }
   ],
   "markets": [],
@@ -1114,9 +1114,9 @@
       "name": "報道見出し検索：日本経済",
       "kind": "press_search",
       "ok": true,
-      "eligible": 35,
+      "eligible": 37,
       "dropped": {
-        "publisher_not_allowed": 65
+        "publisher_not_allowed": 63
       }
     },
     {
@@ -1125,16 +1125,16 @@
       "ok": true,
       "eligible": 0,
       "dropped": {
-        "publisher_not_allowed": 38
+        "publisher_not_allowed": 40
       }
     },
     {
       "name": "報道見出し検索：金融政策",
       "kind": "press_search",
       "ok": true,
-      "eligible": 40,
+      "eligible": 39,
       "dropped": {
-        "publisher_not_allowed": 60
+        "publisher_not_allowed": 61
       }
     },
     {
@@ -1150,18 +1150,18 @@
       "name": "報道見出し検索：国際情勢",
       "kind": "press_search",
       "ok": true,
-      "eligible": 15,
+      "eligible": 14,
       "dropped": {
-        "publisher_not_allowed": 85
+        "publisher_not_allowed": 86
       }
     },
     {
       "name": "報道見出し検索：AI・産業",
       "kind": "press_search",
       "ok": true,
-      "eligible": 19,
+      "eligible": 20,
       "dropped": {
-        "publisher_not_allowed": 81
+        "publisher_not_allowed": 80
       }
     },
     {
@@ -1195,9 +1195,9 @@
       "name": "報道見出し検索：重大な社会動向",
       "kind": "press_search",
       "ok": true,
-      "eligible": 2,
+      "eligible": 1,
       "dropped": {
-        "publisher_not_allowed": 36
+        "publisher_not_allowed": 35
       }
     }
   ]
