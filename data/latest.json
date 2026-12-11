@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T20:33:54+09:00",
-  "edition_date": "2026-12-10",
+  "generated_at": "2026-12-11T20:41:28+09:00",
+  "edition_date": "2026-12-11",
   "status": "live",
   "editorial_mode": "curated_with_editorial_library",
   "articles": [
@@ -74,13 +74,13 @@
       "new_since_last": false
     },
     {
-      "id": "5838bec1ee7713fa127d",
+      "id": "66d66d20587de3b3070e",
       "cat": "セキュリティ",
       "tag": "報道見出し",
       "date": "12/10",
       "published_at": "2026-12-10T17:34+09:00",
       "date_precision": "minute",
-      "title": "Windowsのサーバー向けソフトに脆弱性 日米の政府機関、悪用確認",
+      "title": "Windowsのサーバー向けソフトに脆弱性 日米の政府機関、被害確認",
       "lead": "報道機関の見出しです。本文・正確な条件は出典を確認してください。",
       "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jaVNpVndBUXVpMjBDY0VkWDRVMjF6UHpUS2NfUWdmVGlwYU9DdU40bTBpT3lfZ1hNYjFYQVlud1hldk9KeTRLdm5kZ0N6NURGUWVVdlBFbzRwWGxRZDYtUUNYMDZORnp1QkhkTA?oc=5",
       "source_kind": "press_search",
@@ -94,7 +94,7 @@
         }
       ],
       "quality": "fixed_learning",
-      "age_label": "24時間以内",
+      "age_label": "48時間以内",
       "read": 3,
       "icon": "📰",
       "tone": "slate",
@@ -143,7 +143,7 @@
           "url": "https://www.jpcert.or.jp/at/"
         }
       ],
-      "new_since_last": false
+      "new_since_last": true
     },
     {
       "id": "a0151251d9953184545c",
@@ -166,7 +166,7 @@
         }
       ],
       "quality": "fixed_learning",
-      "age_label": "24時間以内",
+      "age_label": "48時間以内",
       "read": 3,
       "icon": "📰",
       "tone": "slate",
@@ -218,13 +218,77 @@
       "new_since_last": false
     },
     {
-      "id": "d75a51a1353a6878e54e",
+      "id": "843cc207970196b52d15",
+      "cat": "セキュリティ",
+      "tag": "報道見出し",
+      "date": "12/09",
+      "published_at": "2026-12-09T22:41+09:00",
+      "date_precision": "minute",
+      "title": "緊急総点検 例外なき標的の時代、AIサイバー攻撃防衛策12項目",
+      "lead": "報道機関の見出しです。本文・正確な条件は出典を確認してください。",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02VUFxWms2dVVKdG45SHRyTldJZ0RXdFJJaWxJRk5ZXzhrLWZLd0NZNENId2pLTDIweTFKNnFOYWo0NjVVRnU1cnJIanZhWGdCTVdDS0pwUE83d1RJdFNn?oc=5",
+      "source_kind": "press_search",
+      "publisher": "日経クロステック",
+      "publisher_domain": "xtech.nikkei.com",
+      "language": "ja",
+      "sources": [
+        {
+          "name": "日経クロステック",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02VUFxWms2dVVKdG45SHRyTldJZ0RXdFJJaWxJRk5ZXzhrLWZLd0NZNENId2pLTDIweTFKNnFOYWo0NjVVRnU1cnJIanZhWGdCTVdDS0pwUE83d1RJdFNn?oc=5"
+        }
+      ],
+      "quality": "fixed_learning",
+      "age_label": "48時間以内",
+      "read": 3,
+      "icon": "📰",
+      "tone": "slate",
+      "selection_reason": "利用サービスや開発環境の安全に関わる重要情報",
+      "learning_topic": "AI・産業のニュース",
+      "learning_authored_on": "2026-10-22",
+      "sections": [
+        [
+          "今回の取得範囲",
+          "日経クロステックが配信した見出し・リンク・公開日時（2026-12-09 22:41 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
+        ],
+        [
+          "基礎知識｜AI・産業のニュース（一般論）",
+          "技術の発表、実証実験、受注、生産開始、売上計上は、それぞれ異なる段階です。大きな投資額が発表されても、全額の支出や将来の利益が確定したとは限りません。"
+        ],
+        [
+          "生活や投資とのつながり（一般論）",
+          "一般に設備投資は、装置や建設などの需要につながる一方、投資する企業には資金負担が生じます。産業全体への追い風と、個々の企業が利益を得られるかは別に評価します。"
+        ],
+        [
+          "元記事で確認したいこと",
+          "元記事で①決定済みと検討中の区別、②投資総額と初期投資額、③稼働予定と受注、④電力・人材・供給網の制約、⑤収益化の見通しを確認します。"
+        ],
+        [
+          "解説の位置づけ",
+          "この解説はあらかじめ用意した学習ノートを見出しの語句に応じて選んだものです。今回のニュース固有の原因・影響を分析したものではありません。自動分類が合わないときは、元記事を優先してください。"
+        ]
+      ],
+      "glossary": [
+        [
+          "設備投資",
+          "将来の事業のため工場・機械・システムなどに資金を使うこと。"
+        ]
+      ],
+      "learning_sources": [
+        {
+          "name": "経済産業省：公式情報",
+          "url": "https://www.meti.go.jp/"
+        }
+      ],
+      "new_since_last": true
+    },
+    {
+      "id": "6a7c472d53ac44b63b34",
       "cat": "日本経済",
       "tag": "公式発表",
-      "date": "12/10",
-      "published_at": "2026-12-10T09:30+09:00",
+      "date": "12/11",
+      "published_at": "2026-12-11T09:30+09:00",
       "date_precision": "minute",
-      "title": "国債金利情報(令和8年12月9日)",
+      "title": "国債金利情報(令和8年12月10日)",
       "lead": "公式配信の見出しです。本文・正確な条件は出典を確認してください。",
       "source_url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
       "source_kind": "primary",
@@ -248,7 +312,7 @@
       "sections": [
         [
           "今回の取得範囲",
-          "財務省が配信した見出し・リンク・公開日時（2026-12-10 09:30 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
+          "財務省が配信した見出し・リンク・公開日時（2026-12-11 09:30 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
         ],
         [
           "基礎知識｜金利のニュース（一般論）",
@@ -287,7 +351,203 @@
           "url": "https://www.boj.or.jp/mopo/outline/index.htm"
         }
       ],
-      "new_since_last": false
+      "new_since_last": true
+    },
+    {
+      "id": "4c123469658ebd681489",
+      "cat": "社会・重要",
+      "tag": "報道見出し",
+      "date": "12/11",
+      "published_at": "2026-12-11T15:47+09:00",
+      "date_precision": "minute",
+      "title": "中国移民死亡、社会に衝撃 SNSで論争、大規模デモも",
+      "lead": "報道機関の見出しです。本文・正確な条件は出典を確認してください。",
+      "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tWjc0U0lfSkRGTzVYZnVVaVRqZFJ6QmIwdHlfQnlRTWx0WXkyYlBxcC14LVQwVzhPQ0w3LUtHN3ZFSlhQUzRlX1J0TQ?oc=5",
+      "source_kind": "press_search",
+      "publisher": "47NEWS",
+      "publisher_domain": "www.47news.jp",
+      "language": "ja",
+      "sources": [
+        {
+          "name": "47NEWS",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tWjc0U0lfSkRGTzVYZnVVaVRqZFJ6QmIwdHlfQnlRTWx0WXkyYlBxcC14LVQwVzhPQ0w3LUtHN3ZFSlhQUzRlX1J0TQ?oc=5"
+        }
+      ],
+      "quality": "fixed_learning",
+      "age_label": "24時間以内",
+      "read": 3,
+      "icon": "🌍",
+      "tone": "amber",
+      "selection_reason": "社会への影響が大きく、知っておきたい動き",
+      "learning_topic": "ニュースの読み方",
+      "learning_authored_on": "2026-10-22",
+      "sections": [
+        [
+          "今回の取得範囲",
+          "47NEWSが配信した見出し・リンク・公開日時（2026-12-11 15:47 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
+        ],
+        [
+          "基礎知識｜ニュースの読み方（一般論）",
+          "最初に、誰が・いつ・何を発表したのかを確認します。ニュースの公開日と、出来事が起きた日や統計の対象月は違う場合があります。見出しだけで詳細を断定しないようにしましょう。"
+        ],
+        [
+          "生活や投資とのつながり（一般論）",
+          "事実、発表者の見通し、記者の解説は別の情報です。将来の影響は「どの条件が成り立てば、誰に、どの経路で影響するか」と分けて読むと、断定や思い込みを避けやすくなります。"
+        ],
+        [
+          "元記事で確認したいこと",
+          "①元記事と一次資料を開く、②対象期間と比較相手を確認する、③計画と決定を区別する、④異なる立場の説明を比べる、⑤不明点は不明のまま残す、の順に確認しましょう。"
+        ],
+        [
+          "解説の位置づけ",
+          "この解説はあらかじめ用意した学習ノートを見出しの語句に応じて選んだものです。今回のニュース固有の原因・影響を分析したものではありません。自動分類が合わないときは、元記事を優先してください。"
+        ]
+      ],
+      "glossary": [
+        [
+          "一次情報",
+          "当事者や統計作成機関などが直接公表する情報。正しさや中立性の無条件の保証ではありません。"
+        ]
+      ],
+      "learning_sources": [
+        {
+          "name": "総務省統計局：公式情報",
+          "url": "https://www.stat.go.jp/"
+        }
+      ],
+      "new_since_last": true
+    },
+    {
+      "id": "d2b87ac6485121aae3ef",
+      "cat": "社会・重要",
+      "tag": "報道見出し",
+      "date": "12/10",
+      "published_at": "2026-12-10T22:24+09:00",
+      "date_precision": "minute",
+      "title": "国家安全保障戦略の記述案、非核三原則の「例外」明確化…緊急事態に限り「厳正に決断」",
+      "lead": "報道機関の見出しです。本文・正確な条件は出典を確認してください。",
+      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1vOGJzN2J3a2h3cFFEcElpaDJyQ25jOWFkOVNOczNWRTZwQW9WeEJEd3ptQ19OODVTazVZd0lHcjdsdjdMbmpXMkhld2szY3BOalFBa0VRanliN2dTOWdZdHhJLW45QQ?oc=5",
+      "source_kind": "press_search",
+      "publisher": "読売新聞",
+      "publisher_domain": "www.yomiuri.co.jp",
+      "language": "ja",
+      "sources": [
+        {
+          "name": "読売新聞",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1vOGJzN2J3a2h3cFFEcElpaDJyQ25jOWFkOVNOczNWRTZwQW9WeEJEd3ptQ19OODVTazVZd0lHcjdsdjdMbmpXMkhld2szY3BOalFBa0VRanliN2dTOWdZdHhJLW45QQ?oc=5"
+        }
+      ],
+      "quality": "fixed_learning",
+      "age_label": "24時間以内",
+      "read": 3,
+      "icon": "📰",
+      "tone": "slate",
+      "selection_reason": "社会への影響が大きく、知っておきたい動き",
+      "learning_topic": "ニュースの読み方",
+      "learning_authored_on": "2026-10-22",
+      "sections": [
+        [
+          "今回の取得範囲",
+          "読売新聞が配信した見出し・リンク・公開日時（2026-12-10 22:24 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
+        ],
+        [
+          "基礎知識｜ニュースの読み方（一般論）",
+          "最初に、誰が・いつ・何を発表したのかを確認します。ニュースの公開日と、出来事が起きた日や統計の対象月は違う場合があります。見出しだけで詳細を断定しないようにしましょう。"
+        ],
+        [
+          "生活や投資とのつながり（一般論）",
+          "事実、発表者の見通し、記者の解説は別の情報です。将来の影響は「どの条件が成り立てば、誰に、どの経路で影響するか」と分けて読むと、断定や思い込みを避けやすくなります。"
+        ],
+        [
+          "元記事で確認したいこと",
+          "①元記事と一次資料を開く、②対象期間と比較相手を確認する、③計画と決定を区別する、④異なる立場の説明を比べる、⑤不明点は不明のまま残す、の順に確認しましょう。"
+        ],
+        [
+          "解説の位置づけ",
+          "この解説はあらかじめ用意した学習ノートを見出しの語句に応じて選んだものです。今回のニュース固有の原因・影響を分析したものではありません。自動分類が合わないときは、元記事を優先してください。"
+        ]
+      ],
+      "glossary": [
+        [
+          "一次情報",
+          "当事者や統計作成機関などが直接公表する情報。正しさや中立性の無条件の保証ではありません。"
+        ]
+      ],
+      "learning_sources": [
+        {
+          "name": "総務省統計局：公式情報",
+          "url": "https://www.stat.go.jp/"
+        }
+      ],
+      "new_since_last": true
+    },
+    {
+      "id": "4e89e03c0a48407bd856",
+      "cat": "日本経済",
+      "tag": "報道見出し",
+      "date": "12/11",
+      "published_at": "2026-12-11T05:00+09:00",
+      "date_precision": "minute",
+      "title": "20代夫婦、共働き3割が別財布 「決算発表」で資産形成のすれ違い防止",
+      "lead": "報道機関の見出しです。本文・正確な条件は出典を確認してください。",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FOGtoa1lKWGR6QjlrTnlJMEpaWmxtQWlScXE1NU84VlJ2N3ZGQXE3Tmxmd2VtLUMwakJPQ0Zac21md1hWaDVYYmlpb0ozYjFEbWNoc1VzMUkwbGNHcW4yRkdDUk5ibFVGdGpVeg?oc=5",
+      "source_kind": "press_search",
+      "publisher": "日本経済新聞",
+      "publisher_domain": "www.nikkei.com",
+      "language": "ja",
+      "sources": [
+        {
+          "name": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FOGtoa1lKWGR6QjlrTnlJMEpaWmxtQWlScXE1NU84VlJ2N3ZGQXE3Tmxmd2VtLUMwakJPQ0Zac21md1hWaDVYYmlpb0ozYjFEbWNoc1VzMUkwbGNHcW4yRkdDUk5ibFVGdGpVeg?oc=5"
+        }
+      ],
+      "quality": "fixed_learning",
+      "age_label": "24時間以内",
+      "read": 3,
+      "icon": "💰",
+      "tone": "teal",
+      "selection_reason": "企業の業績・見通し・株主還元に関わる",
+      "learning_topic": "決算・日本株のニュース",
+      "learning_authored_on": "2026-10-22",
+      "sections": [
+        [
+          "今回の取得範囲",
+          "日本経済新聞が配信した見出し・リンク・公開日時（2026-12-11 05:00 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
+        ],
+        [
+          "基礎知識｜決算・日本株のニュース（一般論）",
+          "売上は商品やサービスを販売して得た収入、利益はそこから費用を差し引いた結果です。売上が増えていても、原材料費や人件費がそれ以上に増えると利益は減る場合があります。"
+        ],
+        [
+          "生活や投資とのつながり（一般論）",
+          "株価は足元の業績だけでなく、将来の期待や金利にも左右されます。好決算でも事前の期待を下回れば値下がりする場合があります。「利益が増えた」ことと「今の株価が割安」なことは別です。"
+        ],
+        [
+          "元記事で確認したいこと",
+          "企業のIR資料で①対象期間、②前年との比較、③営業利益と一時的な損益、④会社の通期予想、⑤売上を現金として回収できているかを確認します。銘柄の購入推奨ではありません。"
+        ],
+        [
+          "解説の位置づけ",
+          "この解説はあらかじめ用意した学習ノートを見出しの語句に応じて選んだものです。今回のニュース固有の原因・影響を分析したものではありません。自動分類が合わないときは、元記事を優先してください。"
+        ]
+      ],
+      "glossary": [
+        [
+          "営業利益",
+          "本業の収益力を考える際に使われる利益指標。"
+        ],
+        [
+          "IR",
+          "企業が投資家に向けて行う情報開示や説明。"
+        ]
+      ],
+      "learning_sources": [
+        {
+          "name": "金融庁：NISAの情報",
+          "url": "https://www.fsa.go.jp/policy/nisa2/"
+        }
+      ],
+      "new_since_last": true
     },
     {
       "id": "449f5f7af77acb8374e4",
@@ -310,7 +570,7 @@
         }
       ],
       "quality": "fixed_learning",
-      "age_label": "24時間以内",
+      "age_label": "48時間以内",
       "read": 3,
       "icon": "🏦",
       "tone": "indigo",
@@ -362,6 +622,74 @@
       "new_since_last": false
     },
     {
+      "id": "3c2ae3cf967acebfbd39",
+      "cat": "日本経済",
+      "tag": "公式発表",
+      "date": "12/11",
+      "published_at": "2026-12-11T11:00+09:00",
+      "date_precision": "minute",
+      "title": "法人企業景気予測調査 財務局等別主要データを掲載しました",
+      "lead": "公式配信の見出しです。本文・正確な条件は出典を確認してください。",
+      "source_url": "https://www.mof.go.jp/insideLink/20261210151123.html",
+      "source_kind": "primary",
+      "publisher": "財務省",
+      "publisher_domain": "mof.go.jp",
+      "language": "ja",
+      "sources": [
+        {
+          "name": "財務省",
+          "url": "https://www.mof.go.jp/insideLink/20261210151123.html"
+        }
+      ],
+      "quality": "fixed_learning",
+      "age_label": "24時間以内",
+      "read": 3,
+      "icon": "📈",
+      "tone": "teal",
+      "selection_reason": "金利・為替・景気を通じて投資と生活に関わる",
+      "learning_topic": "決算・日本株のニュース",
+      "learning_authored_on": "2026-10-22",
+      "sections": [
+        [
+          "今回の取得範囲",
+          "財務省が配信した見出し・リンク・公開日時（2026-12-11 11:00 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
+        ],
+        [
+          "基礎知識｜決算・日本株のニュース（一般論）",
+          "売上は商品やサービスを販売して得た収入、利益はそこから費用を差し引いた結果です。売上が増えていても、原材料費や人件費がそれ以上に増えると利益は減る場合があります。"
+        ],
+        [
+          "生活や投資とのつながり（一般論）",
+          "株価は足元の業績だけでなく、将来の期待や金利にも左右されます。好決算でも事前の期待を下回れば値下がりする場合があります。「利益が増えた」ことと「今の株価が割安」なことは別です。"
+        ],
+        [
+          "元記事で確認したいこと",
+          "企業のIR資料で①対象期間、②前年との比較、③営業利益と一時的な損益、④会社の通期予想、⑤売上を現金として回収できているかを確認します。銘柄の購入推奨ではありません。"
+        ],
+        [
+          "解説の位置づけ",
+          "この解説はあらかじめ用意した学習ノートを見出しの語句に応じて選んだものです。今回のニュース固有の原因・影響を分析したものではありません。自動分類が合わないときは、元記事を優先してください。"
+        ]
+      ],
+      "glossary": [
+        [
+          "営業利益",
+          "本業の収益力を考える際に使われる利益指標。"
+        ],
+        [
+          "IR",
+          "企業が投資家に向けて行う情報開示や説明。"
+        ]
+      ],
+      "learning_sources": [
+        {
+          "name": "金融庁：NISAの情報",
+          "url": "https://www.fsa.go.jp/policy/nisa2/"
+        }
+      ],
+      "new_since_last": true
+    },
+    {
       "id": "a49e958bbabb85232ea5",
       "cat": "金融政策",
       "tag": "公式発表",
@@ -382,7 +710,7 @@
         }
       ],
       "quality": "fixed_learning",
-      "age_label": "24時間以内",
+      "age_label": "48時間以内",
       "read": 3,
       "icon": "🏦",
       "tone": "indigo",
@@ -458,7 +786,7 @@
         }
       ],
       "quality": "fixed_learning",
-      "age_label": "24時間以内",
+      "age_label": "48時間以内",
       "read": 3,
       "icon": "🏦",
       "tone": "indigo",
@@ -514,223 +842,23 @@
       "new_since_last": false
     },
     {
-      "id": "f14fb9eb6858964916d2",
-      "cat": "日本経済",
-      "tag": "公式発表",
-      "date": "12/09",
-      "published_at": "2026-12-09T11:30+09:00",
-      "date_precision": "minute",
-      "title": "関税・外国為替等審議会 関税分科会（令和8年11月6日開催）議事録",
-      "lead": "公式配信の見出しです。本文・正確な条件は出典を確認してください。",
-      "source_url": "https://www.mof.go.jp/about_mof/councils/customs_foreign_exchange/sub-of_customs/proceedings_customs/proceedings/kana20261106.html",
-      "source_kind": "primary",
-      "publisher": "財務省",
-      "publisher_domain": "mof.go.jp",
-      "language": "ja",
-      "sources": [
-        {
-          "name": "財務省",
-          "url": "https://www.mof.go.jp/about_mof/councils/customs_foreign_exchange/sub-of_customs/proceedings_customs/proceedings/kana20261106.html"
-        }
-      ],
-      "quality": "fixed_learning",
-      "age_label": "48時間以内",
-      "read": 3,
-      "icon": "📈",
-      "tone": "teal",
-      "selection_reason": "金利・為替・景気を通じて投資と生活に関わる",
-      "learning_topic": "為替のニュース",
-      "learning_authored_on": "2026-10-22",
-      "sections": [
-        [
-          "今回の取得範囲",
-          "財務省が配信した見出し・リンク・公開日時（2026-12-09 11:30 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
-        ],
-        [
-          "基礎知識｜為替のニュース（一般論）",
-          "為替相場は、異なる通貨を交換するときの比率です。「1ドルに必要な円」が増える場合は、ドルに対して円が安くなっています。表示の向きと比較する時刻を確認しましょう。"
-        ],
-        [
-          "生活や投資とのつながり（一般論）",
-          "一般論として、円安は輸入品の円建て費用を増やしやすい一方、海外売上を円に換算する企業には追い風になることがあります。実際の影響は原料の調達先、海外生産、為替予約などで異なります。"
-        ],
-        [
-          "元記事で確認したいこと",
-          "元記事で①変動した期間、②日米の金利見通し、③原材料価格、④企業ごとの海外売上と輸入費用を確認します。一つのニュースだけで為替変動の原因を確定しないことが大切です。"
-        ],
-        [
-          "解説の位置づけ",
-          "この解説はあらかじめ用意した学習ノートを見出しの語句に応じて選んだものです。今回のニュース固有の原因・影響を分析したものではありません。自動分類が合わないときは、元記事を優先してください。"
-        ]
-      ],
-      "glossary": [
-        [
-          "円安",
-          "ある外国通貨に対して円の価値が下がること。"
-        ]
-      ],
-      "learning_sources": [
-        {
-          "name": "日本銀行：教えて！にちぎん",
-          "url": "https://www.boj.or.jp/about/education/oshiete/"
-        },
-        {
-          "name": "日本銀行：金融政策の概要",
-          "url": "https://www.boj.or.jp/mopo/outline/index.htm"
-        }
-      ],
-      "new_since_last": false
-    },
-    {
-      "id": "66a725c186903cfd6c2f",
-      "cat": "日本経済",
-      "tag": "公式発表",
-      "date": "12/10",
-      "published_at": "2026-12-10T10:30+09:00",
-      "date_precision": "minute",
-      "title": "20年利付国債（12月債）の発行予定額等（令和8年12月10日公表）",
-      "lead": "公式配信の見出しです。本文・正確な条件は出典を確認してください。",
-      "source_url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261210.htm",
-      "source_kind": "primary",
-      "publisher": "財務省",
-      "publisher_domain": "mof.go.jp",
-      "language": "ja",
-      "sources": [
-        {
-          "name": "財務省",
-          "url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261210.htm"
-        }
-      ],
-      "quality": "fixed_learning",
-      "age_label": "24時間以内",
-      "read": 3,
-      "icon": "📈",
-      "tone": "teal",
-      "selection_reason": "金利・為替・景気を通じて投資と生活に関わる",
-      "learning_topic": "決算・日本株のニュース",
-      "learning_authored_on": "2026-10-22",
-      "sections": [
-        [
-          "今回の取得範囲",
-          "財務省が配信した見出し・リンク・公開日時（2026-12-10 10:30 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
-        ],
-        [
-          "基礎知識｜決算・日本株のニュース（一般論）",
-          "売上は商品やサービスを販売して得た収入、利益はそこから費用を差し引いた結果です。売上が増えていても、原材料費や人件費がそれ以上に増えると利益は減る場合があります。"
-        ],
-        [
-          "生活や投資とのつながり（一般論）",
-          "株価は足元の業績だけでなく、将来の期待や金利にも左右されます。好決算でも事前の期待を下回れば値下がりする場合があります。「利益が増えた」ことと「今の株価が割安」なことは別です。"
-        ],
-        [
-          "元記事で確認したいこと",
-          "企業のIR資料で①対象期間、②前年との比較、③営業利益と一時的な損益、④会社の通期予想、⑤売上を現金として回収できているかを確認します。銘柄の購入推奨ではありません。"
-        ],
-        [
-          "解説の位置づけ",
-          "この解説はあらかじめ用意した学習ノートを見出しの語句に応じて選んだものです。今回のニュース固有の原因・影響を分析したものではありません。自動分類が合わないときは、元記事を優先してください。"
-        ]
-      ],
-      "glossary": [
-        [
-          "営業利益",
-          "本業の収益力を考える際に使われる利益指標。"
-        ],
-        [
-          "IR",
-          "企業が投資家に向けて行う情報開示や説明。"
-        ]
-      ],
-      "learning_sources": [
-        {
-          "name": "金融庁：NISAの情報",
-          "url": "https://www.fsa.go.jp/policy/nisa2/"
-        }
-      ],
-      "new_since_last": false
-    },
-    {
-      "id": "1bbdf033a6d34029df52",
-      "cat": "社会・重要",
-      "tag": "報道見出し",
-      "date": "12/09",
-      "published_at": "2026-12-09T00:00+09:00",
-      "date_precision": "minute",
-      "title": "「私たち一人一人が将来起こりうる大規模災害への備え進めていくことが大切」…皇后さま６３歳の感想全文＜１",
-      "lead": "報道機関の見出しです。本文・正確な条件は出典を確認してください。",
-      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1qdV8zbzBvQ1JaQkFhNEYtamJFaHhvNzloNVluc3E0SDdieDRPb3FyT0pFUjF1M3A3dkJSMlJHcDZWRzdOUzJnMjNpZkhSRGppcjJKOS05WnR4V3otRVpXZzRxREROcHc?oc=5",
-      "source_kind": "press_search",
-      "publisher": "読売新聞",
-      "publisher_domain": "www.yomiuri.co.jp",
-      "language": "ja",
-      "sources": [
-        {
-          "name": "読売新聞",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1qdV8zbzBvQ1JaQkFhNEYtamJFaHhvNzloNVluc3E0SDdieDRPb3FyT0pFUjF1M3A3dkJSMlJHcDZWRzdOUzJnMjNpZkhSRGppcjJKOS05WnR4V3otRVpXZzRxREROcHc?oc=5"
-        }
-      ],
-      "quality": "fixed_learning",
-      "age_label": "48時間以内",
-      "read": 3,
-      "icon": "📰",
-      "tone": "slate",
-      "selection_reason": "社会への影響が大きく、知っておきたい動き",
-      "learning_topic": "ニュースの読み方",
-      "learning_authored_on": "2026-10-22",
-      "sections": [
-        [
-          "今回の取得範囲",
-          "読売新聞が配信した見出し・リンク・公開日時（2026-12-09 00:00 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
-        ],
-        [
-          "基礎知識｜ニュースの読み方（一般論）",
-          "最初に、誰が・いつ・何を発表したのかを確認します。ニュースの公開日と、出来事が起きた日や統計の対象月は違う場合があります。見出しだけで詳細を断定しないようにしましょう。"
-        ],
-        [
-          "生活や投資とのつながり（一般論）",
-          "事実、発表者の見通し、記者の解説は別の情報です。将来の影響は「どの条件が成り立てば、誰に、どの経路で影響するか」と分けて読むと、断定や思い込みを避けやすくなります。"
-        ],
-        [
-          "元記事で確認したいこと",
-          "①元記事と一次資料を開く、②対象期間と比較相手を確認する、③計画と決定を区別する、④異なる立場の説明を比べる、⑤不明点は不明のまま残す、の順に確認しましょう。"
-        ],
-        [
-          "解説の位置づけ",
-          "この解説はあらかじめ用意した学習ノートを見出しの語句に応じて選んだものです。今回のニュース固有の原因・影響を分析したものではありません。自動分類が合わないときは、元記事を優先してください。"
-        ]
-      ],
-      "glossary": [
-        [
-          "一次情報",
-          "当事者や統計作成機関などが直接公表する情報。正しさや中立性の無条件の保証ではありません。"
-        ]
-      ],
-      "learning_sources": [
-        {
-          "name": "総務省統計局：公式情報",
-          "url": "https://www.stat.go.jp/"
-        }
-      ],
-      "new_since_last": false
-    },
-    {
-      "id": "8643a59ac7b6d48c730e",
+      "id": "2edd50d3a757b95ad1fc",
       "cat": "金融政策",
       "tag": "報道見出し",
-      "date": "12/10",
-      "published_at": "2026-12-10T19:05+09:00",
+      "date": "12/11",
+      "published_at": "2026-12-11T19:05+09:00",
       "date_precision": "minute",
-      "title": "［社説］FRB利上げ AI変調で問われる物価安定への手腕",
+      "title": "日銀、12月の金融政策会合での利上げも金融環境「緩和的」との判断維持へ―関係者",
       "lead": "報道機関の見出しです。本文・正確な条件は出典を確認してください。",
-      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xR3RIWUJMVWJweXMwNklUZkJxZzMyZTI3TVlVYlRpWEk5S3VMbnk2UU9KV3RQUllQSWNjN3NIV3EyVGxRMWF0RVpmcGlNc0NZYUNHRVhDcnNpeUZkdkwyOURuSUxmRUZjbjNESw?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA1YndYLWZoR3hGLW9SR0VMRXN3UTduWkFkV0tpZEtzdlNxV0lkRHlQbEJEQUFTWGtIUVh3NkUxZERPSDVpUXI4NUgweGtlVnJ5OEdWZ0ZYSW9YRDRHUVlRdWhHd1FFcGIwSXJpczhabF9ZcFBCUnJJ?oc=5",
       "source_kind": "press_search",
-      "publisher": "日本経済新聞",
-      "publisher_domain": "www.nikkei.com",
+      "publisher": "Bloomberg.com",
+      "publisher_domain": "www.bloomberg.com",
       "language": "ja",
       "sources": [
         {
-          "name": "日本経済新聞",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xR3RIWUJMVWJweXMwNklUZkJxZzMyZTI3TVlVYlRpWEk5S3VMbnk2UU9KV3RQUllQSWNjN3NIV3EyVGxRMWF0RVpmcGlNc0NZYUNHRVhDcnNpeUZkdkwyOURuSUxmRUZjbjNESw?oc=5"
+          "name": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA1YndYLWZoR3hGLW9SR0VMRXN3UTduWkFkV0tpZEtzdlNxV0lkRHlQbEJEQUFTWGtIUVh3NkUxZERPSDVpUXI4NUgweGtlVnJ5OEdWZ0ZYSW9YRDRHUVlRdWhHd1FFcGIwSXJpczhabF9ZcFBCUnJJ?oc=5"
         }
       ],
       "quality": "fixed_learning",
@@ -744,7 +872,7 @@
       "sections": [
         [
           "今回の取得範囲",
-          "日本経済新聞が配信した見出し・リンク・公開日時（2026-12-10 19:05 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
+          "Bloomberg.comが配信した見出し・リンク・公開日時（2026-12-11 19:05 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
         ],
         [
           "基礎知識｜金利のニュース（一般論）",
@@ -783,18 +911,82 @@
           "url": "https://www.boj.or.jp/mopo/outline/index.htm"
         }
       ],
-      "new_since_last": false
+      "new_since_last": true
     },
     {
-      "id": "064d21f55302c616a5ae",
+      "id": "9ec9f922164a5f4d3fcb",
       "cat": "国際情勢",
       "tag": "報道見出し",
-      "date": "12/10",
-      "published_at": "2026-12-10T10:28+09:00",
+      "date": "12/11",
+      "published_at": "2026-12-11T11:00+09:00",
       "date_precision": "minute",
-      "title": "米政権、アウディに新工場向け関税緩和案提示＝共和上院議員",
+      "title": "東南アジア株、米政策で二重苦 高率の追加関税と半導体規制が逆風",
       "lead": "報道機関の見出しです。本文・正確な条件は出典を確認してください。",
-      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeW40VWVCOVJwc3NqdDhfamdSVy1OdmY5Ni0wRDR5NHZWeVFZdEJOSmdvRENndUhMeThpbUk5MTBZWGJNaWNVQkZaTGx6eWpPNEg3YVVxeW9SeEdYcXpRaVpobng4OU5hdUFodUxFcDZRcHREd19aVXJZQVBrNEVpeVZRY3YwX3dO?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zdFB2N0ZMOEdrdjktd2poSUhtX2Nid2dwODltSm9CRkxWMTR5dWQtRjR2ak80eng5eTY1WUlPVmo1X0xqTWZZb1Zkc01hOHQyQmM0MFVsa216M0RfeXk3cm5Dd0Z4aUhubThsVg?oc=5",
+      "source_kind": "press_search",
+      "publisher": "日本経済新聞",
+      "publisher_domain": "www.nikkei.com",
+      "language": "ja",
+      "sources": [
+        {
+          "name": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zdFB2N0ZMOEdrdjktd2poSUhtX2Nid2dwODltSm9CRkxWMTR5dWQtRjR2ak80eng5eTY1WUlPVmo1X0xqTWZZb1Zkc01hOHQyQmM0MFVsa216M0RfeXk3cm5Dd0Z4aUhubThsVg?oc=5"
+        }
+      ],
+      "quality": "fixed_learning",
+      "age_label": "24時間以内",
+      "read": 3,
+      "icon": "🌍",
+      "tone": "amber",
+      "selection_reason": "金利・為替・景気を通じて投資と生活に関わる",
+      "learning_topic": "AI・産業のニュース",
+      "learning_authored_on": "2026-10-22",
+      "sections": [
+        [
+          "今回の取得範囲",
+          "日本経済新聞が配信した見出し・リンク・公開日時（2026-12-11 11:00 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
+        ],
+        [
+          "基礎知識｜AI・産業のニュース（一般論）",
+          "技術の発表、実証実験、受注、生産開始、売上計上は、それぞれ異なる段階です。大きな投資額が発表されても、全額の支出や将来の利益が確定したとは限りません。"
+        ],
+        [
+          "生活や投資とのつながり（一般論）",
+          "一般に設備投資は、装置や建設などの需要につながる一方、投資する企業には資金負担が生じます。産業全体への追い風と、個々の企業が利益を得られるかは別に評価します。"
+        ],
+        [
+          "元記事で確認したいこと",
+          "元記事で①決定済みと検討中の区別、②投資総額と初期投資額、③稼働予定と受注、④電力・人材・供給網の制約、⑤収益化の見通しを確認します。"
+        ],
+        [
+          "解説の位置づけ",
+          "この解説はあらかじめ用意した学習ノートを見出しの語句に応じて選んだものです。今回のニュース固有の原因・影響を分析したものではありません。自動分類が合わないときは、元記事を優先してください。"
+        ]
+      ],
+      "glossary": [
+        [
+          "設備投資",
+          "将来の事業のため工場・機械・システムなどに資金を使うこと。"
+        ]
+      ],
+      "learning_sources": [
+        {
+          "name": "経済産業省：公式情報",
+          "url": "https://www.meti.go.jp/"
+        }
+      ],
+      "new_since_last": true
+    },
+    {
+      "id": "14b556be488f5b537f86",
+      "cat": "国際情勢",
+      "tag": "報道見出し",
+      "date": "12/11",
+      "published_at": "2026-12-11T07:37+09:00",
+      "date_precision": "minute",
+      "title": "米11月財政赤字、1830億ドルに拡大 関税収入急減",
+      "lead": "報道機関の見出しです。本文・正確な条件は出典を確認してください。",
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVmF3V3UzWDRwdEs5TmROa25LX3R4NjhqMXFZTTF4Um9ZWEs1U0ZBdzllalo2UW95MjVPU2trRUVhYkNIRjlXQ3I4blFDRGZDRmc1a0RwUVZwZFBNQ1NOMVE3NzlPajVhSnNFaW9PS1BtNlJzV0xKVzVfeXRfTjRFeGloRXp3bFNzRWJsZHA3eWNIVjN1S0J4ZkhzNA?oc=5",
       "source_kind": "press_search",
       "publisher": "Reuters",
       "publisher_domain": "www.reuters.com",
@@ -802,7 +994,7 @@
       "sources": [
         {
           "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeW40VWVCOVJwc3NqdDhfamdSVy1OdmY5Ni0wRDR5NHZWeVFZdEJOSmdvRENndUhMeThpbUk5MTBZWGJNaWNVQkZaTGx6eWpPNEg3YVVxeW9SeEdYcXpRaVpobng4OU5hdUFodUxFcDZRcHREd19aVXJZQVBrNEVpeVZRY3YwX3dO?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVmF3V3UzWDRwdEs5TmROa25LX3R4NjhqMXFZTTF4Um9ZWEs1U0ZBdzllalo2UW95MjVPU2trRUVhYkNIRjlXQ3I4blFDRGZDRmc1a0RwUVZwZFBNQ1NOMVE3NzlPajVhSnNFaW9PS1BtNlJzV0xKVzVfeXRfTjRFeGloRXp3bFNzRWJsZHA3eWNIVjN1S0J4ZkhzNA?oc=5"
         }
       ],
       "quality": "fixed_learning",
@@ -816,7 +1008,7 @@
       "sections": [
         [
           "今回の取得範囲",
-          "Reutersが配信した見出し・リンク・公開日時（2026-12-10 10:28 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
+          "Reutersが配信した見出し・リンク・公開日時（2026-12-11 07:37 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
         ],
         [
           "基礎知識｜世界経済・国際情勢のニュース（一般論）",
@@ -847,199 +1039,7 @@
           "url": "https://www.mof.go.jp/"
         }
       ],
-      "new_since_last": false
-    },
-    {
-      "id": "094328a7611a23d43e57",
-      "cat": "資産形成",
-      "tag": "公式発表",
-      "date": "12/10",
-      "published_at": "2026-12-10T16:00+09:00",
-      "date_precision": "minute",
-      "title": "（株）エコミック株式に係る相場操縦に対する課徴金納付命令の決定について公表しました。",
-      "lead": "公式配信の見出しです。本文・正確な条件は出典を確認してください。",
-      "source_url": "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-02.html",
-      "source_kind": "primary",
-      "publisher": "金融庁",
-      "publisher_domain": "fsa.go.jp",
-      "language": "ja",
-      "sources": [
-        {
-          "name": "金融庁",
-          "url": "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-02.html"
-        }
-      ],
-      "quality": "fixed_learning",
-      "age_label": "24時間以内",
-      "read": 3,
-      "icon": "💰",
-      "tone": "teal",
-      "selection_reason": "日本株と成長産業の変化を追う",
-      "learning_topic": "資産形成のニュース",
-      "learning_authored_on": "2026-10-22",
-      "sections": [
-        [
-          "今回の取得範囲",
-          "金融庁が配信した見出し・リンク・公開日時（2026-12-10 16:00 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
-        ],
-        [
-          "基礎知識｜資産形成のニュース（一般論）",
-          "投資の税制と、投資対象の値動きは別です。非課税の制度を利用していても、投資した商品の価格が下がる可能性はあります。制度の改正案と施行済みの内容も区別します。"
-        ],
-        [
-          "生活や投資とのつながり（一般論）",
-          "一般的な確認点は、使う予定のお金を投資に回していないか、一つの会社や分野に偏りすぎていないか、手数料がいくらか、ということです。長期投資や分散も損失をなくす仕組みではありません。"
-        ],
-        [
-          "元記事で確認したいこと",
-          "元の公式資料で①対象者、②開始日、③適用される商品や口座、④手数料、⑤過去の制度との違いを確認します。本アプリは制度の最新詳細や運用成果を保証しません。"
-        ],
-        [
-          "解説の位置づけ",
-          "この解説はあらかじめ用意した学習ノートを見出しの語句に応じて選んだものです。今回のニュース固有の原因・影響を分析したものではありません。自動分類が合わないときは、元記事を優先してください。"
-        ]
-      ],
-      "glossary": [
-        [
-          "分散投資",
-          "投資先を複数に分け、特定の投資先への集中を抑えること。"
-        ]
-      ],
-      "learning_sources": [
-        {
-          "name": "金融庁：NISAの情報",
-          "url": "https://www.fsa.go.jp/policy/nisa2/"
-        }
-      ],
-      "new_since_last": false
-    },
-    {
-      "id": "304a9d88b8b8c3a272e1",
-      "cat": "資産形成",
-      "tag": "公式発表",
-      "date": "12/10",
-      "published_at": "2026-12-10T16:00+09:00",
-      "date_precision": "minute",
-      "title": "公開買付者との契約締結交渉者従業員による（株）永谷園ホールディングス株式に係る内部者取引に対する課徴金納付命令の決定について公表しました。",
-      "lead": "公式配信の見出しです。本文・正確な条件は出典を確認してください。",
-      "source_url": "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-03.html",
-      "source_kind": "primary",
-      "publisher": "金融庁",
-      "publisher_domain": "fsa.go.jp",
-      "language": "ja",
-      "sources": [
-        {
-          "name": "金融庁",
-          "url": "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-03.html"
-        }
-      ],
-      "quality": "fixed_learning",
-      "age_label": "24時間以内",
-      "read": 3,
-      "icon": "💰",
-      "tone": "teal",
-      "selection_reason": "日本株と成長産業の変化を追う",
-      "learning_topic": "資産形成のニュース",
-      "learning_authored_on": "2026-10-22",
-      "sections": [
-        [
-          "今回の取得範囲",
-          "金融庁が配信した見出し・リンク・公開日時（2026-12-10 16:00 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
-        ],
-        [
-          "基礎知識｜資産形成のニュース（一般論）",
-          "投資の税制と、投資対象の値動きは別です。非課税の制度を利用していても、投資した商品の価格が下がる可能性はあります。制度の改正案と施行済みの内容も区別します。"
-        ],
-        [
-          "生活や投資とのつながり（一般論）",
-          "一般的な確認点は、使う予定のお金を投資に回していないか、一つの会社や分野に偏りすぎていないか、手数料がいくらか、ということです。長期投資や分散も損失をなくす仕組みではありません。"
-        ],
-        [
-          "元記事で確認したいこと",
-          "元の公式資料で①対象者、②開始日、③適用される商品や口座、④手数料、⑤過去の制度との違いを確認します。本アプリは制度の最新詳細や運用成果を保証しません。"
-        ],
-        [
-          "解説の位置づけ",
-          "この解説はあらかじめ用意した学習ノートを見出しの語句に応じて選んだものです。今回のニュース固有の原因・影響を分析したものではありません。自動分類が合わないときは、元記事を優先してください。"
-        ]
-      ],
-      "glossary": [
-        [
-          "分散投資",
-          "投資先を複数に分け、特定の投資先への集中を抑えること。"
-        ]
-      ],
-      "learning_sources": [
-        {
-          "name": "金融庁：NISAの情報",
-          "url": "https://www.fsa.go.jp/policy/nisa2/"
-        }
-      ],
-      "new_since_last": false
-    },
-    {
-      "id": "6b562a8860420fcd07be",
-      "cat": "資産形成",
-      "tag": "公式発表",
-      "date": "12/10",
-      "published_at": "2026-12-10T16:00+09:00",
-      "date_precision": "minute",
-      "title": "公開買付者との契約締結者による（株）アイロムグループ株式に係る内部者取引に対する課徴金納付命令の決定について公表しました。",
-      "lead": "公式配信の見出しです。本文・正確な条件は出典を確認してください。",
-      "source_url": "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-01.html",
-      "source_kind": "primary",
-      "publisher": "金融庁",
-      "publisher_domain": "fsa.go.jp",
-      "language": "ja",
-      "sources": [
-        {
-          "name": "金融庁",
-          "url": "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-01.html"
-        }
-      ],
-      "quality": "fixed_learning",
-      "age_label": "24時間以内",
-      "read": 3,
-      "icon": "💰",
-      "tone": "teal",
-      "selection_reason": "日本株と成長産業の変化を追う",
-      "learning_topic": "資産形成のニュース",
-      "learning_authored_on": "2026-10-22",
-      "sections": [
-        [
-          "今回の取得範囲",
-          "金融庁が配信した見出し・リンク・公開日時（2026-12-10 16:00 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
-        ],
-        [
-          "基礎知識｜資産形成のニュース（一般論）",
-          "投資の税制と、投資対象の値動きは別です。非課税の制度を利用していても、投資した商品の価格が下がる可能性はあります。制度の改正案と施行済みの内容も区別します。"
-        ],
-        [
-          "生活や投資とのつながり（一般論）",
-          "一般的な確認点は、使う予定のお金を投資に回していないか、一つの会社や分野に偏りすぎていないか、手数料がいくらか、ということです。長期投資や分散も損失をなくす仕組みではありません。"
-        ],
-        [
-          "元記事で確認したいこと",
-          "元の公式資料で①対象者、②開始日、③適用される商品や口座、④手数料、⑤過去の制度との違いを確認します。本アプリは制度の最新詳細や運用成果を保証しません。"
-        ],
-        [
-          "解説の位置づけ",
-          "この解説はあらかじめ用意した学習ノートを見出しの語句に応じて選んだものです。今回のニュース固有の原因・影響を分析したものではありません。自動分類が合わないときは、元記事を優先してください。"
-        ]
-      ],
-      "glossary": [
-        [
-          "分散投資",
-          "投資先を複数に分け、特定の投資先への集中を抑えること。"
-        ]
-      ],
-      "learning_sources": [
-        {
-          "name": "金融庁：NISAの情報",
-          "url": "https://www.fsa.go.jp/policy/nisa2/"
-        }
-      ],
-      "new_since_last": false
+      "new_since_last": true
     }
   ],
   "markets": [],
@@ -1056,18 +1056,18 @@
       "name": "日本銀行",
       "kind": "primary",
       "ok": true,
-      "eligible": 13,
+      "eligible": 15,
       "dropped": {
-        "out_of_time_window": 51
+        "out_of_time_window": 48
       }
     },
     {
       "name": "財務省",
       "kind": "primary",
       "ok": true,
-      "eligible": 49,
+      "eligible": 40,
       "dropped": {
-        "out_of_time_window": 51
+        "out_of_time_window": 60
       }
     },
     {
@@ -1081,17 +1081,18 @@
       "name": "総務省統計局",
       "kind": "primary",
       "ok": true,
-      "eligible": 3,
+      "eligible": 4,
       "dropped": {
-        "out_of_time_window": 12
+        "out_of_time_window": 11
       }
     },
     {
       "name": "総務省",
       "kind": "primary",
       "ok": true,
-      "eligible": 19,
+      "eligible": 18,
       "dropped": {
+        "out_of_time_window": 1,
         "out_of_scope": 1
       }
     },
@@ -1114,9 +1115,9 @@
       "name": "報道見出し検索：日本経済",
       "kind": "press_search",
       "ok": true,
-      "eligible": 37,
+      "eligible": 40,
       "dropped": {
-        "publisher_not_allowed": 63
+        "publisher_not_allowed": 60
       }
     },
     {
@@ -1125,7 +1126,7 @@
       "ok": true,
       "eligible": 0,
       "dropped": {
-        "publisher_not_allowed": 40
+        "publisher_not_allowed": 52
       }
     },
     {
@@ -1141,9 +1142,9 @@
       "name": "報道見出し検索：政治・地方自治",
       "kind": "press_search",
       "ok": true,
-      "eligible": 7,
+      "eligible": 8,
       "dropped": {
-        "publisher_not_allowed": 93
+        "publisher_not_allowed": 92
       }
     },
     {
@@ -1159,18 +1160,18 @@
       "name": "報道見出し検索：AI・産業",
       "kind": "press_search",
       "ok": true,
-      "eligible": 20,
+      "eligible": 24,
       "dropped": {
-        "publisher_not_allowed": 80
+        "publisher_not_allowed": 76
       }
     },
     {
       "name": "報道見出し検索：資産形成",
       "kind": "press_search",
       "ok": true,
-      "eligible": 4,
+      "eligible": 8,
       "dropped": {
-        "publisher_not_allowed": 96
+        "publisher_not_allowed": 92
       }
     },
     {
@@ -1186,9 +1187,9 @@
       "name": "報道見出し検索：重要セキュリティ",
       "kind": "press_search",
       "ok": true,
-      "eligible": 11,
+      "eligible": 8,
       "dropped": {
-        "publisher_not_allowed": 83
+        "publisher_not_allowed": 78
       }
     },
     {
@@ -1197,7 +1198,7 @@
       "ok": true,
       "eligible": 1,
       "dropped": {
-        "publisher_not_allowed": 35
+        "publisher_not_allowed": 43
       }
     }
   ]
