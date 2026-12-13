@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T18:44:22+09:00",
+  "generated_at": "2026-12-13T19:17:06+09:00",
   "edition_date": "2026-12-13",
   "status": "live",
   "editorial_mode": "curated_with_editorial_library",
@@ -503,7 +503,7 @@
           "url": "https://www.fsa.go.jp/policy/nisa2/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "6628258fedeeea0ec544",
@@ -575,7 +575,7 @@
           "url": "https://www.boj.or.jp/mopo/outline/index.htm"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "0b86f2e80ccc9f884210",
@@ -831,7 +831,7 @@
           "url": "https://www.fsa.go.jp/policy/nisa2/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "89347e39e2c51ab4fddc",
@@ -895,7 +895,7 @@
           "url": "https://www.meti.go.jp/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "21a6d9fa5393f3f5e5c1",
@@ -959,7 +959,7 @@
           "url": "https://www.meti.go.jp/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "fa896dd82b2d77334c88",
@@ -1023,7 +1023,7 @@
           "url": "https://www.meti.go.jp/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     }
   ],
   "markets": [],
@@ -1032,8 +1032,8 @@
   "ranking_notice": "投資・大きな社会変化・セキュリティを優先し、採用・入札・会議の事務連絡を除外しています。表示順はルールに基づき、真偽の判定ではありません。",
   "feed_statistics": {
     "feed_count": 17,
-    "feeds_ok": 16,
-    "feeds_failed": 1
+    "feeds_ok": 15,
+    "feeds_failed": 2
   },
   "source_reports": [
     {
@@ -1099,9 +1099,9 @@
       "name": "報道見出し検索：日本経済",
       "kind": "press_search",
       "ok": true,
-      "eligible": 46,
+      "eligible": 43,
       "dropped": {
-        "publisher_not_allowed": 54
+        "publisher_not_allowed": 57
       }
     },
     {
@@ -1110,25 +1110,25 @@
       "ok": true,
       "eligible": 4,
       "dropped": {
-        "publisher_not_allowed": 31
+        "publisher_not_allowed": 32
       }
     },
     {
       "name": "報道見出し検索：金融政策",
       "kind": "press_search",
       "ok": true,
-      "eligible": 17,
+      "eligible": 14,
       "dropped": {
-        "publisher_not_allowed": 83
+        "publisher_not_allowed": 86
       }
     },
     {
       "name": "報道見出し検索：政治・地方自治",
       "kind": "press_search",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "dropped": {
-        "publisher_not_allowed": 99
+        "publisher_not_allowed": 98
       }
     },
     {
@@ -1144,19 +1144,16 @@
       "name": "報道見出し検索：AI・産業",
       "kind": "press_search",
       "ok": true,
-      "eligible": 12,
+      "eligible": 13,
       "dropped": {
-        "publisher_not_allowed": 88
+        "publisher_not_allowed": 87
       }
     },
     {
       "name": "報道見出し検索：資産形成",
       "kind": "press_search",
-      "ok": true,
-      "eligible": 5,
-      "dropped": {
-        "publisher_not_allowed": 95
-      }
+      "ok": false,
+      "reason": "HTTP 429"
     },
     {
       "name": "JPCERT/CC 注意喚起",
@@ -1182,7 +1179,7 @@
       "ok": true,
       "eligible": 1,
       "dropped": {
-        "publisher_not_allowed": 30
+        "publisher_not_allowed": 29
       }
     }
   ]

@@ -1,7 +1,7 @@
 {
-  "attempted_at": "2026-12-13T18:44:22+09:00",
+  "attempted_at": "2026-12-13T19:17:06+09:00",
   "feeds_total": 17,
-  "feeds_ok": 16,
+  "feeds_ok": 15,
   "feeds": [
     {
       "name": "日本銀行",
@@ -66,9 +66,9 @@
       "name": "報道見出し検索：日本経済",
       "kind": "press_search",
       "ok": true,
-      "eligible": 46,
+      "eligible": 43,
       "dropped": {
-        "publisher_not_allowed": 54
+        "publisher_not_allowed": 57
       }
     },
     {
@@ -77,25 +77,25 @@
       "ok": true,
       "eligible": 4,
       "dropped": {
-        "publisher_not_allowed": 31
+        "publisher_not_allowed": 32
       }
     },
     {
       "name": "報道見出し検索：金融政策",
       "kind": "press_search",
       "ok": true,
-      "eligible": 17,
+      "eligible": 14,
       "dropped": {
-        "publisher_not_allowed": 83
+        "publisher_not_allowed": 86
       }
     },
     {
       "name": "報道見出し検索：政治・地方自治",
       "kind": "press_search",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "dropped": {
-        "publisher_not_allowed": 99
+        "publisher_not_allowed": 98
       }
     },
     {
@@ -111,19 +111,16 @@
       "name": "報道見出し検索：AI・産業",
       "kind": "press_search",
       "ok": true,
-      "eligible": 12,
+      "eligible": 13,
       "dropped": {
-        "publisher_not_allowed": 88
+        "publisher_not_allowed": 87
       }
     },
     {
       "name": "報道見出し検索：資産形成",
       "kind": "press_search",
-      "ok": true,
-      "eligible": 5,
-      "dropped": {
-        "publisher_not_allowed": 95
-      }
+      "ok": false,
+      "reason": "HTTP 429"
     },
     {
       "name": "JPCERT/CC 注意喚起",
@@ -149,7 +146,7 @@
       "ok": true,
       "eligible": 1,
       "dropped": {
-        "publisher_not_allowed": 30
+        "publisher_not_allowed": 29
       }
     }
   ],
