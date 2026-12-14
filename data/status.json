@@ -1,5 +1,5 @@
 {
-  "attempted_at": "2026-12-14T19:07:51+09:00",
+  "attempted_at": "2026-12-14T19:59:06+09:00",
   "feeds_total": 17,
   "feeds_ok": 16,
   "feeds": [
@@ -76,16 +76,16 @@
       "ok": true,
       "eligible": 4,
       "dropped": {
-        "publisher_not_allowed": 43
+        "publisher_not_allowed": 44
       }
     },
     {
       "name": "報道見出し検索：金融政策",
       "kind": "press_search",
       "ok": true,
-      "eligible": 35,
+      "eligible": 39,
       "dropped": {
-        "publisher_not_allowed": 65
+        "publisher_not_allowed": 61
       }
     },
     {
@@ -101,27 +101,27 @@
       "name": "報道見出し検索：国際情勢",
       "kind": "press_search",
       "ok": true,
-      "eligible": 13,
-      "dropped": {
-        "publisher_not_allowed": 87
-      }
-    },
-    {
-      "name": "報道見出し検索：AI・産業",
-      "kind": "press_search",
-      "ok": true,
       "eligible": 12,
       "dropped": {
         "publisher_not_allowed": 88
       }
     },
     {
+      "name": "報道見出し検索：AI・産業",
+      "kind": "press_search",
+      "ok": true,
+      "eligible": 10,
+      "dropped": {
+        "publisher_not_allowed": 90
+      }
+    },
+    {
       "name": "報道見出し検索：資産形成",
       "kind": "press_search",
       "ok": true,
-      "eligible": 9,
+      "eligible": 10,
       "dropped": {
-        "publisher_not_allowed": 91
+        "publisher_not_allowed": 90
       }
     },
     {
@@ -148,7 +148,7 @@
       "ok": true,
       "eligible": 1,
       "dropped": {
-        "publisher_not_allowed": 39
+        "publisher_not_allowed": 40
       }
     }
   ],
