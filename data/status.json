@@ -1,5 +1,5 @@
 {
-  "attempted_at": "2026-12-16T01:09:40+09:00",
+  "attempted_at": "2026-12-16T02:02:17+09:00",
   "feeds_total": 17,
   "feeds_ok": 16,
   "feeds": [
@@ -81,9 +81,9 @@
       "name": "報道見出し検索：金融政策",
       "kind": "press_search",
       "ok": true,
-      "eligible": 28,
+      "eligible": 26,
       "dropped": {
-        "publisher_not_allowed": 72
+        "publisher_not_allowed": 74
       }
     },
     {
@@ -99,9 +99,9 @@
       "name": "報道見出し検索：国際情勢",
       "kind": "press_search",
       "ok": true,
-      "eligible": 26,
+      "eligible": 25,
       "dropped": {
-        "publisher_not_allowed": 74
+        "publisher_not_allowed": 75
       }
     },
     {
@@ -146,7 +146,7 @@
       "ok": true,
       "eligible": 2,
       "dropped": {
-        "publisher_not_allowed": 43
+        "publisher_not_allowed": 46
       }
     }
   ],
