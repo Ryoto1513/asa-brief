@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T18:55:57+09:00",
+  "generated_at": "2026-12-16T19:18:09+09:00",
   "edition_date": "2026-12-16",
   "status": "live",
   "editorial_mode": "curated_with_editorial_library",
@@ -215,7 +215,7 @@
           "url": "https://www.boj.or.jp/mopo/outline/index.htm"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "9aac59d95cc4397dee11",
@@ -283,7 +283,7 @@
           "url": "https://www.soumu.go.jp/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "8ecb58026e2a8570f10a",
@@ -355,7 +355,7 @@
           "url": "https://www.boj.or.jp/mopo/outline/index.htm"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "a54a87b6d87a2bd58eaf",
@@ -423,7 +423,7 @@
           "url": "https://www.fsa.go.jp/policy/nisa2/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "50487a03cb682be1dc90",
@@ -771,7 +771,7 @@
           "url": "https://www.mof.go.jp/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "dbc87556de332b082670",
@@ -835,7 +835,7 @@
           "url": "https://www.meti.go.jp/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "fc2b6c115d29e9eb1e05",
@@ -899,7 +899,7 @@
           "url": "https://www.mof.go.jp/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "22bd5770d785d89b7c5c",
@@ -963,7 +963,7 @@
           "url": "https://www.mof.go.jp/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "7e1de8d5b5b4d894f33b",
@@ -1027,7 +1027,7 @@
           "url": "https://www.meti.go.jp/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     }
   ],
   "markets": [],
@@ -1036,8 +1036,8 @@
   "ranking_notice": "投資・大きな社会変化・セキュリティを優先し、採用・入札・会議の事務連絡を除外しています。表示順はルールに基づき、真偽の判定ではありません。",
   "feed_statistics": {
     "feed_count": 17,
-    "feeds_ok": 15,
-    "feeds_failed": 2
+    "feeds_ok": 16,
+    "feeds_failed": 1
   },
   "source_reports": [
     {
@@ -1102,16 +1102,19 @@
       "name": "報道見出し検索：日本経済",
       "kind": "press_search",
       "ok": true,
-      "eligible": 39,
+      "eligible": 43,
       "dropped": {
-        "publisher_not_allowed": 61
+        "publisher_not_allowed": 57
       }
     },
     {
       "name": "報道見出し検索：世界経済",
       "kind": "press_search",
-      "ok": false,
-      "reason": "HTTP 429"
+      "ok": true,
+      "eligible": 6,
+      "dropped": {
+        "publisher_not_allowed": 48
+      }
     },
     {
       "name": "報道見出し検索：金融政策",
@@ -1135,18 +1138,18 @@
       "name": "報道見出し検索：国際情勢",
       "kind": "press_search",
       "ok": true,
-      "eligible": 31,
+      "eligible": 30,
       "dropped": {
-        "publisher_not_allowed": 69
+        "publisher_not_allowed": 70
       }
     },
     {
       "name": "報道見出し検索：AI・産業",
       "kind": "press_search",
       "ok": true,
-      "eligible": 23,
+      "eligible": 22,
       "dropped": {
-        "publisher_not_allowed": 77
+        "publisher_not_allowed": 78
       }
     },
     {
@@ -1173,7 +1176,7 @@
       "ok": true,
       "eligible": 5,
       "dropped": {
-        "publisher_not_allowed": 73
+        "publisher_not_allowed": 74
       }
     },
     {
@@ -1182,7 +1185,7 @@
       "ok": true,
       "eligible": 0,
       "dropped": {
-        "publisher_not_allowed": 46
+        "publisher_not_allowed": 45
       }
     }
   ]
