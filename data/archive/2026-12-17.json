@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T11:40:43+09:00",
+  "generated_at": "2026-12-17T12:32:06+09:00",
   "edition_date": "2026-12-17",
   "status": "live",
   "editorial_mode": "curated_with_editorial_library",
@@ -143,7 +143,7 @@
           "url": "https://www.jpcert.or.jp/at/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "209fb7349e0d268b7e2d",
@@ -213,6 +213,70 @@
         {
           "name": "JPCERT/CC 注意喚起",
           "url": "https://www.jpcert.or.jp/at/"
+        }
+      ],
+      "new_since_last": false
+    },
+    {
+      "id": "843cc207970196b52d15",
+      "cat": "セキュリティ",
+      "tag": "報道見出し",
+      "date": "12/16",
+      "published_at": "2026-12-16T00:49+09:00",
+      "date_precision": "minute",
+      "title": "緊急総点検 例外なき標的の時代、AIサイバー攻撃防衛策12項目",
+      "lead": "報道機関の見出しです。本文・正確な条件は出典を確認してください。",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02VUFxWms2dVVKdG45SHRyTldJZ0RXdFJJaWxJRk5ZXzhrLWZLd0NZNENId2pLTDIweTFKNnFOYWo0NjVVRnU1cnJIanZhWGdCTVdDS0pwUE83d1RJdFNn?oc=5",
+      "source_kind": "press_search",
+      "publisher": "日経クロステック",
+      "publisher_domain": "xtech.nikkei.com",
+      "language": "ja",
+      "sources": [
+        {
+          "name": "日経クロステック",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02VUFxWms2dVVKdG45SHRyTldJZ0RXdFJJaWxJRk5ZXzhrLWZLd0NZNENId2pLTDIweTFKNnFOYWo0NjVVRnU1cnJIanZhWGdCTVdDS0pwUE83d1RJdFNn?oc=5"
+        }
+      ],
+      "quality": "fixed_learning",
+      "age_label": "48時間以内",
+      "read": 3,
+      "icon": "📰",
+      "tone": "slate",
+      "selection_reason": "利用サービスや開発環境の安全に関わる重要情報",
+      "learning_topic": "AI・産業のニュース",
+      "learning_authored_on": "2026-10-22",
+      "sections": [
+        [
+          "今回の取得範囲",
+          "日経クロステックが配信した見出し・リンク・公開日時（2026-12-16 00:49 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
+        ],
+        [
+          "基礎知識｜AI・産業のニュース（一般論）",
+          "技術の発表、実証実験、受注、生産開始、売上計上は、それぞれ異なる段階です。大きな投資額が発表されても、全額の支出や将来の利益が確定したとは限りません。"
+        ],
+        [
+          "生活や投資とのつながり（一般論）",
+          "一般に設備投資は、装置や建設などの需要につながる一方、投資する企業には資金負担が生じます。産業全体への追い風と、個々の企業が利益を得られるかは別に評価します。"
+        ],
+        [
+          "元記事で確認したいこと",
+          "元記事で①決定済みと検討中の区別、②投資総額と初期投資額、③稼働予定と受注、④電力・人材・供給網の制約、⑤収益化の見通しを確認します。"
+        ],
+        [
+          "解説の位置づけ",
+          "この解説はあらかじめ用意した学習ノートを見出しの語句に応じて選んだものです。今回のニュース固有の原因・影響を分析したものではありません。自動分類が合わないときは、元記事を優先してください。"
+        ]
+      ],
+      "glossary": [
+        [
+          "設備投資",
+          "将来の事業のため工場・機械・システムなどに資金を使うこと。"
+        ]
+      ],
+      "learning_sources": [
+        {
+          "name": "経済産業省：公式情報",
+          "url": "https://www.meti.go.jp/"
         }
       ],
       "new_since_last": true
@@ -359,7 +423,7 @@
           "url": "https://www.boj.or.jp/mopo/outline/index.htm"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "e624af6fcf6c008214dc",
@@ -427,7 +491,7 @@
           "url": "https://www.fsa.go.jp/policy/nisa2/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "c51838eee72015f0a040",
@@ -495,7 +559,7 @@
           "url": "https://www.fsa.go.jp/policy/nisa2/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "8ecb58026e2a8570f10a",
@@ -775,18 +839,18 @@
           "url": "https://www.mof.go.jp/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
-      "id": "3ee64cf31f7bf6eb60ee",
+      "id": "5a1d208b775530bed70c",
       "cat": "AI・産業",
       "tag": "報道見出し",
       "date": "12/17",
-      "published_at": "2026-12-17T09:06+09:00",
+      "published_at": "2026-12-17T10:13+09:00",
       "date_precision": "minute",
-      "title": "日経平均株価、一時800円高 AI半導体関連株が全面高",
+      "title": "東証10時 日経平均は一段高 AI半導体に買い続く、一時1100円高",
       "lead": "報道機関の見出しです。本文・正確な条件は出典を確認してください。",
-      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56S0l0Si1scmhUUEE5ekQ0elZ1cFpONXAwVjlNMjJWRy02aEhjbmRxUDQyckJxNHd4Q3hNMmZwTHFuRTN0Y2stY2ZtRHZBeVdaZndrUkUxMHM2OTB3NmJrUm1kY1FJRm10cUdmOQ?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44cVZEcFFBM0JqMEpMSzNuV1VBbGlSeDFiZWg1WWZqOFhfT0JoUE9BdVQ3QWp4YVJUYVJwVWg0bllBUEJaVFZ5OHZwbnpvNWZBXzR3YnBFampveW1KNVBtX25xdkdvUENUSkxXUQ?oc=5",
       "source_kind": "press_search",
       "publisher": "日本経済新聞",
       "publisher_domain": "www.nikkei.com",
@@ -794,7 +858,7 @@
       "sources": [
         {
           "name": "日本経済新聞",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56S0l0Si1scmhUUEE5ekQ0elZ1cFpONXAwVjlNMjJWRy02aEhjbmRxUDQyckJxNHd4Q3hNMmZwTHFuRTN0Y2stY2ZtRHZBeVdaZndrUkUxMHM2OTB3NmJrUm1kY1FJRm10cUdmOQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44cVZEcFFBM0JqMEpMSzNuV1VBbGlSeDFiZWg1WWZqOFhfT0JoUE9BdVQ3QWp4YVJUYVJwVWg0bllBUEJaVFZ5OHZwbnpvNWZBXzR3YnBFampveW1KNVBtX25xdkdvUENUSkxXUQ?oc=5"
         }
       ],
       "quality": "fixed_learning",
@@ -808,7 +872,7 @@
       "sections": [
         [
           "今回の取得範囲",
-          "日本経済新聞が配信した見出し・リンク・公開日時（2026-12-17 09:06 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
+          "日本経済新聞が配信した見出し・リンク・公開日時（2026-12-17 10:13 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
         ],
         [
           "基礎知識｜AI・産業のニュース（一般論）",
@@ -911,7 +975,7 @@
           "url": "https://www.boj.or.jp/mopo/outline/index.htm"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "75df221cab37745b28af",
@@ -983,70 +1047,6 @@
           "url": "https://www.boj.or.jp/mopo/outline/index.htm"
         }
       ],
-      "new_since_last": true
-    },
-    {
-      "id": "dbc87556de332b082670",
-      "cat": "国際情勢",
-      "tag": "報道見出し",
-      "date": "12/16",
-      "published_at": "2026-12-16T12:36+09:00",
-      "date_precision": "minute",
-      "title": "行き詰まるトランプ関税、主導権は習氏に「AI・鉱物・マネー」ゆがむ世界",
-      "lead": "報道機関の見出しです。本文・正確な条件は出典を確認してください。",
-      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NQmR0cktBTTFYVmlWamMxWDNMQlVXNWRmZThmdFVIS0F3NFJTNmhiNVQ2eGkwMG1ZRm5xdVlhTXljNVAzU2FOWXBHdUFXNk10QkFUZDlfNnl0UDVmc3Y4aGRiZVVmMGh0ZnNhMw?oc=5",
-      "source_kind": "press_search",
-      "publisher": "日本経済新聞",
-      "publisher_domain": "www.nikkei.com",
-      "language": "ja",
-      "sources": [
-        {
-          "name": "日本経済新聞",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NQmR0cktBTTFYVmlWamMxWDNMQlVXNWRmZThmdFVIS0F3NFJTNmhiNVQ2eGkwMG1ZRm5xdVlhTXljNVAzU2FOWXBHdUFXNk10QkFUZDlfNnl0UDVmc3Y4aGRiZVVmMGh0ZnNhMw?oc=5"
-        }
-      ],
-      "quality": "fixed_learning",
-      "age_label": "24時間以内",
-      "read": 3,
-      "icon": "🌍",
-      "tone": "amber",
-      "selection_reason": "金利・為替・景気を通じて投資と生活に関わる",
-      "learning_topic": "AI・産業のニュース",
-      "learning_authored_on": "2026-10-22",
-      "sections": [
-        [
-          "今回の取得範囲",
-          "日本経済新聞が配信した見出し・リンク・公開日時（2026-12-16 12:36 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
-        ],
-        [
-          "基礎知識｜AI・産業のニュース（一般論）",
-          "技術の発表、実証実験、受注、生産開始、売上計上は、それぞれ異なる段階です。大きな投資額が発表されても、全額の支出や将来の利益が確定したとは限りません。"
-        ],
-        [
-          "生活や投資とのつながり（一般論）",
-          "一般に設備投資は、装置や建設などの需要につながる一方、投資する企業には資金負担が生じます。産業全体への追い風と、個々の企業が利益を得られるかは別に評価します。"
-        ],
-        [
-          "元記事で確認したいこと",
-          "元記事で①決定済みと検討中の区別、②投資総額と初期投資額、③稼働予定と受注、④電力・人材・供給網の制約、⑤収益化の見通しを確認します。"
-        ],
-        [
-          "解説の位置づけ",
-          "この解説はあらかじめ用意した学習ノートを見出しの語句に応じて選んだものです。今回のニュース固有の原因・影響を分析したものではありません。自動分類が合わないときは、元記事を優先してください。"
-        ]
-      ],
-      "glossary": [
-        [
-          "設備投資",
-          "将来の事業のため工場・機械・システムなどに資金を使うこと。"
-        ]
-      ],
-      "learning_sources": [
-        {
-          "name": "経済産業省：公式情報",
-          "url": "https://www.meti.go.jp/"
-        }
-      ],
       "new_since_last": false
     }
   ],
@@ -1073,10 +1073,10 @@
       "name": "財務省",
       "kind": "primary",
       "ok": true,
-      "eligible": 37,
+      "eligible": 38,
       "dropped": {
         "out_of_scope": 1,
-        "out_of_time_window": 62
+        "out_of_time_window": 61
       }
     },
     {
@@ -1125,27 +1125,27 @@
       "name": "報道見出し検索：日本経済",
       "kind": "press_search",
       "ok": true,
-      "eligible": 30,
+      "eligible": 26,
       "dropped": {
-        "publisher_not_allowed": 70
+        "publisher_not_allowed": 74
       }
     },
     {
       "name": "報道見出し検索：世界経済",
       "kind": "press_search",
       "ok": true,
-      "eligible": 5,
+      "eligible": 4,
       "dropped": {
-        "publisher_not_allowed": 40
+        "publisher_not_allowed": 42
       }
     },
     {
       "name": "報道見出し検索：金融政策",
       "kind": "press_search",
       "ok": true,
-      "eligible": 21,
+      "eligible": 23,
       "dropped": {
-        "publisher_not_allowed": 79
+        "publisher_not_allowed": 77
       }
     },
     {
@@ -1161,27 +1161,27 @@
       "name": "報道見出し検索：国際情勢",
       "kind": "press_search",
       "ok": true,
-      "eligible": 27,
+      "eligible": 26,
       "dropped": {
-        "publisher_not_allowed": 73
+        "publisher_not_allowed": 74
       }
     },
     {
       "name": "報道見出し検索：AI・産業",
       "kind": "press_search",
       "ok": true,
-      "eligible": 33,
+      "eligible": 30,
       "dropped": {
-        "publisher_not_allowed": 67
+        "publisher_not_allowed": 70
       }
     },
     {
       "name": "報道見出し検索：資産形成",
       "kind": "press_search",
       "ok": true,
-      "eligible": 7,
+      "eligible": 8,
       "dropped": {
-        "publisher_not_allowed": 93
+        "publisher_not_allowed": 92
       }
     },
     {
@@ -1197,9 +1197,9 @@
       "name": "報道見出し検索：重要セキュリティ",
       "kind": "press_search",
       "ok": true,
-      "eligible": 4,
+      "eligible": 5,
       "dropped": {
-        "publisher_not_allowed": 73
+        "publisher_not_allowed": 77
       }
     },
     {
@@ -1208,7 +1208,7 @@
       "ok": true,
       "eligible": 0,
       "dropped": {
-        "publisher_not_allowed": 44
+        "publisher_not_allowed": 45
       }
     }
   ]

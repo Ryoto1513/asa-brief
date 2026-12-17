@@ -1,5 +1,5 @@
 {
-  "attempted_at": "2026-12-17T11:40:43+09:00",
+  "attempted_at": "2026-12-17T12:32:06+09:00",
   "feeds_total": 17,
   "feeds_ok": 16,
   "feeds": [
@@ -16,10 +16,10 @@
       "name": "財務省",
       "kind": "primary",
       "ok": true,
-      "eligible": 37,
+      "eligible": 38,
       "dropped": {
         "out_of_scope": 1,
-        "out_of_time_window": 62
+        "out_of_time_window": 61
       }
     },
     {
@@ -68,27 +68,27 @@
       "name": "報道見出し検索：日本経済",
       "kind": "press_search",
       "ok": true,
-      "eligible": 30,
+      "eligible": 26,
       "dropped": {
-        "publisher_not_allowed": 70
+        "publisher_not_allowed": 74
       }
     },
     {
       "name": "報道見出し検索：世界経済",
       "kind": "press_search",
       "ok": true,
-      "eligible": 5,
+      "eligible": 4,
       "dropped": {
-        "publisher_not_allowed": 40
+        "publisher_not_allowed": 42
       }
     },
     {
       "name": "報道見出し検索：金融政策",
       "kind": "press_search",
       "ok": true,
-      "eligible": 21,
+      "eligible": 23,
       "dropped": {
-        "publisher_not_allowed": 79
+        "publisher_not_allowed": 77
       }
     },
     {
@@ -104,27 +104,27 @@
       "name": "報道見出し検索：国際情勢",
       "kind": "press_search",
       "ok": true,
-      "eligible": 27,
+      "eligible": 26,
       "dropped": {
-        "publisher_not_allowed": 73
+        "publisher_not_allowed": 74
       }
     },
     {
       "name": "報道見出し検索：AI・産業",
       "kind": "press_search",
       "ok": true,
-      "eligible": 33,
+      "eligible": 30,
       "dropped": {
-        "publisher_not_allowed": 67
+        "publisher_not_allowed": 70
       }
     },
     {
       "name": "報道見出し検索：資産形成",
       "kind": "press_search",
       "ok": true,
-      "eligible": 7,
+      "eligible": 8,
       "dropped": {
-        "publisher_not_allowed": 93
+        "publisher_not_allowed": 92
       }
     },
     {
@@ -140,9 +140,9 @@
       "name": "報道見出し検索：重要セキュリティ",
       "kind": "press_search",
       "ok": true,
-      "eligible": 4,
+      "eligible": 5,
       "dropped": {
-        "publisher_not_allowed": 73
+        "publisher_not_allowed": 77
       }
     },
     {
@@ -151,7 +151,7 @@
       "ok": true,
       "eligible": 0,
       "dropped": {
-        "publisher_not_allowed": 44
+        "publisher_not_allowed": 45
       }
     }
   ],
