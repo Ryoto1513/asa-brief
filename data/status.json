@@ -1,5 +1,5 @@
 {
-  "attempted_at": "2026-12-18T10:38:49+09:00",
+  "attempted_at": "2026-12-18T11:43:50+09:00",
   "feeds_total": 17,
   "feeds_ok": 16,
   "feeds": [
@@ -7,19 +7,19 @@
       "name": "日本銀行",
       "kind": "primary",
       "ok": true,
-      "eligible": 16,
+      "eligible": 15,
       "dropped": {
-        "out_of_time_window": 48
+        "out_of_time_window": 49
       }
     },
     {
       "name": "財務省",
       "kind": "primary",
       "ok": true,
-      "eligible": 37,
+      "eligible": 35,
       "dropped": {
         "out_of_scope": 1,
-        "out_of_time_window": 62
+        "out_of_time_window": 64
       }
     },
     {
@@ -68,9 +68,9 @@
       "name": "報道見出し検索：日本経済",
       "kind": "press_search",
       "ok": true,
-      "eligible": 33,
+      "eligible": 31,
       "dropped": {
-        "publisher_not_allowed": 67
+        "publisher_not_allowed": 69
       }
     },
     {
@@ -87,9 +87,9 @@
       "name": "報道見出し検索：金融政策",
       "kind": "press_search",
       "ok": true,
-      "eligible": 29,
+      "eligible": 32,
       "dropped": {
-        "publisher_not_allowed": 71
+        "publisher_not_allowed": 68
       }
     },
     {
@@ -105,18 +105,18 @@
       "name": "報道見出し検索：国際情勢",
       "kind": "press_search",
       "ok": true,
-      "eligible": 18,
+      "eligible": 17,
       "dropped": {
-        "publisher_not_allowed": 82
+        "publisher_not_allowed": 83
       }
     },
     {
       "name": "報道見出し検索：AI・産業",
       "kind": "press_search",
       "ok": true,
-      "eligible": 23,
+      "eligible": 18,
       "dropped": {
-        "publisher_not_allowed": 77
+        "publisher_not_allowed": 82
       }
     },
     {
@@ -141,16 +141,16 @@
       "name": "報道見出し検索：重要セキュリティ",
       "kind": "press_search",
       "ok": true,
-      "eligible": 6,
+      "eligible": 7,
       "dropped": {
-        "publisher_not_allowed": 94
+        "publisher_not_allowed": 93
       }
     },
     {
       "name": "報道見出し検索：重大な社会動向",
       "kind": "press_search",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "dropped": {
         "publisher_not_allowed": 33
       }
