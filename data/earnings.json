@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-18T11:43:58+09:00",
+  "checked_at": "2026-12-19T10:30:33+09:00",
   "state": "success",
   "items": [
     {
@@ -40,7 +40,7 @@
   "errors": [],
   "schedule": {
     "state": "success",
-    "checked_at": "2026-12-18T11:43:58+09:00",
+    "checked_at": "2026-12-19T10:30:33+09:00",
     "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/",
     "items": [
       {
@@ -57,8 +57,8 @@
         "code": "3086",
         "company": "J.フロント リテイリング",
         "period": "2027-02-28期末・第3四半期",
-        "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan11_1204.xlsx",
-        "source_as_of": "2026-12-03",
+        "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan11_1218.xlsx",
+        "source_as_of": "2026-12-17",
         "stage": "planned"
       },
       {
@@ -66,8 +66,8 @@
         "code": "8233",
         "company": "高島屋",
         "period": "2027-02-28期末・第3四半期",
-        "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan11_1204.xlsx",
-        "source_as_of": "2026-12-03",
+        "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan11_1218.xlsx",
+        "source_as_of": "2026-12-17",
         "stage": "planned"
       },
       {
@@ -75,8 +75,8 @@
         "code": "3382",
         "company": "セブン&アイ・ホールディングス",
         "period": "2027-02-28期末・第3四半期",
-        "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan11_1204.xlsx",
-        "source_as_of": "2026-12-03",
+        "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan11_1218.xlsx",
+        "source_as_of": "2026-12-17",
         "stage": "planned"
       },
       {
@@ -84,8 +84,26 @@
         "code": "6506",
         "company": "安川電機",
         "period": "2027-02-28期末・第3四半期",
-        "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan11_1204.xlsx",
-        "source_as_of": "2026-12-03",
+        "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan11_1218.xlsx",
+        "source_as_of": "2026-12-17",
+        "stage": "planned"
+      },
+      {
+        "date": "2027-01-13",
+        "code": "7453",
+        "company": "良品計画",
+        "period": "2027-08-31期末・第1四半期",
+        "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan11_1218.xlsx",
+        "source_as_of": "2026-12-17",
+        "stage": "planned"
+      },
+      {
+        "date": "2027-01-13",
+        "code": "8267",
+        "company": "イオン",
+        "period": "2027-02-28期末・第3四半期",
+        "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan11_1218.xlsx",
+        "source_as_of": "2026-12-17",
         "stage": "planned"
       },
       {
@@ -93,8 +111,8 @@
         "code": "3697",
         "company": "SHIFT",
         "period": "2027-08-31期末・第1四半期",
-        "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan11_1204.xlsx",
-        "source_as_of": "2026-12-03",
+        "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan11_1218.xlsx",
+        "source_as_of": "2026-12-17",
         "stage": "planned"
       },
       {
@@ -102,8 +120,8 @@
         "code": "6532",
         "company": "ベイカレント",
         "period": "2027-02-28期末・第3四半期",
-        "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan11_1204.xlsx",
-        "source_as_of": "2026-12-03",
+        "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan11_1218.xlsx",
+        "source_as_of": "2026-12-17",
         "stage": "planned"
       },
       {
@@ -111,8 +129,8 @@
         "code": "9602",
         "company": "東宝",
         "period": "2027-02-28期末・第3四半期",
-        "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan11_1204.xlsx",
-        "source_as_of": "2026-12-03",
+        "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan11_1218.xlsx",
+        "source_as_of": "2026-12-17",
         "stage": "planned"
       },
       {
@@ -120,8 +138,8 @@
         "code": "9983",
         "company": "ファーストリテイリング",
         "period": "2027-08-31期末・第1四半期",
-        "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan11_1204.xlsx",
-        "source_as_of": "2026-12-03",
+        "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan11_1218.xlsx",
+        "source_as_of": "2026-12-17",
         "stage": "planned"
       }
     ],
@@ -131,12 +149,12 @@
         "as_of": "2026-12-03"
       },
       {
-        "url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan11_1204.xlsx",
-        "as_of": "2026-12-03"
+        "url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan11_1218.xlsx",
+        "as_of": "2026-12-17"
       }
     ],
     "errors": [],
-    "last_success_at": "2026-12-18T11:43:58+09:00"
+    "last_success_at": "2026-12-19T10:30:33+09:00"
   },
   "message": "指定範囲の一覧を確認しました。詳報の作成とは別です。"
 }
