@@ -1,5 +1,5 @@
 {
-  "attempted_at": "2026-12-20T10:18:19+09:00",
+  "attempted_at": "2026-12-20T11:22:08+09:00",
   "feeds_total": 17,
   "feeds_ok": 16,
   "feeds": [
@@ -86,9 +86,9 @@
       "name": "報道見出し検索：金融政策",
       "kind": "press_search",
       "ok": true,
-      "eligible": 43,
+      "eligible": 42,
       "dropped": {
-        "publisher_not_allowed": 57
+        "publisher_not_allowed": 58
       }
     },
     {
@@ -141,18 +141,18 @@
       "name": "報道見出し検索：重要セキュリティ",
       "kind": "press_search",
       "ok": true,
-      "eligible": 4,
+      "eligible": 5,
       "dropped": {
-        "publisher_not_allowed": 51
+        "publisher_not_allowed": 53
       }
     },
     {
       "name": "報道見出し検索：重大な社会動向",
       "kind": "press_search",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "dropped": {
-        "publisher_not_allowed": 38
+        "publisher_not_allowed": 39
       }
     }
   ],
