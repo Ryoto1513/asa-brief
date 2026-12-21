@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T10:28:43+09:00",
+  "generated_at": "2026-12-21T11:39:36+09:00",
   "edition_date": "2026-12-21",
   "status": "live",
   "editorial_mode": "curated_with_editorial_library",
@@ -147,7 +147,7 @@
           "url": "https://www.jpcert.or.jp/at/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "59fd30e8dc87f071b842",
@@ -219,7 +219,7 @@
           "url": "https://www.jpcert.or.jp/at/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "3b621d318dfb25137fbd",
@@ -291,6 +291,70 @@
           "url": "https://www.boj.or.jp/mopo/outline/index.htm"
         }
       ],
+      "new_since_last": false
+    },
+    {
+      "id": "2be13f9c7cfd04e12dbc",
+      "cat": "社会・重要",
+      "tag": "報道見出し",
+      "date": "12/21",
+      "published_at": "2026-12-21T10:23+09:00",
+      "date_precision": "minute",
+      "title": "『Microsoft 365大規模障害を機に問い直す、自社のデータはどこまで復元できるのか？』というテーマのウェビナーを開催（PR TIMES）",
+      "lead": "報道機関の見出しです。本文・正確な条件は出典を確認してください。",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0tWHZwMl9RNW5TeHdjZVliX000bUVxU2poTHpCQnpCUHgzbHpGMzdiakRwbXI0Y2RWVUZPNy1PcHlpSFB4YVJITnRRdkFyTzVlWFV4MnRaOTRLNXZKM3BaZk5zcFlhQlFZ?oc=5",
+      "source_kind": "press_search",
+      "publisher": "毎日新聞",
+      "publisher_domain": "mainichi.jp",
+      "language": "ja",
+      "sources": [
+        {
+          "name": "毎日新聞",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0tWHZwMl9RNW5TeHdjZVliX000bUVxU2poTHpCQnpCUHgzbHpGMzdiakRwbXI0Y2RWVUZPNy1PcHlpSFB4YVJITnRRdkFyTzVlWFV4MnRaOTRLNXZKM3BaZk5zcFlhQlFZ?oc=5"
+        }
+      ],
+      "quality": "fixed_learning",
+      "age_label": "24時間以内",
+      "read": 3,
+      "icon": "📰",
+      "tone": "slate",
+      "selection_reason": "社会への影響が大きく、知っておきたい動き",
+      "learning_topic": "ニュースの読み方",
+      "learning_authored_on": "2026-10-22",
+      "sections": [
+        [
+          "今回の取得範囲",
+          "毎日新聞が配信した見出し・リンク・公開日時（2026-12-21 10:23 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
+        ],
+        [
+          "基礎知識｜ニュースの読み方（一般論）",
+          "最初に、誰が・いつ・何を発表したのかを確認します。ニュースの公開日と、出来事が起きた日や統計の対象月は違う場合があります。見出しだけで詳細を断定しないようにしましょう。"
+        ],
+        [
+          "生活や投資とのつながり（一般論）",
+          "事実、発表者の見通し、記者の解説は別の情報です。将来の影響は「どの条件が成り立てば、誰に、どの経路で影響するか」と分けて読むと、断定や思い込みを避けやすくなります。"
+        ],
+        [
+          "元記事で確認したいこと",
+          "①元記事と一次資料を開く、②対象期間と比較相手を確認する、③計画と決定を区別する、④異なる立場の説明を比べる、⑤不明点は不明のまま残す、の順に確認しましょう。"
+        ],
+        [
+          "解説の位置づけ",
+          "この解説はあらかじめ用意した学習ノートを見出しの語句に応じて選んだものです。今回のニュース固有の原因・影響を分析したものではありません。自動分類が合わないときは、元記事を優先してください。"
+        ]
+      ],
+      "glossary": [
+        [
+          "一次情報",
+          "当事者や統計作成機関などが直接公表する情報。正しさや中立性の無条件の保証ではありません。"
+        ]
+      ],
+      "learning_sources": [
+        {
+          "name": "総務省統計局：公式情報",
+          "url": "https://www.stat.go.jp/"
+        }
+      ],
       "new_since_last": true
     },
     {
@@ -355,71 +419,7 @@
           "url": "https://www.stat.go.jp/"
         }
       ],
-      "new_since_last": true
-    },
-    {
-      "id": "a88448210c9dc6d33f55",
-      "cat": "社会・重要",
-      "tag": "報道見出し",
-      "date": "12/19",
-      "published_at": "2026-12-19T11:30+09:00",
-      "date_precision": "minute",
-      "title": "ぎっくり腰の服部知事、公務に復帰 「まだ痛い」「緊急事態なので」 [福岡県]",
-      "lead": "報道機関の見出しです。本文・正確な条件は出典を確認してください。",
-      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBpTHBjWnpqU0NSNFUzSE4tanNUbmRSZ0tkY3VLakZkbzlSZ2dLeTh3VUUzemRES1dkaUhPbFpObmg2TnBsXy1mamVuYVZpRXFMc1NsclhYNFZlb1pLOFNqWEpSNDZHZ1JNdGp0dUJB?oc=5",
-      "source_kind": "press_search",
-      "publisher": "朝日新聞",
-      "publisher_domain": "www.asahi.com",
-      "language": "ja",
-      "sources": [
-        {
-          "name": "朝日新聞",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBpTHBjWnpqU0NSNFUzSE4tanNUbmRSZ0tkY3VLakZkbzlSZ2dLeTh3VUUzemRES1dkaUhPbFpObmg2TnBsXy1mamVuYVZpRXFMc1NsclhYNFZlb1pLOFNqWEpSNDZHZ1JNdGp0dUJB?oc=5"
-        }
-      ],
-      "quality": "fixed_learning",
-      "age_label": "48時間以内",
-      "read": 3,
-      "icon": "📰",
-      "tone": "slate",
-      "selection_reason": "社会への影響が大きく、知っておきたい動き",
-      "learning_topic": "ニュースの読み方",
-      "learning_authored_on": "2026-10-22",
-      "sections": [
-        [
-          "今回の取得範囲",
-          "朝日新聞が配信した見出し・リンク・公開日時（2026-12-19 11:30 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
-        ],
-        [
-          "基礎知識｜ニュースの読み方（一般論）",
-          "最初に、誰が・いつ・何を発表したのかを確認します。ニュースの公開日と、出来事が起きた日や統計の対象月は違う場合があります。見出しだけで詳細を断定しないようにしましょう。"
-        ],
-        [
-          "生活や投資とのつながり（一般論）",
-          "事実、発表者の見通し、記者の解説は別の情報です。将来の影響は「どの条件が成り立てば、誰に、どの経路で影響するか」と分けて読むと、断定や思い込みを避けやすくなります。"
-        ],
-        [
-          "元記事で確認したいこと",
-          "①元記事と一次資料を開く、②対象期間と比較相手を確認する、③計画と決定を区別する、④異なる立場の説明を比べる、⑤不明点は不明のまま残す、の順に確認しましょう。"
-        ],
-        [
-          "解説の位置づけ",
-          "この解説はあらかじめ用意した学習ノートを見出しの語句に応じて選んだものです。今回のニュース固有の原因・影響を分析したものではありません。自動分類が合わないときは、元記事を優先してください。"
-        ]
-      ],
-      "glossary": [
-        [
-          "一次情報",
-          "当事者や統計作成機関などが直接公表する情報。正しさや中立性の無条件の保証ではありません。"
-        ]
-      ],
-      "learning_sources": [
-        {
-          "name": "総務省統計局：公式情報",
-          "url": "https://www.stat.go.jp/"
-        }
-      ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "56760933f706035a864e",
@@ -625,74 +625,6 @@
         {
           "name": "日本銀行：金融政策の概要",
           "url": "https://www.boj.or.jp/mopo/outline/index.htm"
-        }
-      ],
-      "new_since_last": false
-    },
-    {
-      "id": "46fb1a17c4995f7c5b97",
-      "cat": "政治・地方自治",
-      "tag": "公式発表",
-      "date": "12/18",
-      "published_at": "2026-12-18T05:00+09:00",
-      "date_precision": "minute",
-      "title": "2025年基準 消費者物価指数 全国 2026年(令和8年)11月分",
-      "lead": "公式配信の見出しです。本文・正確な条件は出典を確認してください。",
-      "source_url": "https://www.soumu.go.jp/menu_news/s-news/01toukei08_01000359.html",
-      "source_kind": "primary",
-      "publisher": "総務省",
-      "publisher_domain": "soumu.go.jp",
-      "language": "ja",
-      "sources": [
-        {
-          "name": "総務省",
-          "url": "https://www.soumu.go.jp/menu_news/s-news/01toukei08_01000359.html"
-        }
-      ],
-      "quality": "fixed_learning",
-      "age_label": "直近7日の公式発表",
-      "read": 3,
-      "icon": "🏛️",
-      "tone": "blue",
-      "selection_reason": "金利・為替・景気を通じて投資と生活に関わる",
-      "learning_topic": "物価のニュース",
-      "learning_authored_on": "2026-10-22",
-      "sections": [
-        [
-          "今回の取得範囲",
-          "総務省が配信した見出し・リンク・公開日時（2026-12-18 05:00 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
-        ],
-        [
-          "基礎知識｜物価のニュース（一般論）",
-          "消費者物価指数（CPI）は、家庭が購入するさまざまな商品・サービスの価格の変化をまとめたものです。特定の商品の値上がりと、物価全体の上昇は分けて考えます。"
-        ],
-        [
-          "生活や投資とのつながり（一般論）",
-          "物価上昇率が小さくなることと、価格そのものが下がることは別です。例えば、価格が100円から103円へ上がり、翌年104円になれば、上昇率は鈍っても価格は上がっています。この数値は説明用で、今日の実測値ではありません。"
-        ],
-        [
-          "元記事で確認したいこと",
-          "元資料で①何月の統計か、②前年同月比か前月比か、③総合指数か特定品目を除く指数か、④速報・改定の区別を確認します。生活への影響は、賃金や自分の支出内容と合わせて考えましょう。"
-        ],
-        [
-          "解説の位置づけ",
-          "この解説はあらかじめ用意した学習ノートを見出しの語句に応じて選んだものです。今回のニュース固有の原因・影響を分析したものではありません。自動分類が合わないときは、元記事を優先してください。"
-        ]
-      ],
-      "glossary": [
-        [
-          "前年同月比",
-          "前年の同じ月と比べた変化率。"
-        ],
-        [
-          "実質",
-          "物価変化の影響を取り除いて考えること。"
-        ]
-      ],
-      "learning_sources": [
-        {
-          "name": "総務省統計局：消費者物価指数のQ&A",
-          "url": "https://www.stat.go.jp/data/cpi/4-1.htm"
         }
       ],
       "new_since_last": false
@@ -1043,6 +975,70 @@
           "url": "https://www.mof.go.jp/"
         }
       ],
+      "new_since_last": false
+    },
+    {
+      "id": "1594024d6ea51867d5bb",
+      "cat": "国際情勢",
+      "tag": "報道見出し",
+      "date": "12/21",
+      "published_at": "2026-12-21T09:29+09:00",
+      "date_precision": "minute",
+      "title": "ＥＵと英国、ＥＶ関税適用回避で合意へ 原産地規則厳格化さらに2年延期",
+      "lead": "報道機関の見出しです。本文・正確な条件は出典を確認してください。",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQb051cEpUaG5LenU5SUk5R1RQRVY5ODBKMC1nWWRaS3lDalNHOW9vUE9Kd0JtWlFpVEZtRXVMaUNzR0Y4Rm1ZZmxJbE1sbnRDQ01TbUxIVnZWeHZtTkhGamlBbUtySnM2U1BudXVqbDV6VjcydUZ3VnpDRi1GdzlNZFphMkRDWVU?oc=5",
+      "source_kind": "press_search",
+      "publisher": "Reuters",
+      "publisher_domain": "www.reuters.com",
+      "language": "ja",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQb051cEpUaG5LenU5SUk5R1RQRVY5ODBKMC1nWWRaS3lDalNHOW9vUE9Kd0JtWlFpVEZtRXVMaUNzR0Y4Rm1ZZmxJbE1sbnRDQ01TbUxIVnZWeHZtTkhGamlBbUtySnM2U1BudXVqbDV6VjcydUZ3VnpDRi1GdzlNZFphMkRDWVU?oc=5"
+        }
+      ],
+      "quality": "fixed_learning",
+      "age_label": "24時間以内",
+      "read": 3,
+      "icon": "🌍",
+      "tone": "amber",
+      "selection_reason": "金利・為替・景気を通じて投資と生活に関わる",
+      "learning_topic": "世界経済・国際情勢のニュース",
+      "learning_authored_on": "2026-10-22",
+      "sections": [
+        [
+          "今回の取得範囲",
+          "Reutersが配信した見出し・リンク・公開日時（2026-12-21 09:29 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
+        ],
+        [
+          "基礎知識｜世界経済・国際情勢のニュース（一般論）",
+          "海外の出来事は、貿易、原材料価格、輸送費、為替などを通じて日本にも影響することがあります。ただし、遠くの出来事がすべて日本企業に同じ影響を与えるわけではありません。"
+        ],
+        [
+          "生活や投資とのつながり（一般論）",
+          "例えば原材料価格の上昇は、資源を買う側には負担、売る側には収益機会になる場合があります。消費者向け価格に転嫁できるか、契約がいつ見直されるかによって、影響の大きさと時期が変わります。"
+        ],
+        [
+          "元記事で確認したいこと",
+          "元記事で①発表主体と当事者、②実施済みか交渉中か、③対象国・品目・期間、④別の当事者の説明、⑤一次資料の有無を確認します。一方の政府の発表だけで状況全体を断定しません。"
+        ],
+        [
+          "解説の位置づけ",
+          "この解説はあらかじめ用意した学習ノートを見出しの語句に応じて選んだものです。今回のニュース固有の原因・影響を分析したものではありません。自動分類が合わないときは、元記事を優先してください。"
+        ]
+      ],
+      "glossary": [
+        [
+          "関税",
+          "国境を越えて輸入される商品などに課される税。"
+        ]
+      ],
+      "learning_sources": [
+        {
+          "name": "財務省：公式情報",
+          "url": "https://www.mof.go.jp/"
+        }
+      ],
       "new_since_last": true
     }
   ],
@@ -1060,7 +1056,7 @@
       "name": "日本銀行",
       "kind": "primary",
       "ok": true,
-      "eligible": 15,
+      "eligible": 17,
       "dropped": {
         "out_of_time_window": 45
       }
@@ -1069,10 +1065,10 @@
       "name": "財務省",
       "kind": "primary",
       "ok": true,
-      "eligible": 39,
+      "eligible": 40,
       "dropped": {
         "out_of_scope": 2,
-        "out_of_time_window": 59
+        "out_of_time_window": 58
       }
     },
     {
@@ -1121,16 +1117,16 @@
       "name": "報道見出し検索：日本経済",
       "kind": "press_search",
       "ok": true,
-      "eligible": 38,
+      "eligible": 35,
       "dropped": {
-        "publisher_not_allowed": 62
+        "publisher_not_allowed": 65
       }
     },
     {
       "name": "報道見出し検索：世界経済",
       "kind": "press_search",
       "ok": true,
-      "eligible": 15,
+      "eligible": 16,
       "dropped": {
         "publisher_not_allowed": 23
       }
@@ -1139,36 +1135,36 @@
       "name": "報道見出し検索：金融政策",
       "kind": "press_search",
       "ok": true,
-      "eligible": 17,
+      "eligible": 16,
       "dropped": {
-        "publisher_not_allowed": 83
+        "publisher_not_allowed": 84
       }
     },
     {
       "name": "報道見出し検索：政治・地方自治",
       "kind": "press_search",
       "ok": true,
-      "eligible": 13,
+      "eligible": 15,
       "dropped": {
-        "publisher_not_allowed": 87
+        "publisher_not_allowed": 85
       }
     },
     {
       "name": "報道見出し検索：国際情勢",
       "kind": "press_search",
       "ok": true,
-      "eligible": 25,
+      "eligible": 24,
       "dropped": {
-        "publisher_not_allowed": 75
+        "publisher_not_allowed": 76
       }
     },
     {
       "name": "報道見出し検索：AI・産業",
       "kind": "press_search",
       "ok": true,
-      "eligible": 14,
+      "eligible": 13,
       "dropped": {
-        "publisher_not_allowed": 86
+        "publisher_not_allowed": 87
       }
     },
     {
@@ -1195,7 +1191,7 @@
       "ok": true,
       "eligible": 5,
       "dropped": {
-        "publisher_not_allowed": 35
+        "publisher_not_allowed": 34
       }
     },
     {
@@ -1204,7 +1200,7 @@
       "ok": true,
       "eligible": 2,
       "dropped": {
-        "publisher_not_allowed": 36
+        "publisher_not_allowed": 37
       }
     }
   ]

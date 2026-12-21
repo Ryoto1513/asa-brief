@@ -1,5 +1,5 @@
 {
-  "attempted_at": "2026-12-21T10:28:43+09:00",
+  "attempted_at": "2026-12-21T11:39:36+09:00",
   "feeds_total": 17,
   "feeds_ok": 16,
   "feeds": [
@@ -7,7 +7,7 @@
       "name": "日本銀行",
       "kind": "primary",
       "ok": true,
-      "eligible": 15,
+      "eligible": 17,
       "dropped": {
         "out_of_time_window": 45
       }
@@ -16,10 +16,10 @@
       "name": "財務省",
       "kind": "primary",
       "ok": true,
-      "eligible": 39,
+      "eligible": 40,
       "dropped": {
         "out_of_scope": 2,
-        "out_of_time_window": 59
+        "out_of_time_window": 58
       }
     },
     {
@@ -68,16 +68,16 @@
       "name": "報道見出し検索：日本経済",
       "kind": "press_search",
       "ok": true,
-      "eligible": 38,
+      "eligible": 35,
       "dropped": {
-        "publisher_not_allowed": 62
+        "publisher_not_allowed": 65
       }
     },
     {
       "name": "報道見出し検索：世界経済",
       "kind": "press_search",
       "ok": true,
-      "eligible": 15,
+      "eligible": 16,
       "dropped": {
         "publisher_not_allowed": 23
       }
@@ -86,36 +86,36 @@
       "name": "報道見出し検索：金融政策",
       "kind": "press_search",
       "ok": true,
-      "eligible": 17,
+      "eligible": 16,
       "dropped": {
-        "publisher_not_allowed": 83
+        "publisher_not_allowed": 84
       }
     },
     {
       "name": "報道見出し検索：政治・地方自治",
       "kind": "press_search",
       "ok": true,
-      "eligible": 13,
+      "eligible": 15,
       "dropped": {
-        "publisher_not_allowed": 87
+        "publisher_not_allowed": 85
       }
     },
     {
       "name": "報道見出し検索：国際情勢",
       "kind": "press_search",
       "ok": true,
-      "eligible": 25,
+      "eligible": 24,
       "dropped": {
-        "publisher_not_allowed": 75
+        "publisher_not_allowed": 76
       }
     },
     {
       "name": "報道見出し検索：AI・産業",
       "kind": "press_search",
       "ok": true,
-      "eligible": 14,
+      "eligible": 13,
       "dropped": {
-        "publisher_not_allowed": 86
+        "publisher_not_allowed": 87
       }
     },
     {
@@ -142,7 +142,7 @@
       "ok": true,
       "eligible": 5,
       "dropped": {
-        "publisher_not_allowed": 35
+        "publisher_not_allowed": 34
       }
     },
     {
@@ -151,7 +151,7 @@
       "ok": true,
       "eligible": 2,
       "dropped": {
-        "publisher_not_allowed": 36
+        "publisher_not_allowed": 37
       }
     }
   ],
