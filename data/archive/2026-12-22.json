@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T12:26:40+09:00",
+  "generated_at": "2026-12-22T13:12:31+09:00",
   "edition_date": "2026-12-22",
   "status": "live",
   "editorial_mode": "curated_with_editorial_library",
@@ -147,7 +147,7 @@
           "url": "https://www.jpcert.or.jp/at/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "4c23352c58a47429cba9",
@@ -222,6 +222,74 @@
       "new_since_last": false
     },
     {
+      "id": "2f1f2b023569bcde6045",
+      "cat": "日本経済",
+      "tag": "公式発表",
+      "date": "12/22",
+      "published_at": "2026-12-22T13:10+09:00",
+      "date_precision": "minute",
+      "title": "関税・外国為替等審議会 関税分科会（令和8年11月20日開催）議事録",
+      "lead": "公式配信の見出しです。本文・正確な条件は出典を確認してください。",
+      "source_url": "https://www.mof.go.jp/about_mof/councils/customs_foreign_exchange/sub-of_customs/proceedings_customs/proceedings/kana20261120.html",
+      "source_kind": "primary",
+      "publisher": "財務省",
+      "publisher_domain": "mof.go.jp",
+      "language": "ja",
+      "sources": [
+        {
+          "name": "財務省",
+          "url": "https://www.mof.go.jp/about_mof/councils/customs_foreign_exchange/sub-of_customs/proceedings_customs/proceedings/kana20261120.html"
+        }
+      ],
+      "quality": "fixed_learning",
+      "age_label": "24時間以内",
+      "read": 3,
+      "icon": "📈",
+      "tone": "teal",
+      "selection_reason": "金利・為替・景気を通じて投資と生活に関わる",
+      "learning_topic": "為替のニュース",
+      "learning_authored_on": "2026-10-22",
+      "sections": [
+        [
+          "今回の取得範囲",
+          "財務省が配信した見出し・リンク・公開日時（2026-12-22 13:10 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
+        ],
+        [
+          "基礎知識｜為替のニュース（一般論）",
+          "為替相場は、異なる通貨を交換するときの比率です。「1ドルに必要な円」が増える場合は、ドルに対して円が安くなっています。表示の向きと比較する時刻を確認しましょう。"
+        ],
+        [
+          "生活や投資とのつながり（一般論）",
+          "一般論として、円安は輸入品の円建て費用を増やしやすい一方、海外売上を円に換算する企業には追い風になることがあります。実際の影響は原料の調達先、海外生産、為替予約などで異なります。"
+        ],
+        [
+          "元記事で確認したいこと",
+          "元記事で①変動した期間、②日米の金利見通し、③原材料価格、④企業ごとの海外売上と輸入費用を確認します。一つのニュースだけで為替変動の原因を確定しないことが大切です。"
+        ],
+        [
+          "解説の位置づけ",
+          "この解説はあらかじめ用意した学習ノートを見出しの語句に応じて選んだものです。今回のニュース固有の原因・影響を分析したものではありません。自動分類が合わないときは、元記事を優先してください。"
+        ]
+      ],
+      "glossary": [
+        [
+          "円安",
+          "ある外国通貨に対して円の価値が下がること。"
+        ]
+      ],
+      "learning_sources": [
+        {
+          "name": "日本銀行：教えて！にちぎん",
+          "url": "https://www.boj.or.jp/about/education/oshiete/"
+        },
+        {
+          "name": "日本銀行：金融政策の概要",
+          "url": "https://www.boj.or.jp/mopo/outline/index.htm"
+        }
+      ],
+      "new_since_last": true
+    },
+    {
       "id": "a4fd3dc8625c1a92d6ff",
       "cat": "日本経済",
       "tag": "公式発表",
@@ -291,7 +359,7 @@
           "url": "https://www.boj.or.jp/mopo/outline/index.htm"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "a0c4626c84c066ad0b51",
@@ -355,7 +423,7 @@
           "url": "https://www.stat.go.jp/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "25d1e9b00d8228092dd4",
@@ -419,7 +487,7 @@
           "url": "https://www.stat.go.jp/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "a8309aa84206d44710dd",
@@ -483,7 +551,7 @@
           "url": "https://www.stat.go.jp/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "8dde1c9f8190092e7113",
@@ -547,7 +615,7 @@
           "url": "https://www.stat.go.jp/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "07917ec59aaeb70b7ffd",
@@ -615,7 +683,7 @@
           "url": "https://www.fsa.go.jp/policy/nisa2/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "dd09df7951b39f6c569c",
@@ -683,75 +751,7 @@
           "url": "https://www.fsa.go.jp/policy/nisa2/"
         }
       ],
-      "new_since_last": true
-    },
-    {
-      "id": "31404ff2936a75c5f652",
-      "cat": "日本経済",
-      "tag": "報道見出し",
-      "date": "12/21",
-      "published_at": "2026-12-21T18:00+09:00",
-      "date_precision": "minute",
-      "title": "景気「緩やかに回復」維持 12月の月例報告、業況判断は上方修正",
-      "lead": "報道機関の見出しです。本文・正確な条件は出典を確認してください。",
-      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjQzM1RTI0eVEyNE12OHpQTVJ1TlpyczZuTVpDSXhBTXZIdkR6TjYyUWtBZ1U3Z0VDdGdhekktdERsNnFjT09MLXlHdlJNOFNjZldjSlJnWWRmM3JEUU1Edi1acklZX0FrQmNUTg?oc=5",
-      "source_kind": "press_search",
-      "publisher": "日本経済新聞",
-      "publisher_domain": "www.nikkei.com",
-      "language": "ja",
-      "sources": [
-        {
-          "name": "日本経済新聞",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjQzM1RTI0eVEyNE12OHpQTVJ1TlpyczZuTVpDSXhBTXZIdkR6TjYyUWtBZ1U3Z0VDdGdhekktdERsNnFjT09MLXlHdlJNOFNjZldjSlJnWWRmM3JEUU1Edi1acklZX0FrQmNUTg?oc=5"
-        }
-      ],
-      "quality": "fixed_learning",
-      "age_label": "24時間以内",
-      "read": 3,
-      "icon": "📈",
-      "tone": "teal",
-      "selection_reason": "企業の業績・見通し・株主還元に関わる",
-      "learning_topic": "決算・日本株のニュース",
-      "learning_authored_on": "2026-10-22",
-      "sections": [
-        [
-          "今回の取得範囲",
-          "日本経済新聞が配信した見出し・リンク・公開日時（2026-12-21 18:00 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
-        ],
-        [
-          "基礎知識｜決算・日本株のニュース（一般論）",
-          "売上は商品やサービスを販売して得た収入、利益はそこから費用を差し引いた結果です。売上が増えていても、原材料費や人件費がそれ以上に増えると利益は減る場合があります。"
-        ],
-        [
-          "生活や投資とのつながり（一般論）",
-          "株価は足元の業績だけでなく、将来の期待や金利にも左右されます。好決算でも事前の期待を下回れば値下がりする場合があります。「利益が増えた」ことと「今の株価が割安」なことは別です。"
-        ],
-        [
-          "元記事で確認したいこと",
-          "企業のIR資料で①対象期間、②前年との比較、③営業利益と一時的な損益、④会社の通期予想、⑤売上を現金として回収できているかを確認します。銘柄の購入推奨ではありません。"
-        ],
-        [
-          "解説の位置づけ",
-          "この解説はあらかじめ用意した学習ノートを見出しの語句に応じて選んだものです。今回のニュース固有の原因・影響を分析したものではありません。自動分類が合わないときは、元記事を優先してください。"
-        ]
-      ],
-      "glossary": [
-        [
-          "営業利益",
-          "本業の収益力を考える際に使われる利益指標。"
-        ],
-        [
-          "IR",
-          "企業が投資家に向けて行う情報開示や説明。"
-        ]
-      ],
-      "learning_sources": [
-        {
-          "name": "金融庁：NISAの情報",
-          "url": "https://www.fsa.go.jp/policy/nisa2/"
-        }
-      ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "d906b058677b23e97584",
@@ -970,23 +970,23 @@
       "new_since_last": false
     },
     {
-      "id": "ef8fed5cc8e11f07764d",
+      "id": "352014ae95cbe5847b3a",
       "cat": "国際情勢",
       "tag": "報道見出し",
       "date": "12/22",
-      "published_at": "2026-12-22T11:33+09:00",
+      "published_at": "2026-12-22T12:15+09:00",
       "date_precision": "minute",
-      "title": "【速報】トランプ関税訴訟、プレステ購入者敗訴",
+      "title": "英EU、EV関税の適用を2年延期で合意 バッテリー域内生産進まず",
       "lead": "報道機関の見出しです。本文・正確な条件は出典を確認してください。",
-      "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE02SHNkVFdUTXVuUG9wcm54cUJrRkhuWkloRTN5MWtlVlFEMFNYQ1lJeVFWTlVrSFlLMFdOaXNIQWJJY2hMeGJNbWVnOA?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3SENZTWxiS3Q3RFBiWUxlU24wbVFCR1NYVXo0cUk0YjY2Z0k2dGQwRjZaamdtdHpabmZjYWJGREpFZkJyOVBwVW5jWDJjQ091UUUyUW4ycDJ1dUEzTXFxQXBtWkd4eWRsSWg3bTJfNjZBNjFiamow?oc=5",
       "source_kind": "press_search",
-      "publisher": "47NEWS",
-      "publisher_domain": "www.47news.jp",
+      "publisher": "日本経済新聞",
+      "publisher_domain": "www.nikkei.com",
       "language": "ja",
       "sources": [
         {
-          "name": "47NEWS",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE02SHNkVFdUTXVuUG9wcm54cUJrRkhuWkloRTN5MWtlVlFEMFNYQ1lJeVFWTlVrSFlLMFdOaXNIQWJJY2hMeGJNbWVnOA?oc=5"
+          "name": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3SENZTWxiS3Q3RFBiWUxlU24wbVFCR1NYVXo0cUk0YjY2Z0k2dGQwRjZaamdtdHpabmZjYWJGREpFZkJyOVBwVW5jWDJjQ091UUUyUW4ycDJ1dUEzTXFxQXBtWkd4eWRsSWg3bTJfNjZBNjFiamow?oc=5"
         }
       ],
       "quality": "fixed_learning",
@@ -1000,7 +1000,7 @@
       "sections": [
         [
           "今回の取得範囲",
-          "47NEWSが配信した見出し・リンク・公開日時（2026-12-22 11:33 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
+          "日本経済新聞が配信した見出し・リンク・公開日時（2026-12-22 12:15 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
         ],
         [
           "基礎知識｜世界経済・国際情勢のニュース（一般論）",
@@ -1050,17 +1050,17 @@
       "ok": true,
       "eligible": 19,
       "dropped": {
-        "out_of_time_window": 44
+        "out_of_time_window": 43
       }
     },
     {
       "name": "財務省",
       "kind": "primary",
       "ok": true,
-      "eligible": 40,
+      "eligible": 41,
       "dropped": {
         "out_of_scope": 2,
-        "out_of_time_window": 58
+        "out_of_time_window": 57
       }
     },
     {
@@ -1109,9 +1109,9 @@
       "name": "報道見出し検索：日本経済",
       "kind": "press_search",
       "ok": true,
-      "eligible": 40,
+      "eligible": 38,
       "dropped": {
-        "publisher_not_allowed": 60
+        "publisher_not_allowed": 62
       }
     },
     {
@@ -1120,16 +1120,16 @@
       "ok": true,
       "eligible": 14,
       "dropped": {
-        "publisher_not_allowed": 33
+        "publisher_not_allowed": 30
       }
     },
     {
       "name": "報道見出し検索：金融政策",
       "kind": "press_search",
       "ok": true,
-      "eligible": 17,
+      "eligible": 16,
       "dropped": {
-        "publisher_not_allowed": 83
+        "publisher_not_allowed": 84
       }
     },
     {
@@ -1146,18 +1146,18 @@
       "name": "報道見出し検索：国際情勢",
       "kind": "press_search",
       "ok": true,
-      "eligible": 23,
+      "eligible": 27,
       "dropped": {
-        "publisher_not_allowed": 77
+        "publisher_not_allowed": 73
       }
     },
     {
       "name": "報道見出し検索：AI・産業",
       "kind": "press_search",
       "ok": true,
-      "eligible": 16,
+      "eligible": 14,
       "dropped": {
-        "publisher_not_allowed": 84
+        "publisher_not_allowed": 86
       }
     },
     {
@@ -1184,7 +1184,7 @@
       "ok": true,
       "eligible": 7,
       "dropped": {
-        "publisher_not_allowed": 53
+        "publisher_not_allowed": 54
       }
     },
     {
