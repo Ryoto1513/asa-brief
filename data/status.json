@@ -1,5 +1,5 @@
 {
-  "attempted_at": "2026-12-23T11:44:45+09:00",
+  "attempted_at": "2026-12-23T12:39:20+09:00",
   "feeds_total": 17,
   "feeds_ok": 16,
   "feeds": [
@@ -16,10 +16,10 @@
       "name": "財務省",
       "kind": "primary",
       "ok": true,
-      "eligible": 40,
+      "eligible": 39,
       "dropped": {
         "out_of_scope": 2,
-        "out_of_time_window": 58
+        "out_of_time_window": 59
       }
     },
     {
@@ -66,18 +66,18 @@
       "name": "報道見出し検索：日本経済",
       "kind": "press_search",
       "ok": true,
-      "eligible": 34,
+      "eligible": 31,
       "dropped": {
-        "publisher_not_allowed": 66
+        "publisher_not_allowed": 69
       }
     },
     {
       "name": "報道見出し検索：世界経済",
       "kind": "press_search",
       "ok": true,
-      "eligible": 2,
+      "eligible": 3,
       "dropped": {
-        "publisher_not_allowed": 37
+        "publisher_not_allowed": 42
       }
     },
     {
@@ -86,7 +86,7 @@
       "ok": true,
       "eligible": 22,
       "dropped": {
-        "publisher_not_allowed": 77
+        "publisher_not_allowed": 78
       }
     },
     {
@@ -103,18 +103,18 @@
       "name": "報道見出し検索：国際情勢",
       "kind": "press_search",
       "ok": true,
-      "eligible": 35,
+      "eligible": 37,
       "dropped": {
-        "publisher_not_allowed": 65
+        "publisher_not_allowed": 63
       }
     },
     {
       "name": "報道見出し検索：AI・産業",
       "kind": "press_search",
       "ok": true,
-      "eligible": 25,
+      "eligible": 26,
       "dropped": {
-        "publisher_not_allowed": 75
+        "publisher_not_allowed": 74
       }
     },
     {
@@ -141,7 +141,7 @@
       "ok": true,
       "eligible": 6,
       "dropped": {
-        "publisher_not_allowed": 48
+        "publisher_not_allowed": 46
       }
     },
     {
@@ -150,7 +150,7 @@
       "ok": true,
       "eligible": 8,
       "dropped": {
-        "publisher_not_allowed": 85
+        "publisher_not_allowed": 87
       }
     }
   ],
