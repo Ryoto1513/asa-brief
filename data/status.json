@@ -1,5 +1,5 @@
 {
-  "attempted_at": "2026-12-23T12:39:20+09:00",
+  "attempted_at": "2026-12-24T11:52:30+09:00",
   "feeds_total": 17,
   "feeds_ok": 16,
   "feeds": [
@@ -7,19 +7,19 @@
       "name": "日本銀行",
       "kind": "primary",
       "ok": true,
-      "eligible": 22,
+      "eligible": 21,
       "dropped": {
-        "out_of_time_window": 45
+        "out_of_time_window": 48
       }
     },
     {
       "name": "財務省",
       "kind": "primary",
       "ok": true,
-      "eligible": 39,
+      "eligible": 37,
       "dropped": {
         "out_of_scope": 2,
-        "out_of_time_window": 59
+        "out_of_time_window": 61
       }
     },
     {
@@ -33,18 +33,18 @@
       "name": "総務省統計局",
       "kind": "primary",
       "ok": true,
-      "eligible": 6,
+      "eligible": 7,
       "dropped": {
-        "out_of_time_window": 9
+        "out_of_time_window": 8
       }
     },
     {
       "name": "総務省",
       "kind": "primary",
       "ok": true,
-      "eligible": 5,
+      "eligible": 8,
       "dropped": {
-        "out_of_scope": 15
+        "out_of_scope": 12
       }
     },
     {
@@ -66,64 +66,63 @@
       "name": "報道見出し検索：日本経済",
       "kind": "press_search",
       "ok": true,
-      "eligible": 31,
+      "eligible": 32,
       "dropped": {
-        "publisher_not_allowed": 69
+        "publisher_not_allowed": 68
       }
     },
     {
       "name": "報道見出し検索：世界経済",
       "kind": "press_search",
       "ok": true,
-      "eligible": 3,
+      "eligible": 4,
       "dropped": {
-        "publisher_not_allowed": 42
+        "publisher_not_allowed": 48
       }
     },
     {
       "name": "報道見出し検索：金融政策",
       "kind": "press_search",
       "ok": true,
-      "eligible": 22,
+      "eligible": 27,
       "dropped": {
-        "publisher_not_allowed": 78
+        "publisher_not_allowed": 73
       }
     },
     {
       "name": "報道見出し検索：政治・地方自治",
       "kind": "press_search",
       "ok": true,
-      "eligible": 10,
+      "eligible": 9,
       "dropped": {
-        "publisher_not_allowed": 89,
-        "missing_title_or_date": 1
+        "publisher_not_allowed": 91
       }
     },
     {
       "name": "報道見出し検索：国際情勢",
       "kind": "press_search",
       "ok": true,
-      "eligible": 37,
+      "eligible": 32,
       "dropped": {
-        "publisher_not_allowed": 63
+        "publisher_not_allowed": 68
       }
     },
     {
       "name": "報道見出し検索：AI・産業",
       "kind": "press_search",
       "ok": true,
-      "eligible": 26,
+      "eligible": 12,
       "dropped": {
-        "publisher_not_allowed": 74
+        "publisher_not_allowed": 88
       }
     },
     {
       "name": "報道見出し検索：資産形成",
       "kind": "press_search",
       "ok": true,
-      "eligible": 2,
+      "eligible": 3,
       "dropped": {
-        "publisher_not_allowed": 98
+        "publisher_not_allowed": 97
       }
     },
     {
@@ -139,18 +138,18 @@
       "name": "報道見出し検索：重要セキュリティ",
       "kind": "press_search",
       "ok": true,
-      "eligible": 6,
+      "eligible": 5,
       "dropped": {
-        "publisher_not_allowed": 46
+        "publisher_not_allowed": 56
       }
     },
     {
       "name": "報道見出し検索：重大な社会動向",
       "kind": "press_search",
       "ok": true,
-      "eligible": 8,
+      "eligible": 3,
       "dropped": {
-        "publisher_not_allowed": 87
+        "publisher_not_allowed": 41
       }
     }
   ],
