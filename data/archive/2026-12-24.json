@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T11:52:30+09:00",
+  "generated_at": "2026-12-24T12:41:55+09:00",
   "edition_date": "2026-12-24",
   "status": "live",
   "editorial_mode": "curated_with_editorial_library",
@@ -147,7 +147,7 @@
           "url": "https://www.jpcert.or.jp/at/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "5d354c53de48fd0d274b",
@@ -219,7 +219,7 @@
           "url": "https://www.boj.or.jp/mopo/outline/index.htm"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "b009f37ad5d87dba7386",
@@ -283,71 +283,7 @@
           "url": "https://www.stat.go.jp/"
         }
       ],
-      "new_since_last": true
-    },
-    {
-      "id": "3eb0bf81a6fc761f3215",
-      "cat": "社会・重要",
-      "tag": "報道見出し",
-      "date": "12/23",
-      "published_at": "2026-12-23T21:09+09:00",
-      "date_precision": "minute",
-      "title": "広島南署と南消防署、大規模災害想定の合同訓練 51人が捜索搬送の手順確認",
-      "lead": "報道機関の見出しです。本文・正確な条件は出典を確認してください。",
-      "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ZTl93WTNQcEFILWN0Vzc1aVNHWjBTRUY3RnhDUkFad0NvT1VBY2E0d3k0N3QyQ1ppZ0FuSk8tam9iSWhrUXcwSXVmMA?oc=5",
-      "source_kind": "press_search",
-      "publisher": "47NEWS",
-      "publisher_domain": "www.47news.jp",
-      "language": "ja",
-      "sources": [
-        {
-          "name": "47NEWS",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ZTl93WTNQcEFILWN0Vzc1aVNHWjBTRUY3RnhDUkFad0NvT1VBY2E0d3k0N3QyQ1ppZ0FuSk8tam9iSWhrUXcwSXVmMA?oc=5"
-        }
-      ],
-      "quality": "fixed_learning",
-      "age_label": "24時間以内",
-      "read": 3,
-      "icon": "📰",
-      "tone": "slate",
-      "selection_reason": "社会への影響が大きく、知っておきたい動き",
-      "learning_topic": "ニュースの読み方",
-      "learning_authored_on": "2026-10-22",
-      "sections": [
-        [
-          "今回の取得範囲",
-          "47NEWSが配信した見出し・リンク・公開日時（2026-12-23 21:09 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
-        ],
-        [
-          "基礎知識｜ニュースの読み方（一般論）",
-          "最初に、誰が・いつ・何を発表したのかを確認します。ニュースの公開日と、出来事が起きた日や統計の対象月は違う場合があります。見出しだけで詳細を断定しないようにしましょう。"
-        ],
-        [
-          "生活や投資とのつながり（一般論）",
-          "事実、発表者の見通し、記者の解説は別の情報です。将来の影響は「どの条件が成り立てば、誰に、どの経路で影響するか」と分けて読むと、断定や思い込みを避けやすくなります。"
-        ],
-        [
-          "元記事で確認したいこと",
-          "①元記事と一次資料を開く、②対象期間と比較相手を確認する、③計画と決定を区別する、④異なる立場の説明を比べる、⑤不明点は不明のまま残す、の順に確認しましょう。"
-        ],
-        [
-          "解説の位置づけ",
-          "この解説はあらかじめ用意した学習ノートを見出しの語句に応じて選んだものです。今回のニュース固有の原因・影響を分析したものではありません。自動分類が合わないときは、元記事を優先してください。"
-        ]
-      ],
-      "glossary": [
-        [
-          "一次情報",
-          "当事者や統計作成機関などが直接公表する情報。正しさや中立性の無条件の保証ではありません。"
-        ]
-      ],
-      "learning_sources": [
-        {
-          "name": "総務省統計局：公式情報",
-          "url": "https://www.stat.go.jp/"
-        }
-      ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "02e35b8dfe359b369481",
@@ -417,70 +353,6 @@
         {
           "name": "日本銀行：金融政策の概要",
           "url": "https://www.boj.or.jp/mopo/outline/index.htm"
-        }
-      ],
-      "new_since_last": false
-    },
-    {
-      "id": "584db100f446a89c9fbd",
-      "cat": "社会・重要",
-      "tag": "報道見出し",
-      "date": "12/23",
-      "published_at": "2026-12-23T07:42+09:00",
-      "date_precision": "minute",
-      "title": "ペルーで土砂崩れ、少なくとも23人死亡 大規模災害2週連続",
-      "lead": "報道機関の見出しです。本文・正確な条件は出典を確認してください。",
-      "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObmFlQmdISEl2aFFZRGhMMWxJNFNXYk90MnNNTGlvVnQ5QXp4R0RBem1TMFYtYTB1WUtpMjZGYUQ5MFhic25wNUY0dENiVEx0QjFOUTBfLURaMWxTVDBKS3ZYc1ZfcGo2b3gzNHZuX0pLNWNzczNneUpzcnhjZUQtTm5KY1lBU3NScFM0?oc=5",
-      "source_kind": "press_search",
-      "publisher": "Reuters",
-      "publisher_domain": "www.reuters.com",
-      "language": "ja",
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObmFlQmdISEl2aFFZRGhMMWxJNFNXYk90MnNNTGlvVnQ5QXp4R0RBem1TMFYtYTB1WUtpMjZGYUQ5MFhic25wNUY0dENiVEx0QjFOUTBfLURaMWxTVDBKS3ZYc1ZfcGo2b3gzNHZuX0pLNWNzczNneUpzcnhjZUQtTm5KY1lBU3NScFM0?oc=5"
-        }
-      ],
-      "quality": "fixed_learning",
-      "age_label": "48時間以内",
-      "read": 3,
-      "icon": "📰",
-      "tone": "slate",
-      "selection_reason": "社会への影響が大きく、知っておきたい動き",
-      "learning_topic": "ニュースの読み方",
-      "learning_authored_on": "2026-10-22",
-      "sections": [
-        [
-          "今回の取得範囲",
-          "Reutersが配信した見出し・リンク・公開日時（2026-12-23 07:42 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
-        ],
-        [
-          "基礎知識｜ニュースの読み方（一般論）",
-          "最初に、誰が・いつ・何を発表したのかを確認します。ニュースの公開日と、出来事が起きた日や統計の対象月は違う場合があります。見出しだけで詳細を断定しないようにしましょう。"
-        ],
-        [
-          "生活や投資とのつながり（一般論）",
-          "事実、発表者の見通し、記者の解説は別の情報です。将来の影響は「どの条件が成り立てば、誰に、どの経路で影響するか」と分けて読むと、断定や思い込みを避けやすくなります。"
-        ],
-        [
-          "元記事で確認したいこと",
-          "①元記事と一次資料を開く、②対象期間と比較相手を確認する、③計画と決定を区別する、④異なる立場の説明を比べる、⑤不明点は不明のまま残す、の順に確認しましょう。"
-        ],
-        [
-          "解説の位置づけ",
-          "この解説はあらかじめ用意した学習ノートを見出しの語句に応じて選んだものです。今回のニュース固有の原因・影響を分析したものではありません。自動分類が合わないときは、元記事を優先してください。"
-        ]
-      ],
-      "glossary": [
-        [
-          "一次情報",
-          "当事者や統計作成機関などが直接公表する情報。正しさや中立性の無条件の保証ではありません。"
-        ]
-      ],
-      "learning_sources": [
-        {
-          "name": "総務省統計局：公式情報",
-          "url": "https://www.stat.go.jp/"
         }
       ],
       "new_since_last": false
@@ -899,6 +771,70 @@
           "url": "https://www.stat.go.jp/data/cpi/4-1.htm"
         }
       ],
+      "new_since_last": false
+    },
+    {
+      "id": "cc6965945f324d7c94fd",
+      "cat": "AI・産業",
+      "tag": "報道見出し",
+      "date": "12/24",
+      "published_at": "2026-12-24T12:06+09:00",
+      "date_precision": "minute",
+      "title": "日経平均は反発、米半導体株高や原油安好感 商い薄く上値追い限定",
+      "lead": "報道機関の見出しです。本文・正確な条件は出典を確認してください。",
+      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQc2N6RTJWMUZobEE1TUt2Y1EzTEsxeWt6Wjk3QWd4c2lpTGJNTVotUzBlMFVxc3lOaGZzLUhqbkVvUGt2VHlaNFZPdi1FNExoSDhKaEVmMUwzYko2eUJOU2x6TGZlbHB4a1lndS13SWFXek9Dc2dZNmRKWk1TbFExeG93XzNIUQ?oc=5",
+      "source_kind": "press_search",
+      "publisher": "Reuters",
+      "publisher_domain": "www.reuters.com",
+      "language": "ja",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQc2N6RTJWMUZobEE1TUt2Y1EzTEsxeWt6Wjk3QWd4c2lpTGJNTVotUzBlMFVxc3lOaGZzLUhqbkVvUGt2VHlaNFZPdi1FNExoSDhKaEVmMUwzYko2eUJOU2x6TGZlbHB4a1lndS13SWFXek9Dc2dZNmRKWk1TbFExeG93XzNIUQ?oc=5"
+        }
+      ],
+      "quality": "fixed_learning",
+      "age_label": "24時間以内",
+      "read": 3,
+      "icon": "💻",
+      "tone": "slate",
+      "selection_reason": "金利・為替・景気を通じて投資と生活に関わる",
+      "learning_topic": "AI・産業のニュース",
+      "learning_authored_on": "2026-10-22",
+      "sections": [
+        [
+          "今回の取得範囲",
+          "Reutersが配信した見出し・リンク・公開日時（2026-12-24 12:06 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
+        ],
+        [
+          "基礎知識｜AI・産業のニュース（一般論）",
+          "技術の発表、実証実験、受注、生産開始、売上計上は、それぞれ異なる段階です。大きな投資額が発表されても、全額の支出や将来の利益が確定したとは限りません。"
+        ],
+        [
+          "生活や投資とのつながり（一般論）",
+          "一般に設備投資は、装置や建設などの需要につながる一方、投資する企業には資金負担が生じます。産業全体への追い風と、個々の企業が利益を得られるかは別に評価します。"
+        ],
+        [
+          "元記事で確認したいこと",
+          "元記事で①決定済みと検討中の区別、②投資総額と初期投資額、③稼働予定と受注、④電力・人材・供給網の制約、⑤収益化の見通しを確認します。"
+        ],
+        [
+          "解説の位置づけ",
+          "この解説はあらかじめ用意した学習ノートを見出しの語句に応じて選んだものです。今回のニュース固有の原因・影響を分析したものではありません。自動分類が合わないときは、元記事を優先してください。"
+        ]
+      ],
+      "glossary": [
+        [
+          "設備投資",
+          "将来の事業のため工場・機械・システムなどに資金を使うこと。"
+        ]
+      ],
+      "learning_sources": [
+        {
+          "name": "経済産業省：公式情報",
+          "url": "https://www.meti.go.jp/"
+        }
+      ],
       "new_since_last": true
     },
     {
@@ -963,7 +899,7 @@
           "url": "https://www.mof.go.jp/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "99a09f78cb0f3c8a2728",
@@ -1027,6 +963,70 @@
           "url": "https://www.mof.go.jp/"
         }
       ],
+      "new_since_last": false
+    },
+    {
+      "id": "7843e9ecf9ea18ce5d7b",
+      "cat": "世界経済",
+      "tag": "報道見出し",
+      "date": "12/23",
+      "published_at": "2026-12-23T12:02+09:00",
+      "date_precision": "minute",
+      "title": "2027世界経済総予測：原油・天然ガスのホルムズ迂回ルートが強化 リスクは米のイラン再攻撃 深沢幸治",
+      "lead": "報道機関の見出しです。本文・正確な条件は出典を確認してください。",
+      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4Q3QxX3lpVXBzejdqVTI0eEJmTnhrYWVrSnlBZkVLSDgxcV9fLWhWd0VUSWZYTFRDRWFUNkE1Z2kyaEM0bkZqX2J6QldCamlydGFvNFJ4LWkxQk1zQVk2dGR1RDBqX1ZDQVVFVDNqRmFodnlPZU5FWDNxZTVSUjg?oc=5",
+      "source_kind": "press_search",
+      "publisher": "週刊エコノミスト Online",
+      "publisher_domain": "weekly-economist.mainichi.jp",
+      "language": "ja",
+      "sources": [
+        {
+          "name": "週刊エコノミスト Online",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4Q3QxX3lpVXBzejdqVTI0eEJmTnhrYWVrSnlBZkVLSDgxcV9fLWhWd0VUSWZYTFRDRWFUNkE1Z2kyaEM0bkZqX2J6QldCamlydGFvNFJ4LWkxQk1zQVk2dGR1RDBqX1ZDQVVFVDNqRmFodnlPZU5FWDNxZTVSUjg?oc=5"
+        }
+      ],
+      "quality": "fixed_learning",
+      "age_label": "48時間以内",
+      "read": 3,
+      "icon": "🌎",
+      "tone": "violet",
+      "selection_reason": "金利・為替・景気を通じて投資と生活に関わる",
+      "learning_topic": "世界経済・国際情勢のニュース",
+      "learning_authored_on": "2026-10-22",
+      "sections": [
+        [
+          "今回の取得範囲",
+          "週刊エコノミスト Onlineが配信した見出し・リンク・公開日時（2026-12-23 12:02 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
+        ],
+        [
+          "基礎知識｜世界経済・国際情勢のニュース（一般論）",
+          "海外の出来事は、貿易、原材料価格、輸送費、為替などを通じて日本にも影響することがあります。ただし、遠くの出来事がすべて日本企業に同じ影響を与えるわけではありません。"
+        ],
+        [
+          "生活や投資とのつながり（一般論）",
+          "例えば原材料価格の上昇は、資源を買う側には負担、売る側には収益機会になる場合があります。消費者向け価格に転嫁できるか、契約がいつ見直されるかによって、影響の大きさと時期が変わります。"
+        ],
+        [
+          "元記事で確認したいこと",
+          "元記事で①発表主体と当事者、②実施済みか交渉中か、③対象国・品目・期間、④別の当事者の説明、⑤一次資料の有無を確認します。一方の政府の発表だけで状況全体を断定しません。"
+        ],
+        [
+          "解説の位置づけ",
+          "この解説はあらかじめ用意した学習ノートを見出しの語句に応じて選んだものです。今回のニュース固有の原因・影響を分析したものではありません。自動分類が合わないときは、元記事を優先してください。"
+        ]
+      ],
+      "glossary": [
+        [
+          "関税",
+          "国境を越えて輸入される商品などに課される税。"
+        ]
+      ],
+      "learning_sources": [
+        {
+          "name": "財務省：公式情報",
+          "url": "https://www.mof.go.jp/"
+        }
+      ],
       "new_since_last": true
     }
   ],
@@ -1036,8 +1036,8 @@
   "ranking_notice": "投資・大きな社会変化・セキュリティを優先し、採用・入札・会議の事務連絡を除外しています。表示順はルールに基づき、真偽の判定ではありません。",
   "feed_statistics": {
     "feed_count": 17,
-    "feeds_ok": 16,
-    "feeds_failed": 1
+    "feeds_ok": 14,
+    "feeds_failed": 3
   },
   "source_reports": [
     {
@@ -1053,10 +1053,10 @@
       "name": "財務省",
       "kind": "primary",
       "ok": true,
-      "eligible": 37,
+      "eligible": 36,
       "dropped": {
         "out_of_scope": 2,
-        "out_of_time_window": 61
+        "out_of_time_window": 62
       }
     },
     {
@@ -1103,37 +1103,34 @@
       "name": "報道見出し検索：日本経済",
       "kind": "press_search",
       "ok": true,
-      "eligible": 32,
+      "eligible": 28,
       "dropped": {
-        "publisher_not_allowed": 68
+        "publisher_not_allowed": 72
       }
     },
     {
       "name": "報道見出し検索：世界経済",
       "kind": "press_search",
       "ok": true,
-      "eligible": 4,
+      "eligible": 3,
       "dropped": {
-        "publisher_not_allowed": 48
+        "publisher_not_allowed": 55
       }
     },
     {
       "name": "報道見出し検索：金融政策",
       "kind": "press_search",
       "ok": true,
-      "eligible": 27,
+      "eligible": 28,
       "dropped": {
-        "publisher_not_allowed": 73
+        "publisher_not_allowed": 72
       }
     },
     {
       "name": "報道見出し検索：政治・地方自治",
       "kind": "press_search",
-      "ok": true,
-      "eligible": 9,
-      "dropped": {
-        "publisher_not_allowed": 91
-      }
+      "ok": false,
+      "reason": "HTTP 429"
     },
     {
       "name": "報道見出し検索：国際情勢",
@@ -1157,9 +1154,9 @@
       "name": "報道見出し検索：資産形成",
       "kind": "press_search",
       "ok": true,
-      "eligible": 3,
+      "eligible": 2,
       "dropped": {
-        "publisher_not_allowed": 97
+        "publisher_not_allowed": 98
       }
     },
     {
@@ -1177,17 +1174,14 @@
       "ok": true,
       "eligible": 5,
       "dropped": {
-        "publisher_not_allowed": 56
+        "publisher_not_allowed": 55
       }
     },
     {
       "name": "報道見出し検索：重大な社会動向",
       "kind": "press_search",
-      "ok": true,
-      "eligible": 3,
-      "dropped": {
-        "publisher_not_allowed": 41
-      }
+      "ok": false,
+      "reason": "HTTP 429"
     }
   ]
 }
