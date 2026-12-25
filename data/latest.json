@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T11:42:41+09:00",
+  "generated_at": "2026-12-25T12:22:20+09:00",
   "edition_date": "2026-12-25",
   "status": "live",
   "editorial_mode": "curated_with_editorial_library",
@@ -219,7 +219,7 @@
           "url": "https://www.boj.or.jp/mopo/outline/index.htm"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "8138c75b50b4d1e1647c",
@@ -287,7 +287,7 @@
           "url": "https://www.stat.go.jp/data/cpi/4-1.htm"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "892aa600228b15045054",
@@ -355,7 +355,7 @@
           "url": "https://www.stat.go.jp/data/cpi/4-1.htm"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "f883d7062ea643aec344",
@@ -423,7 +423,7 @@
           "url": "https://www.fsa.go.jp/policy/nisa2/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "9546ea3232d6adbff22b",
@@ -491,7 +491,7 @@
           "url": "https://www.fsa.go.jp/policy/nisa2/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "b009f37ad5d87dba7386",
@@ -619,7 +619,7 @@
           "url": "https://www.stat.go.jp/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "e1388b1c86d82cede0e3",
@@ -691,7 +691,7 @@
           "url": "https://www.boj.or.jp/mopo/outline/index.htm"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "02e35b8dfe359b369481",
@@ -764,6 +764,70 @@
         }
       ],
       "new_since_last": false
+    },
+    {
+      "id": "76dbc6e4561f48418e88",
+      "cat": "社会・重要",
+      "tag": "報道見出し",
+      "date": "12/23",
+      "published_at": "2026-12-23T15:56+09:00",
+      "date_precision": "minute",
+      "title": "感染防止策徹底し事業継続を、緊急事態宣言受けて国交省が通知",
+      "lead": "報道機関の見出しです。本文・正確な条件は出典を確認してください。",
+      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOR094T2JLUGpzeDA0M0ozdVI3Q2xzZzhHZllHMDV5VkNVUy03UGN3VmFnaGhtdldQZUt5dGo4eThNYjBHdnBTcmVISVEtQ0s1M21SbGNIMTU0UXl3OEZ3dEpydjNuQUdDNHUtS3dxeTZCVkVLUGdGTDh3LXRBemlwa0VHel8zRVlrTVJYSnhSd1o?oc=5",
+      "source_kind": "press_search",
+      "publisher": "日経クロステック",
+      "publisher_domain": "xtech.nikkei.com",
+      "language": "ja",
+      "sources": [
+        {
+          "name": "日経クロステック",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOR094T2JLUGpzeDA0M0ozdVI3Q2xzZzhHZllHMDV5VkNVUy03UGN3VmFnaGhtdldQZUt5dGo4eThNYjBHdnBTcmVISVEtQ0s1M21SbGNIMTU0UXl3OEZ3dEpydjNuQUdDNHUtS3dxeTZCVkVLUGdGTDh3LXRBemlwa0VHel8zRVlrTVJYSnhSd1o?oc=5"
+        }
+      ],
+      "quality": "fixed_learning",
+      "age_label": "48時間以内",
+      "read": 3,
+      "icon": "📰",
+      "tone": "slate",
+      "selection_reason": "社会への影響が大きく、知っておきたい動き",
+      "learning_topic": "ニュースの読み方",
+      "learning_authored_on": "2026-10-22",
+      "sections": [
+        [
+          "今回の取得範囲",
+          "日経クロステックが配信した見出し・リンク・公開日時（2026-12-23 15:56 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
+        ],
+        [
+          "基礎知識｜ニュースの読み方（一般論）",
+          "最初に、誰が・いつ・何を発表したのかを確認します。ニュースの公開日と、出来事が起きた日や統計の対象月は違う場合があります。見出しだけで詳細を断定しないようにしましょう。"
+        ],
+        [
+          "生活や投資とのつながり（一般論）",
+          "事実、発表者の見通し、記者の解説は別の情報です。将来の影響は「どの条件が成り立てば、誰に、どの経路で影響するか」と分けて読むと、断定や思い込みを避けやすくなります。"
+        ],
+        [
+          "元記事で確認したいこと",
+          "①元記事と一次資料を開く、②対象期間と比較相手を確認する、③計画と決定を区別する、④異なる立場の説明を比べる、⑤不明点は不明のまま残す、の順に確認しましょう。"
+        ],
+        [
+          "解説の位置づけ",
+          "この解説はあらかじめ用意した学習ノートを見出しの語句に応じて選んだものです。今回のニュース固有の原因・影響を分析したものではありません。自動分類が合わないときは、元記事を優先してください。"
+        ]
+      ],
+      "glossary": [
+        [
+          "一次情報",
+          "当事者や統計作成機関などが直接公表する情報。正しさや中立性の無条件の保証ではありません。"
+        ]
+      ],
+      "learning_sources": [
+        {
+          "name": "総務省統計局：公式情報",
+          "url": "https://www.stat.go.jp/"
+        }
+      ],
+      "new_since_last": true
     },
     {
       "id": "f1a1395d60fb36140aa8",
@@ -968,70 +1032,6 @@
         }
       ],
       "new_since_last": false
-    },
-    {
-      "id": "99a09f78cb0f3c8a2728",
-      "cat": "国際情勢",
-      "tag": "報道見出し",
-      "date": "12/23",
-      "published_at": "2026-12-23T17:00+09:00",
-      "date_precision": "minute",
-      "title": "米国とカナダの貿易交渉、「あと少し」も難航 自動車関税引き上げも [トランプ関税]",
-      "lead": "報道機関の見出しです。本文・正確な条件は出典を確認してください。",
-      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mVHhCTFhIUHd0amNtaDZmbmllMFl4S3prNWs5T1ZKb2hqQ3laSG5yVHpjNmtnWHo5Q0R3aTdTREFQQW9wX0lzRkd1ZVBWWkczcmlfT1ZIUzFHMmJ5QVBpaXg4dXhJNTQ?oc=5",
-      "source_kind": "press_search",
-      "publisher": "朝日新聞",
-      "publisher_domain": "www.asahi.com",
-      "language": "ja",
-      "sources": [
-        {
-          "name": "朝日新聞",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mVHhCTFhIUHd0amNtaDZmbmllMFl4S3prNWs5T1ZKb2hqQ3laSG5yVHpjNmtnWHo5Q0R3aTdTREFQQW9wX0lzRkd1ZVBWWkczcmlfT1ZIUzFHMmJ5QVBpaXg4dXhJNTQ?oc=5"
-        }
-      ],
-      "quality": "fixed_learning",
-      "age_label": "48時間以内",
-      "read": 3,
-      "icon": "🌍",
-      "tone": "amber",
-      "selection_reason": "金利・為替・景気を通じて投資と生活に関わる",
-      "learning_topic": "世界経済・国際情勢のニュース",
-      "learning_authored_on": "2026-10-22",
-      "sections": [
-        [
-          "今回の取得範囲",
-          "朝日新聞が配信した見出し・リンク・公開日時（2026-12-23 17:00 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
-        ],
-        [
-          "基礎知識｜世界経済・国際情勢のニュース（一般論）",
-          "海外の出来事は、貿易、原材料価格、輸送費、為替などを通じて日本にも影響することがあります。ただし、遠くの出来事がすべて日本企業に同じ影響を与えるわけではありません。"
-        ],
-        [
-          "生活や投資とのつながり（一般論）",
-          "例えば原材料価格の上昇は、資源を買う側には負担、売る側には収益機会になる場合があります。消費者向け価格に転嫁できるか、契約がいつ見直されるかによって、影響の大きさと時期が変わります。"
-        ],
-        [
-          "元記事で確認したいこと",
-          "元記事で①発表主体と当事者、②実施済みか交渉中か、③対象国・品目・期間、④別の当事者の説明、⑤一次資料の有無を確認します。一方の政府の発表だけで状況全体を断定しません。"
-        ],
-        [
-          "解説の位置づけ",
-          "この解説はあらかじめ用意した学習ノートを見出しの語句に応じて選んだものです。今回のニュース固有の原因・影響を分析したものではありません。自動分類が合わないときは、元記事を優先してください。"
-        ]
-      ],
-      "glossary": [
-        [
-          "関税",
-          "国境を越えて輸入される商品などに課される税。"
-        ]
-      ],
-      "learning_sources": [
-        {
-          "name": "財務省：公式情報",
-          "url": "https://www.mof.go.jp/"
-        }
-      ],
-      "new_since_last": false
     }
   ],
   "markets": [],
@@ -1048,9 +1048,9 @@
       "name": "日本銀行",
       "kind": "primary",
       "ok": true,
-      "eligible": 24,
+      "eligible": 23,
       "dropped": {
-        "out_of_time_window": 51
+        "out_of_time_window": 52
       }
     },
     {
@@ -1083,9 +1083,9 @@
       "name": "総務省",
       "kind": "primary",
       "ok": true,
-      "eligible": 16,
+      "eligible": 17,
       "dropped": {
-        "out_of_scope": 4
+        "out_of_scope": 3
       }
     },
     {
@@ -1107,18 +1107,18 @@
       "name": "報道見出し検索：日本経済",
       "kind": "press_search",
       "ok": true,
-      "eligible": 43,
+      "eligible": 38,
       "dropped": {
-        "publisher_not_allowed": 57
+        "publisher_not_allowed": 62
       }
     },
     {
       "name": "報道見出し検索：世界経済",
       "kind": "press_search",
       "ok": true,
-      "eligible": 2,
+      "eligible": 1,
       "dropped": {
-        "publisher_not_allowed": 40
+        "publisher_not_allowed": 42
       }
     },
     {
@@ -1134,9 +1134,9 @@
       "name": "報道見出し検索：政治・地方自治",
       "kind": "press_search",
       "ok": true,
-      "eligible": 8,
+      "eligible": 7,
       "dropped": {
-        "publisher_not_allowed": 92
+        "publisher_not_allowed": 93
       }
     },
     {
@@ -1152,9 +1152,9 @@
       "name": "報道見出し検索：AI・産業",
       "kind": "press_search",
       "ok": true,
-      "eligible": 19,
+      "eligible": 20,
       "dropped": {
-        "publisher_not_allowed": 81
+        "publisher_not_allowed": 80
       }
     },
     {
@@ -1181,16 +1181,16 @@
       "ok": true,
       "eligible": 3,
       "dropped": {
-        "publisher_not_allowed": 71
+        "publisher_not_allowed": 73
       }
     },
     {
       "name": "報道見出し検索：重大な社会動向",
       "kind": "press_search",
       "ok": true,
-      "eligible": 2,
+      "eligible": 3,
       "dropped": {
-        "publisher_not_allowed": 36
+        "publisher_not_allowed": 39
       }
     }
   ]

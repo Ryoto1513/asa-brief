@@ -1,5 +1,5 @@
 {
-  "attempted_at": "2026-12-25T11:42:41+09:00",
+  "attempted_at": "2026-12-25T12:22:20+09:00",
   "feeds_total": 17,
   "feeds_ok": 16,
   "feeds": [
@@ -7,9 +7,9 @@
       "name": "日本銀行",
       "kind": "primary",
       "ok": true,
-      "eligible": 24,
+      "eligible": 23,
       "dropped": {
-        "out_of_time_window": 51
+        "out_of_time_window": 52
       }
     },
     {
@@ -42,9 +42,9 @@
       "name": "総務省",
       "kind": "primary",
       "ok": true,
-      "eligible": 16,
+      "eligible": 17,
       "dropped": {
-        "out_of_scope": 4
+        "out_of_scope": 3
       }
     },
     {
@@ -66,18 +66,18 @@
       "name": "報道見出し検索：日本経済",
       "kind": "press_search",
       "ok": true,
-      "eligible": 43,
+      "eligible": 38,
       "dropped": {
-        "publisher_not_allowed": 57
+        "publisher_not_allowed": 62
       }
     },
     {
       "name": "報道見出し検索：世界経済",
       "kind": "press_search",
       "ok": true,
-      "eligible": 2,
+      "eligible": 1,
       "dropped": {
-        "publisher_not_allowed": 40
+        "publisher_not_allowed": 42
       }
     },
     {
@@ -93,9 +93,9 @@
       "name": "報道見出し検索：政治・地方自治",
       "kind": "press_search",
       "ok": true,
-      "eligible": 8,
+      "eligible": 7,
       "dropped": {
-        "publisher_not_allowed": 92
+        "publisher_not_allowed": 93
       }
     },
     {
@@ -111,9 +111,9 @@
       "name": "報道見出し検索：AI・産業",
       "kind": "press_search",
       "ok": true,
-      "eligible": 19,
+      "eligible": 20,
       "dropped": {
-        "publisher_not_allowed": 81
+        "publisher_not_allowed": 80
       }
     },
     {
@@ -140,16 +140,16 @@
       "ok": true,
       "eligible": 3,
       "dropped": {
-        "publisher_not_allowed": 71
+        "publisher_not_allowed": 73
       }
     },
     {
       "name": "報道見出し検索：重大な社会動向",
       "kind": "press_search",
       "ok": true,
-      "eligible": 2,
+      "eligible": 3,
       "dropped": {
-        "publisher_not_allowed": 36
+        "publisher_not_allowed": 39
       }
     }
   ],
