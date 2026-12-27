@@ -1,5 +1,5 @@
 {
-  "attempted_at": "2026-12-26T12:21:35+09:00",
+  "attempted_at": "2026-12-27T10:47:20+09:00",
   "feeds_total": 17,
   "feeds_ok": 16,
   "feeds": [
@@ -9,7 +9,7 @@
       "ok": true,
       "eligible": 29,
       "dropped": {
-        "out_of_time_window": 53
+        "out_of_time_window": 47
       }
     },
     {
@@ -66,9 +66,9 @@
       "name": "報道見出し検索：日本経済",
       "kind": "press_search",
       "ok": true,
-      "eligible": 52,
+      "eligible": 45,
       "dropped": {
-        "publisher_not_allowed": 48
+        "publisher_not_allowed": 55
       }
     },
     {
@@ -77,52 +77,52 @@
       "ok": true,
       "eligible": 1,
       "dropped": {
-        "publisher_not_allowed": 31
+        "publisher_not_allowed": 33
       }
     },
     {
       "name": "報道見出し検索：金融政策",
       "kind": "press_search",
       "ok": true,
-      "eligible": 25,
+      "eligible": 7,
       "dropped": {
-        "publisher_not_allowed": 75
+        "publisher_not_allowed": 93
       }
     },
     {
       "name": "報道見出し検索：政治・地方自治",
       "kind": "press_search",
       "ok": true,
-      "eligible": 6,
+      "eligible": 8,
       "dropped": {
-        "publisher_not_allowed": 94
+        "publisher_not_allowed": 92
       }
     },
     {
       "name": "報道見出し検索：国際情勢",
       "kind": "press_search",
       "ok": true,
-      "eligible": 17,
+      "eligible": 21,
       "dropped": {
-        "publisher_not_allowed": 83
+        "publisher_not_allowed": 79
       }
     },
     {
       "name": "報道見出し検索：AI・産業",
       "kind": "press_search",
       "ok": true,
-      "eligible": 14,
+      "eligible": 13,
       "dropped": {
-        "publisher_not_allowed": 86
+        "publisher_not_allowed": 87
       }
     },
     {
       "name": "報道見出し検索：資産形成",
       "kind": "press_search",
       "ok": true,
-      "eligible": 8,
+      "eligible": 6,
       "dropped": {
-        "publisher_not_allowed": 92
+        "publisher_not_allowed": 94
       }
     },
     {
@@ -138,18 +138,18 @@
       "name": "報道見出し検索：重要セキュリティ",
       "kind": "press_search",
       "ok": true,
-      "eligible": 2,
+      "eligible": 3,
       "dropped": {
-        "publisher_not_allowed": 74
+        "publisher_not_allowed": 48
       }
     },
     {
       "name": "報道見出し検索：重大な社会動向",
       "kind": "press_search",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "dropped": {
-        "publisher_not_allowed": 38
+        "publisher_not_allowed": 31
       }
     }
   ],
