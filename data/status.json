@@ -1,7 +1,7 @@
 {
-  "attempted_at": "2026-12-28T11:17:36+09:00",
+  "attempted_at": "2026-12-28T12:17:39+09:00",
   "feeds_total": 17,
-  "feeds_ok": 15,
+  "feeds_ok": 16,
   "feeds": [
     {
       "name": "日本銀行",
@@ -65,8 +65,11 @@
     {
       "name": "報道見出し検索：日本経済",
       "kind": "press_search",
-      "ok": false,
-      "reason": "HTTP 429"
+      "ok": true,
+      "eligible": 30,
+      "dropped": {
+        "publisher_not_allowed": 69
+      }
     },
     {
       "name": "報道見出し検索：世界経済",
@@ -74,16 +77,16 @@
       "ok": true,
       "eligible": 2,
       "dropped": {
-        "publisher_not_allowed": 42
+        "publisher_not_allowed": 41
       }
     },
     {
       "name": "報道見出し検索：金融政策",
       "kind": "press_search",
       "ok": true,
-      "eligible": 10,
+      "eligible": 14,
       "dropped": {
-        "publisher_not_allowed": 90
+        "publisher_not_allowed": 86
       }
     },
     {
@@ -108,18 +111,18 @@
       "name": "報道見出し検索：AI・産業",
       "kind": "press_search",
       "ok": true,
-      "eligible": 16,
+      "eligible": 19,
       "dropped": {
-        "publisher_not_allowed": 84
+        "publisher_not_allowed": 81
       }
     },
     {
       "name": "報道見出し検索：資産形成",
       "kind": "press_search",
       "ok": true,
-      "eligible": 7,
+      "eligible": 6,
       "dropped": {
-        "publisher_not_allowed": 93
+        "publisher_not_allowed": 94
       }
     },
     {
@@ -135,9 +138,9 @@
       "name": "報道見出し検索：重要セキュリティ",
       "kind": "press_search",
       "ok": true,
-      "eligible": 3,
+      "eligible": 4,
       "dropped": {
-        "publisher_not_allowed": 43
+        "publisher_not_allowed": 41
       }
     },
     {
