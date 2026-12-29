@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T13:20:57+09:00",
+  "generated_at": "2026-12-29T13:56:45+09:00",
   "edition_date": "2026-12-29",
   "status": "live",
   "editorial_mode": "curated_with_editorial_library",
@@ -826,6 +826,70 @@
       "new_since_last": false
     },
     {
+      "id": "7aaa68dcfb0b4152fcb7",
+      "cat": "AI・産業",
+      "tag": "報道見出し",
+      "date": "12/29",
+      "published_at": "2026-12-29T11:55+09:00",
+      "date_precision": "minute",
+      "title": "東証、午前終値は616円高 AI半導体に買い戻し",
+      "lead": "報道機関の見出しです。本文・正確な条件は出典を確認してください。",
+      "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9IbFlhbjNWc1Etbm5iZjI1YVFNZ1BzUG1NSG5JRXI5b0hJR1FZQ1FLQlJ4d1ZlRi05cVBQTnNRNC1LWUhKcDdxUDQ3VQ?oc=5",
+      "source_kind": "press_search",
+      "publisher": "47NEWS",
+      "publisher_domain": "www.47news.jp",
+      "language": "ja",
+      "sources": [
+        {
+          "name": "47NEWS",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9IbFlhbjNWc1Etbm5iZjI1YVFNZ1BzUG1NSG5JRXI5b0hJR1FZQ1FLQlJ4d1ZlRi05cVBQTnNRNC1LWUhKcDdxUDQ3VQ?oc=5"
+        }
+      ],
+      "quality": "fixed_learning",
+      "age_label": "24時間以内",
+      "read": 3,
+      "icon": "💻",
+      "tone": "slate",
+      "selection_reason": "金利・為替・景気を通じて投資と生活に関わる",
+      "learning_topic": "AI・産業のニュース",
+      "learning_authored_on": "2026-10-22",
+      "sections": [
+        [
+          "今回の取得範囲",
+          "47NEWSが配信した見出し・リンク・公開日時（2026-12-29 11:55 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
+        ],
+        [
+          "基礎知識｜AI・産業のニュース（一般論）",
+          "技術の発表、実証実験、受注、生産開始、売上計上は、それぞれ異なる段階です。大きな投資額が発表されても、全額の支出や将来の利益が確定したとは限りません。"
+        ],
+        [
+          "生活や投資とのつながり（一般論）",
+          "一般に設備投資は、装置や建設などの需要につながる一方、投資する企業には資金負担が生じます。産業全体への追い風と、個々の企業が利益を得られるかは別に評価します。"
+        ],
+        [
+          "元記事で確認したいこと",
+          "元記事で①決定済みと検討中の区別、②投資総額と初期投資額、③稼働予定と受注、④電力・人材・供給網の制約、⑤収益化の見通しを確認します。"
+        ],
+        [
+          "解説の位置づけ",
+          "この解説はあらかじめ用意した学習ノートを見出しの語句に応じて選んだものです。今回のニュース固有の原因・影響を分析したものではありません。自動分類が合わないときは、元記事を優先してください。"
+        ]
+      ],
+      "glossary": [
+        [
+          "設備投資",
+          "将来の事業のため工場・機械・システムなどに資金を使うこと。"
+        ]
+      ],
+      "learning_sources": [
+        {
+          "name": "経済産業省：公式情報",
+          "url": "https://www.meti.go.jp/"
+        }
+      ],
+      "new_since_last": true
+    },
+    {
       "id": "ea0f010bca50eb6384d1",
       "cat": "資産形成",
       "tag": "公式発表",
@@ -887,7 +951,7 @@
           "url": "https://www.fsa.go.jp/policy/nisa2/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "8b807946961337122af0",
@@ -951,71 +1015,7 @@
           "url": "https://www.meti.go.jp/"
         }
       ],
-      "new_since_last": true
-    },
-    {
-      "id": "cf8eba6bdf2265efb864",
-      "cat": "AI・産業",
-      "tag": "報道見出し",
-      "date": "12/29",
-      "published_at": "2026-12-29T11:46+09:00",
-      "date_precision": "minute",
-      "title": "東証前引け 日経平均は反発 米キューバ攻撃も半導体に買い",
-      "lead": "報道機関の見出しです。本文・正確な条件は出典を確認してください。",
-      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xUWRNclJGaUFmMEtOWG9CNXZKYzl2Q2FRc2JaR2VESDFKUThUTjNpbmN5Nk9zYlNZckk2akN4WjBidEN3SFhUWjJTUnFQVVluM0NlMENLNm1lb0NYNUJfWmJsY09KUmVIR1lUQQ?oc=5",
-      "source_kind": "press_search",
-      "publisher": "日本経済新聞",
-      "publisher_domain": "www.nikkei.com",
-      "language": "ja",
-      "sources": [
-        {
-          "name": "日本経済新聞",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xUWRNclJGaUFmMEtOWG9CNXZKYzl2Q2FRc2JaR2VESDFKUThUTjNpbmN5Nk9zYlNZckk2akN4WjBidEN3SFhUWjJTUnFQVVluM0NlMENLNm1lb0NYNUJfWmJsY09KUmVIR1lUQQ?oc=5"
-        }
-      ],
-      "quality": "fixed_learning",
-      "age_label": "24時間以内",
-      "read": 3,
-      "icon": "💻",
-      "tone": "slate",
-      "selection_reason": "日本株と成長産業の変化を追う",
-      "learning_topic": "AI・産業のニュース",
-      "learning_authored_on": "2026-10-22",
-      "sections": [
-        [
-          "今回の取得範囲",
-          "日本経済新聞が配信した見出し・リンク・公開日時（2026-12-29 11:46 JST）を取得しました。記事本文を読んだ要約ではなく、内容の独立した事実確認もしていません。"
-        ],
-        [
-          "基礎知識｜AI・産業のニュース（一般論）",
-          "技術の発表、実証実験、受注、生産開始、売上計上は、それぞれ異なる段階です。大きな投資額が発表されても、全額の支出や将来の利益が確定したとは限りません。"
-        ],
-        [
-          "生活や投資とのつながり（一般論）",
-          "一般に設備投資は、装置や建設などの需要につながる一方、投資する企業には資金負担が生じます。産業全体への追い風と、個々の企業が利益を得られるかは別に評価します。"
-        ],
-        [
-          "元記事で確認したいこと",
-          "元記事で①決定済みと検討中の区別、②投資総額と初期投資額、③稼働予定と受注、④電力・人材・供給網の制約、⑤収益化の見通しを確認します。"
-        ],
-        [
-          "解説の位置づけ",
-          "この解説はあらかじめ用意した学習ノートを見出しの語句に応じて選んだものです。今回のニュース固有の原因・影響を分析したものではありません。自動分類が合わないときは、元記事を優先してください。"
-        ]
-      ],
-      "glossary": [
-        [
-          "設備投資",
-          "将来の事業のため工場・機械・システムなどに資金を使うこと。"
-        ]
-      ],
-      "learning_sources": [
-        {
-          "name": "経済産業省：公式情報",
-          "url": "https://www.meti.go.jp/"
-        }
-      ],
-      "new_since_last": true
+      "new_since_last": false
     }
   ],
   "markets": [],
@@ -1091,9 +1091,9 @@
       "name": "報道見出し検索：日本経済",
       "kind": "press_search",
       "ok": true,
-      "eligible": 24,
+      "eligible": 25,
       "dropped": {
-        "publisher_not_allowed": 76
+        "publisher_not_allowed": 75
       }
     },
     {
@@ -1102,43 +1102,43 @@
       "ok": true,
       "eligible": 5,
       "dropped": {
-        "publisher_not_allowed": 43
+        "publisher_not_allowed": 42
       }
     },
     {
       "name": "報道見出し検索：金融政策",
       "kind": "press_search",
       "ok": true,
-      "eligible": 25,
+      "eligible": 23,
       "dropped": {
-        "publisher_not_allowed": 75
+        "publisher_not_allowed": 77
       }
     },
     {
       "name": "報道見出し検索：政治・地方自治",
       "kind": "press_search",
       "ok": true,
-      "eligible": 6,
+      "eligible": 7,
       "dropped": {
-        "publisher_not_allowed": 94
+        "publisher_not_allowed": 93
       }
     },
     {
       "name": "報道見出し検索：国際情勢",
       "kind": "press_search",
       "ok": true,
-      "eligible": 19,
+      "eligible": 20,
       "dropped": {
-        "publisher_not_allowed": 81
+        "publisher_not_allowed": 80
       }
     },
     {
       "name": "報道見出し検索：AI・産業",
       "kind": "press_search",
       "ok": true,
-      "eligible": 26,
+      "eligible": 21,
       "dropped": {
-        "publisher_not_allowed": 74
+        "publisher_not_allowed": 79
       }
     },
     {
@@ -1165,7 +1165,7 @@
       "ok": true,
       "eligible": 3,
       "dropped": {
-        "publisher_not_allowed": 34
+        "publisher_not_allowed": 33
       }
     },
     {
@@ -1174,7 +1174,7 @@
       "ok": true,
       "eligible": 3,
       "dropped": {
-        "publisher_not_allowed": 38
+        "publisher_not_allowed": 36
       }
     }
   ]
