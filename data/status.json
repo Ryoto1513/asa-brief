@@ -1,7 +1,7 @@
 {
-  "attempted_at": "2027-01-01T12:01:35+09:00",
+  "attempted_at": "2027-01-01T13:01:31+09:00",
   "feeds_total": 17,
-  "feeds_ok": 15,
+  "feeds_ok": 11,
   "feeds": [
     {
       "name": "日本銀行",
@@ -66,20 +66,14 @@
     {
       "name": "報道見出し検索：日本経済",
       "kind": "press_search",
-      "ok": true,
-      "eligible": 41,
-      "dropped": {
-        "publisher_not_allowed": 59
-      }
+      "ok": false,
+      "reason": "HTTP 429"
     },
     {
       "name": "報道見出し検索：世界経済",
       "kind": "press_search",
-      "ok": true,
-      "eligible": 2,
-      "dropped": {
-        "publisher_not_allowed": 51
-      }
+      "ok": false,
+      "reason": "HTTP 429"
     },
     {
       "name": "報道見出し検索：金融政策",
@@ -90,37 +84,34 @@
     {
       "name": "報道見出し検索：政治・地方自治",
       "kind": "press_search",
-      "ok": true,
-      "eligible": 12,
-      "dropped": {
-        "publisher_not_allowed": 88
-      }
+      "ok": false,
+      "reason": "HTTP 429"
     },
     {
       "name": "報道見出し検索：国際情勢",
       "kind": "press_search",
       "ok": true,
-      "eligible": 17,
+      "eligible": 16,
       "dropped": {
-        "publisher_not_allowed": 83
+        "publisher_not_allowed": 84
       }
     },
     {
       "name": "報道見出し検索：AI・産業",
       "kind": "press_search",
       "ok": true,
-      "eligible": 25,
+      "eligible": 26,
       "dropped": {
-        "publisher_not_allowed": 75
+        "publisher_not_allowed": 74
       }
     },
     {
       "name": "報道見出し検索：資産形成",
       "kind": "press_search",
       "ok": true,
-      "eligible": 12,
+      "eligible": 13,
       "dropped": {
-        "publisher_not_allowed": 88
+        "publisher_not_allowed": 87
       }
     },
     {
@@ -136,19 +127,16 @@
       "name": "報道見出し検索：重要セキュリティ",
       "kind": "press_search",
       "ok": true,
-      "eligible": 5,
+      "eligible": 4,
       "dropped": {
-        "publisher_not_allowed": 41
+        "publisher_not_allowed": 33
       }
     },
     {
       "name": "報道見出し検索：重大な社会動向",
       "kind": "press_search",
-      "ok": true,
-      "eligible": 0,
-      "dropped": {
-        "publisher_not_allowed": 48
-      }
+      "ok": false,
+      "reason": "HTTP 429"
     }
   ],
   "state": "partial",
