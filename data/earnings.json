@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-31T12:53:01+09:00",
+  "checked_at": "2027-01-01T12:01:43+09:00",
   "state": "success",
   "items": [
     {
@@ -30,7 +30,7 @@
   "errors": [],
   "schedule": {
     "state": "success",
-    "checked_at": "2026-12-31T12:53:01+09:00",
+    "checked_at": "2027-01-01T12:01:43+09:00",
     "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/",
     "items": [
       {
@@ -144,7 +144,7 @@
       }
     ],
     "errors": [],
-    "last_success_at": "2026-12-31T12:53:01+09:00"
+    "last_success_at": "2027-01-01T12:01:43+09:00"
   },
   "message": "指定範囲の一覧を確認しました。詳報の作成とは別です。"
 }
