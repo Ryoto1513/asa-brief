@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T11:49:37+09:00",
+  "generated_at": "2027-01-02T12:41:26+09:00",
   "edition_date": "2027-01-02",
   "status": "live",
   "editorial_mode": "curated_with_editorial_library",
@@ -139,7 +139,7 @@
           "url": "https://www.meti.go.jp/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "aadd2eb569b0a0dd51a9",
@@ -207,7 +207,7 @@
           "url": "https://www.soumu.go.jp/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "7616359c8f14940679ec",
@@ -275,7 +275,7 @@
           "url": "https://www.fsa.go.jp/policy/nisa2/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "1ea636d3fb52e50fc758",
@@ -343,7 +343,7 @@
           "url": "https://www.fsa.go.jp/policy/nisa2/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "e9aec8cf9feed7fd4950",
@@ -619,7 +619,7 @@
           "url": "https://www.mof.go.jp/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "70418339deee121d8ad4",
@@ -683,7 +683,7 @@
           "url": "https://www.mof.go.jp/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "a7038e022a9111fb73ed",
@@ -747,7 +747,7 @@
           "url": "https://www.mof.go.jp/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "8911412c73798d0eb855",
@@ -811,7 +811,7 @@
           "url": "https://www.mof.go.jp/"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "69f1b1ec8e05b3cba8ce",
@@ -883,7 +883,7 @@
           "url": "https://www.boj.or.jp/mopo/outline/index.htm"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "984ae156da79f56889d4",
@@ -955,7 +955,7 @@
           "url": "https://www.boj.or.jp/mopo/outline/index.htm"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     },
     {
       "id": "a8287c3f792b56aea05b",
@@ -1027,7 +1027,7 @@
           "url": "https://www.boj.or.jp/mopo/outline/index.htm"
         }
       ],
-      "new_since_last": true
+      "new_since_last": false
     }
   ],
   "markets": [],
@@ -1106,9 +1106,9 @@
       "name": "報道見出し検索：日本経済",
       "kind": "press_search",
       "ok": true,
-      "eligible": 36,
+      "eligible": 37,
       "dropped": {
-        "publisher_not_allowed": 64
+        "publisher_not_allowed": 63
       }
     },
     {
@@ -1117,7 +1117,7 @@
       "ok": true,
       "eligible": 1,
       "dropped": {
-        "publisher_not_allowed": 57
+        "publisher_not_allowed": 61
       }
     },
     {
@@ -1133,18 +1133,18 @@
       "name": "報道見出し検索：政治・地方自治",
       "kind": "press_search",
       "ok": true,
-      "eligible": 11,
+      "eligible": 9,
       "dropped": {
-        "publisher_not_allowed": 89
+        "publisher_not_allowed": 91
       }
     },
     {
       "name": "報道見出し検索：国際情勢",
       "kind": "press_search",
       "ok": true,
-      "eligible": 25,
+      "eligible": 23,
       "dropped": {
-        "publisher_not_allowed": 75
+        "publisher_not_allowed": 77
       }
     },
     {
@@ -1178,7 +1178,7 @@
       "name": "報道見出し検索：重要セキュリティ",
       "kind": "press_search",
       "ok": true,
-      "eligible": 4,
+      "eligible": 5,
       "dropped": {
         "publisher_not_allowed": 46
       }
